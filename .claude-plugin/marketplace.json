@@ -1,0 +1,14 @@
+{
+  "name": "techspeak",
+  "description": "TechSpeak, a Claude Code mod that turns rough prompts into clear, technically precise ones.",
+  "owner": {
+    "name": "Shaashwat Mishra"
+  },
+  "plugins": [
+    {
+      "name": "techspeak",
+      "source": "./",
+      "description": "Turns rough prompts into clear, technically precise ones. You approve every rewrite."
+    }
+  ]
+}

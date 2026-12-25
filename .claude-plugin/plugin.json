@@ -1,0 +1,11 @@
+{
+  "name": "techspeak",
+  "version": "1.0.0",
+  "description": "Turns rough prompts into clear, technically precise ones, live as you type or dictate, using glossaries you can edit. You approve every rewrite.",
+  "author": { "name": "Shaashwat Mishra" },
+  "license": "MIT",
+  "repository": "https://github.com/shaashwatmishra203-creator/techspeak",
+  "homepage": "https://github.com/shaashwatmishra203-creator/techspeak#readme",
+  "keywords": ["prompt", "glossary", "rewriting", "dictation", "terminology"],
+  "types": "./types/index.d.ts"
+}
