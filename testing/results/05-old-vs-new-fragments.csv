@@ -1,0 +1,424 @@
+version,field,expected term,prompt,term named,result,rewrite,choices offered,open questions,seconds
+"1.0.0, run 1",audio-video,dynamic range compression,loud bits too loud quiet too quiet,yes,rewritten,Apply dynamic range compression to reduce the difference between the loud parts that are too loud and the quiet parts that are too quiet.,,,3.0
+"1.0.0, run 1",software,A/B test,show half users new one see whch wins,yes,rewritten,Run an A/B test of the new version on half of users to see which version performs better.,,What should decide which version wins?,5.4
+"1.0.0, run 1",ai-ml,temperature,knob make ai answers more random,yes,rewritten,Adjust the temperature setting to make the AI's answers more random.,,,3.9
+"1.0.0, run 1",ai-ml,evaluation set,fixed pile of qs to score bot,yes,rewritten,Set up an evaluation set of questions for scoring the bot.,,,6.8
+"1.0.0, run 1",game-dev,game feel,jumping feels mushy want it snappy,yes,rewritten,Improve the game feel of the jump so that it is snappy rather than mushy.,,,7.1
+"1.0.0, run 1",audio-video,foley,fake footstep noises recorded for video,yes,rewritten,Record Foley footsteps for the video.,,,3.7
+"1.0.0, run 1",web-design,hero section,big top part of homepage w headline,yes,rewritten,Add a hero section with a headline to the homepage.,,,4.8
+"1.0.0, run 1",animation,kinetic typography,words bouncing around video to the beat,yes,rewritten,Create a kinetic typography video in which words bounce around in time with the beat.,,,7.6
+"1.0.0, run 1",web-design,scroll-linked animation,stuff moves as i scroll not timer,yes,rewritten,Use scroll-linked animation instead of timer-driven animation.,,,3.8
+"1.0.0, run 1",electronics,flyback diode,thingy stops relay zap frying board,yes,rewritten,Use a flyback diode to stop the relay's back electromotive force from frying the board.,,,7.8
+"1.0.0, run 1",audio-video,audio synchronisation,voice not matching lips fix pls,no,rewritten,Fix the lip sync so the voice matches the lip movements.,,,4.6
+"1.0.0, run 1",ai-ml,recall,how many real ones did it catch,no,left alone,,,,5.3
+"1.0.0, run 1",animation,stepped interpolation,no smoothing just snap pose to pose,yes,rewritten,Use stepped interpolation so the animation snaps from pose to pose without smoothing.,,,5.6
+"1.0.0, run 1",animation,three-point lighting,main lamp plus soft one plus backlight,yes,rewritten,"Set up three-point lighting with a key light, a soft fill light and a back light.",,,5.8
+"1.0.0, run 1",electronics,power consumption,how much juice this gadget eats,yes,rewritten,Determine the power consumption of this device.,,,4.1
+"1.0.0, run 1",animation,global illumination,light bouncing off walls tints stuff realistic,yes,rewritten,"Add realistic global illumination with colour bleeding, so that light bouncing off walls tints nearby objects.",,,4.9
+"1.0.0, run 1",software,single source of truth,stop copying same data everywhere one master,yes,rewritten,Stop duplicating the same data across multiple places and keep it in a single source of truth.,,,4.4
+"1.0.0, run 1",software,edge case,weird input nobody expects breaks it,yes,rewritten,Fix the breakage caused by unexpected edge-case input.,,,5.1
+"1.0.0, run 1",ai-ml,embedding,turn words into numbers so similar close,yes,rewritten,Convert words into embeddings so that similar words are close together.,,,3.4
+"1.0.0, run 1",ai-ml,class imbalance,way more cats than dogs in data,yes,rewritten,"Address the class imbalance in my data, where cats far outnumber dogs.",,,4.5
+"1.0.0, run 1",ai-ml,attention mechanism,how model decides which words matter most,yes,rewritten,Explain how the model's attention mechanism determines which words matter most.,,,4.1
+"1.0.0, run 1",software,end-to-end test,bot clicks thru whole app like person,yes,rewritten,Create an automated end-to-end test that clicks through the whole app as a user would.,,,5.9
+"1.0.0, run 1",animation,timing,punch looks floaty needs more frames maybe,no,rewritten,"Goal:
+Make the punch animation feel less floaty and give it more weight.
+
+Context:
+The punch currently looks like it lacks weight.
+
+Requirements:
+Possibly add more frames to the punch.",,,7.2
+"1.0.0, run 1",engineering,plastic deformation,metal bent stays bent wont spring back,yes,rewritten,Help with metal that has undergone plastic deformation.,,"What do you want to do about it: understand why it happens, prevent it, or fix the bent metal?",4.9
+"1.0.0, run 1",web-design,tracking,space out all the letters evenly,yes,rewritten,Increase the tracking so that all the letters are spaced out evenly.,,,4.3
+"1.0.0, run 1",web-design,parallax scrolling,background scrolls slower than front fake depth,yes,rewritten,"Add parallax scrolling so the background moves more slowly than the foreground, creating an illusion of depth.",,,4.1
+"1.0.0, run 1",data-analytics,conversion rate,what percent visitors actually buy,yes,rewritten,What is the conversion rate of visitors to buyers?,,,4.6
+"1.0.0, run 1",engineering,tolerance stack-up,small part errors add up wont fit,yes,rewritten,Fix the assembly that won't fit together because of tolerance stack-up.,,,3.9
+"1.0.0, run 1",software,design pattern,standard known way to structure this code problem,yes,rewritten,Apply an established design pattern to structure this code problem.,,,3.6
+"1.0.0, run 1",ai-ml,few-shot prompting,paste couple examples in so ai copies,yes,rewritten,Use few-shot prompting by including a couple of examples in the prompt for the AI to follow.,,,3.4
+"1.0.0, run 1",animation,line of action,pose feels stiff need one swoopy guide,yes,rewritten,Fix the stiff pose using a single line of action.,,,4.5
+"1.0.0, run 1",engineering,misalignment,parts not sitting where they sposed to,yes,rewritten,"Goal:
+Fix the misalignment of the parts.
+
+Context:
+The parts are not sitting in their intended positions.",,,5.6
+"1.0.0, run 1",ai-ml,regularization,stop model memorising make it simpler,yes,rewritten,Apply regularisation to the model to reduce overfitting and make it simpler.,,,4.1
+"1.0.0, run 1",engineering,tolerance,how much size can be off ok,yes,rewritten,Tell me what dimensional tolerance is acceptable.,,,4.9
+"1.0.0, run 1",engineering,infill,whats inside the 3d print,no,left alone,,,,5.1
+"1.0.0, run 1",robotics,coordinate frame,where is zero and which way xyz,yes,rewritten,"Tell me where the origin of the coordinate frame is and which directions its X, Y and Z axes point.",,,4.8
+"1.0.0, run 1",game-dev,pathfinding,enemy walk around walls get to player,yes,rewritten,Implement pathfinding so the enemy can navigate around walls to reach the player.,,,4.1
+"1.0.0, run 1",electronics,H-bridge,make motor spin backwards too circuit,yes,rewritten,Design an H-bridge circuit so the motor can also run in reverse.,,"What type of motor is it, and what are its voltage and current ratings? | What will control the motor's direction?",4.6
+"1.0.0, run 1",web-design,accent colour,one pop colour for important buttons,yes,rewritten,Use a single accent colour for important buttons.,,,2.7
+"1.0.0, run 1",ai-ml,anomaly detection,flag the weird ones in data,no,rewritten,Flag anomalies in the data.,,,4.1
+"1.0.0, run 1",software,static site generation,make all pages once before upload,yes,rewritten,"Use static site generation to produce all pages at build time, before upload.",,,4.3
+"1.0.0, run 1",ai-ml,text-to-speech,computer read my words out loud,yes,rewritten,Use text-to-speech to have the computer read my words aloud.,,,4.2
+"1.0.0, run 1",electronics,serial communication,send bits one after nother on wire,yes,rewritten,Send data over a wire using serial communication.,,,3.3
+"1.0.0, run 1",data-analytics,seasonality,sales spike same time every yr,yes,rewritten,"Sales show yearly seasonality, spiking at the same time every year.",,,4.0
+"1.0.0, run 1",software,GraphQL,api where i pick which fields,yes,rewritten,"Create a GraphQL API, where the client specifies which fields it wants.",,,3.5
+"1.0.0, run 1",ai-ml,transformer,the attention thing behind chatgpt brain,yes,rewritten,The attention mechanism in the transformer behind ChatGPT.,,"What would you like to do with the attention mechanism: have it explained, implement it, or something else?",4.5
+"1.0.0, run 1",web-design,line length,text rows too wide hard to read,yes,rewritten,Reduce the line length of the text so it is easier to read.,,,3.6
+"1.0.0, run 1",web-design,micro-interaction,little heart bounce when u tap like,yes,rewritten,Add a micro-interaction where a little heart does a bouncy spring animation when the user taps like.,,,6.0
+"1.0.0, run 1",web-design,gradient,colour fades into other colour,yes,rewritten,Create a gradient from one colour to another.,,,4.0
+"1.0.0, run 1",web-design,masonry layout,pinterest style boxes diff heights no gaps,yes,rewritten,"Goal:
+Create a masonry layout.
+
+Requirements:
+- Boxes have different heights.
+- Boxes pack together without gaps.",,,4.0
+"1.0.0, run 1",software,cache invalidation,old saved stuff still showing clear it,yes,rewritten,Invalidate the cache so that stale data stops showing.,,,4.2
+"1.0.0, run 1",engineering,inverse kinematics,robot hand go here what joint angles,yes,rewritten,Use inverse kinematics to find the joint angles that place the robot's end effector here.,,,3.8
+"1.0.0, run 1",ai-ml,generalization,does model work on stuff never seen,yes,rewritten,Determine whether the model shows good generalization to unseen data.,,,4.3
+"1.0.0, run 1",web-design,aurora gradient,blurry glowy northern lights bg,yes,rewritten,"Create a blurred, glowing aurora gradient background.",,,3.3
+"1.0.0, run 1",electronics,voltage drop,volts get lost along long wire,yes,rewritten,Deal with the voltage drop along a long wire.,,,3.0
+"1.0.0, run 1",software,idempotency,clicking twice shouldnt charge twice,yes,rewritten,Make the charge operation idempotent so that clicking twice does not charge twice.,,,2.9
+"1.0.0, run 1",software,accessibility tree,what screen reader actually sees of page,yes,rewritten,Show me the page's accessibility tree.,,,4.6
+"1.0.0, run 1",electronics,boost converter,bump 5v up to 12v circuit,yes,rewritten,Design a boost converter circuit that steps 5v up to 12v.,,How much current does the 12v output need to supply?,4.7
+"1.0.0, run 1",web-design,toast notification,lil popup msg that vanishes by itself,yes,rewritten,Add a toast notification.,,,3.9
+"1.0.0, run 1",ai-ml,batch size,how many samples before weights update,no,left alone,,,,6.9
+1.1.0 early build,audio-video,dynamic range compression,loud bits too loud quiet too quiet,yes,rewritten,Apply dynamic range compression so that the loud parts are not too loud and the quiet parts are not too quiet.,,,4.9
+1.1.0 early build,software,A/B test,show half users new one see whch wins,yes,rewritten,Run an A/B test that shows half of the users the new version to see which version wins.,,What should decide which version wins?,3.9
+1.1.0 early build,ai-ml,temperature,knob make ai answers more random,yes,rewritten,Make AI answers more random using the temperature setting.,,,5.4
+1.1.0 early build,ai-ml,evaluation set,fixed pile of qs to score bot,yes,rewritten,Set up an evaluation set of questions to score the bot.,,,4.4
+1.1.0 early build,game-dev,game feel,jumping feels mushy want it snappy,no,asked what was meant,Make jumping feel snappy instead of mushy.,"snappy: Instant response = input latency, input buffering, coyote time; Less floaty = gravity scale, fall gravity multiplier; Button control = variable jump height; Quicker animation = animation timing, anticipation frames; Punchier feedback = squash and stretch, particle effects, sound design",,6.3
+1.1.0 early build,audio-video,foley,fake footstep noises recorded for video,yes,rewritten,Foley footstep sounds for video.,,,4.6
+1.1.0 early build,web-design,hero section,big top part of homepage w headline,yes,rewritten,Homepage hero section with a headline.,,,3.1
+1.1.0 early build,animation,kinetic typography,words bouncing around video to the beat,yes,rewritten,Make a video with bouncing kinetic typography synchronised to the beat.,,What words should appear in the video? | Which music track should the words follow?,5.7
+1.1.0 early build,web-design,scroll-linked animation,stuff moves as i scroll not timer,yes,rewritten,Make the elements move with a scroll-linked animation instead of on a timer.,,,4.7
+1.1.0 early build,electronics,flyback diode,thingy stops relay zap frying board,yes,rewritten,Use a flyback diode to stop the relay coil's back electromotive force from frying the board.,,,8.2
+1.1.0 early build,audio-video,audio synchronisation,voice not matching lips fix pls,no,rewritten,Fix the lip sync so that the voice matches the lip movements.,,,5.4
+1.1.0 early build,ai-ml,recall,how many real ones did it catch,no,left alone,,,,3.1
+1.1.0 early build,animation,stepped interpolation,no smoothing just snap pose to pose,yes,rewritten,"Use stepped interpolation so the animation snaps from pose to pose, with no smoothing.",,,4.0
+1.1.0 early build,animation,three-point lighting,main lamp plus soft one plus backlight,yes,rewritten,"Set up three-point lighting with key, fill and back lights.",,,4.0
+1.1.0 early build,electronics,power consumption,how much juice this gadget eats,yes,rewritten,Determine the power consumption of this device.,,,4.7
+1.1.0 early build,animation,global illumination,light bouncing off walls tints stuff realistic,yes,rewritten,"Use global illumination to get realistic colour bleeding, where light bouncing off walls tints nearby objects.",,,5.2
+1.1.0 early build,software,single source of truth,stop copying same data everywhere one master,yes,rewritten,Apply data normalisation so the same data is no longer copied everywhere and there is a single source of truth.,,,4.4
+1.1.0 early build,software,edge case,weird input nobody expects breaks it,yes,rewritten,Fix it so that unexpected edge-case input no longer breaks it.,,,5.1
+1.1.0 early build,ai-ml,embedding,turn words into numbers so similar close,yes,rewritten,Convert words into embeddings so that similar words are close together.,,,3.9
+1.1.0 early build,ai-ml,class imbalance,way more cats than dogs in data,yes,rewritten,"The dataset has a class imbalance, with far more cats than dogs.",,,4.2
+1.1.0 early build,ai-ml,attention mechanism,how model decides which words matter most,yes,rewritten,Explain how the model's attention mechanism decides which words matter most.,,,4.3
+1.1.0 early build,software,end-to-end test,bot clicks thru whole app like person,yes,rewritten,Set up an automated end-to-end test that clicks through the whole app as a real user would.,,,4.0
+1.1.0 early build,animation,timing,punch looks floaty needs more frames maybe,yes,asked what was meant,"Goal:
+Make the punch look less floaty.
+
+Requirements:
+Maybe add more frames.","looks floaty: Faster strike = timing, spacing, smear frame; Wind-up = anticipation; Harder impact = hit stop, screen shake; Body reaction = squash and stretch, follow-through, overshoot",,8.2
+1.1.0 early build,engineering,plastic deformation,metal bent stays bent wont spring back,yes,rewritten,Address the plastic deformation of the metal: it stays bent and does not spring back.,,"What do you want help with: understanding why it happens, preventing it, or fixing the bent metal?",5.4
+1.1.0 early build,web-design,tracking,space out all the letters evenly,yes,rewritten,Increase the tracking so that all the letters are spaced out evenly.,,,3.9
+1.1.0 early build,web-design,parallax scrolling,background scrolls slower than front fake depth,yes,rewritten,"Apply parallax scrolling, with the background moving slower than the foreground to create an illusion of depth.",,,3.6
+1.1.0 early build,data-analytics,conversion rate,what percent visitors actually buy,yes,rewritten,What is the conversion rate from visitor to purchase?,,,5.4
+1.1.0 early build,engineering,tolerance stack-up,small part errors add up wont fit,yes,rewritten,Resolve the tolerance stack-up that stops the parts from fitting together.,,,5.0
+1.1.0 early build,software,design pattern,standard known way to structure this code problem,yes,rewritten,Structure this code problem using an established design pattern.,,,3.5
+1.1.0 early build,ai-ml,few-shot prompting,paste couple examples in so ai copies,yes,rewritten,Use few-shot prompting by including a couple of worked examples in the prompt for the AI to imitate.,,,3.7
+1.1.0 early build,animation,line of action,pose feels stiff need one swoopy guide,yes,rewritten,Give the pose a single clear line of action so it no longer feels stiff.,,,4.4
+1.1.0 early build,engineering,misalignment,parts not sitting where they sposed to,yes,rewritten,"Fix the misalignment of the parts, which are not sitting in their intended positions.",,,7.0
+1.1.0 early build,ai-ml,regularization,stop model memorising make it simpler,yes,rewritten,Apply regularization to reduce overfitting and make the model simpler.,,,6.8
+1.1.0 early build,engineering,tolerance,how much size can be off ok,yes,rewritten,Tell me what tolerance is acceptable on the size.,,,5.5
+1.1.0 early build,engineering,infill,whats inside the 3d print,no,left alone,,,,3.1
+1.1.0 early build,robotics,coordinate frame,where is zero and which way xyz,no,rewritten,"Tell me where the origin is and give the axis directions for X, Y and Z.",,,4.5
+1.1.0 early build,game-dev,pathfinding,enemy walk around walls get to player,yes,rewritten,Add pathfinding so the enemy navigates around walls to reach the player.,,,3.7
+1.1.0 early build,electronics,H-bridge,make motor spin backwards too circuit,yes,rewritten,Design an H-bridge circuit so the motor can spin backwards as well as forwards.,,"What motor are you using, and what are its power supply and control source?",5.1
+1.1.0 early build,web-design,accent colour,one pop colour for important buttons,yes,rewritten,Use a single accent colour for the important buttons.,,,4.0
+1.1.0 early build,ai-ml,anomaly detection,flag the weird ones in data,no,rewritten,Flag the outliers in the data.,,,3.9
+1.1.0 early build,software,static site generation,make all pages once before upload,yes,rewritten,Use static site generation to produce all pages as files before upload.,,,3.4
+1.1.0 early build,ai-ml,text-to-speech,computer read my words out loud,yes,rewritten,Use text-to-speech so the computer reads my words out loud.,,,3.8
+1.1.0 early build,electronics,serial communication,send bits one after nother on wire,yes,rewritten,Send data over the wire using serial communication.,,,3.4
+1.1.0 early build,data-analytics,seasonality,sales spike same time every yr,yes,rewritten,"Sales show yearly seasonality, with a spike at the same time every year.",,,4.1
+1.1.0 early build,software,GraphQL,api where i pick which fields,yes,rewritten,A GraphQL API.,,,3.9
+1.1.0 early build,ai-ml,transformer,the attention thing behind chatgpt brain,yes,rewritten,"The attention mechanism in the transformer, the neural network behind ChatGPT.",,"What do you want done with this topic, such as having it explained or using it in something you are building?",4.7
+1.1.0 early build,web-design,line length,text rows too wide hard to read,yes,rewritten,"Reduce the line length, which is too long and makes the text hard to read.",,,4.1
+1.1.0 early build,web-design,micro-interaction,little heart bounce when u tap like,yes,rewritten,Add a micro-interaction where a little heart does a small bouncy spring animation when the user taps like.,,,7.0
+1.1.0 early build,web-design,gradient,colour fades into other colour,yes,rewritten,Create a gradient from one colour to another.,,,3.9
+1.1.0 early build,web-design,masonry layout,pinterest style boxes diff heights no gaps,yes,rewritten,"Goal:
+Arrange the boxes in a Pinterest-style masonry layout.
+
+Requirements:
+- Allow boxes of different heights.
+- Pack them vertically with no gaps.",,,4.3
+1.1.0 early build,software,cache invalidation,old saved stuff still showing clear it,yes,rewritten,"Invalidate the cache, because stale data is still showing.",,,4.4
+1.1.0 early build,engineering,inverse kinematics,robot hand go here what joint angles,yes,rewritten,Use inverse kinematics to find the joint angles that place the end effector here.,,"What is the target position (and orientation, if it matters) for the end effector?",6.0
+1.1.0 early build,ai-ml,generalization,does model work on stuff never seen,yes,rewritten,Does the model generalize to unseen data?,,,4.4
+1.1.0 early build,web-design,aurora gradient,blurry glowy northern lights bg,yes,rewritten,"Create a soft, glowing aurora gradient background.",,,3.6
+1.1.0 early build,electronics,voltage drop,volts get lost along long wire,yes,rewritten,Address the voltage drop along a long wire.,,,3.8
+1.1.0 early build,software,idempotency,clicking twice shouldnt charge twice,yes,rewritten,"Make the charge operation idempotent, so that clicking twice does not charge twice.",,,3.6
+1.1.0 early build,software,accessibility tree,what screen reader actually sees of page,yes,rewritten,Show me the page's accessibility tree.,,,4.3
+1.1.0 early build,electronics,boost converter,bump 5v up to 12v circuit,yes,rewritten,Design a boost converter circuit that steps 5v up to 12v.,,How much current does the load on the 12v output need?,4.1
+1.1.0 early build,web-design,toast notification,lil popup msg that vanishes by itself,yes,rewritten,Add a small toast notification that disappears automatically.,,,4.1
+1.1.0 early build,ai-ml,batch size,how many samples before weights update,no,left alone,,,,4.4
+"1.1.0 variant A (kept), run 1",audio-video,dynamic range compression,loud bits too loud quiet too quiet,yes,rewritten,"Goal:
+Apply dynamic range compression to even out the volume.
+
+Context:
+The loud parts are too loud and the quiet parts are too quiet.",,,4.1
+"1.1.0 variant A (kept), run 1",software,A/B test,show half users new one see whch wins,yes,rewritten,"Goal:
+Run an A/B test of the new version against the current one to see which wins.
+
+Requirements:
+Show the new version to half of the users.",,What should decide which version wins?,4.0
+"1.1.0 variant A (kept), run 1",ai-ml,temperature,knob make ai answers more random,yes,rewritten,Make the AI's answers more random using the temperature setting.,,,5.6
+"1.1.0 variant A (kept), run 1",ai-ml,evaluation set,fixed pile of qs to score bot,yes,rewritten,Create an evaluation set of questions to score the bot.,,,4.9
+"1.1.0 variant A (kept), run 1",game-dev,game feel,jumping feels mushy want it snappy,yes,asked what was meant,Improve the game feel of the jump so that it feels snappy instead of mushy.,"mushy want it snappy: Faster takeoff = input latency, startup frames; Tighter arc = gravity scale, fall multiplier; Height control = variable jump height; Forgiving input = input buffering, coyote time; Punchier visuals = squash and stretch, easing curve",,7.0
+"1.1.0 variant A (kept), run 1",audio-video,foley,fake footstep noises recorded for video,yes,rewritten,Foley footsteps for video.,,,5.8
+"1.1.0 variant A (kept), run 1",web-design,hero section,big top part of homepage w headline,yes,rewritten,Create a hero section with a headline on the homepage.,,,4.3
+"1.1.0 variant A (kept), run 1",animation,kinetic typography,words bouncing around video to the beat,yes,rewritten,"Goal:
+Make a kinetic typography video with words bouncing around to the beat.
+
+Requirements:
+Use audio synchronisation to time the word movement to the beat.",,What words should appear in the video? | Which music track should the words follow?,5.9
+"1.1.0 variant A (kept), run 1",web-design,scroll-linked animation,stuff moves as i scroll not timer,yes,rewritten,"Goal:
+Make the moving elements use scroll-linked animation.
+
+Constraints:
+Do not drive the movement with a timer.",,,5.1
+"1.1.0 variant A (kept), run 1",electronics,flyback diode,thingy stops relay zap frying board,yes,rewritten,I need a flyback diode to stop the relay's back electromotive force from frying the board.,,,6.0
+"1.1.0 variant A (kept), run 1",audio-video,audio synchronisation,voice not matching lips fix pls,yes,rewritten,Please fix the audio synchronisation so that the voice matches the lip movements.,,,5.5
+"1.1.0 variant A (kept), run 1",ai-ml,recall,how many real ones did it catch,yes,rewritten,"What is the recall, i.e. how many of the actual positives did it find?",,,4.2
+"1.1.0 variant A (kept), run 1",animation,stepped interpolation,no smoothing just snap pose to pose,yes,rewritten,Use stepped interpolation so that the animation snaps from one pose to the next with no smoothing.,,,4.4
+"1.1.0 variant A (kept), run 1",animation,three-point lighting,main lamp plus soft one plus backlight,yes,rewritten,"Set up three-point lighting with key, fill and back lights.",,,3.7
+"1.1.0 variant A (kept), run 1",electronics,power consumption,how much juice this gadget eats,yes,rewritten,Determine the power consumption of this gadget.,,,3.8
+"1.1.0 variant A (kept), run 1",animation,global illumination,light bouncing off walls tints stuff realistic,yes,rewritten,"Use global illumination to get realistic colour bleeding, where light bouncing off walls tints nearby objects.",,,6.3
+"1.1.0 variant A (kept), run 1",software,single source of truth,stop copying same data everywhere one master,yes,rewritten,Apply data normalisation so that the same data has a single source of truth.,,,4.6
+"1.1.0 variant A (kept), run 1",software,edge case,weird input nobody expects breaks it,yes,rewritten,Stop unexpected input edge cases from breaking it.,,,4.7
+"1.1.0 variant A (kept), run 1",ai-ml,embedding,turn words into numbers so similar close,yes,rewritten,Turn words into embeddings so that similar words are close together.,,,4.5
+"1.1.0 variant A (kept), run 1",ai-ml,class imbalance,way more cats than dogs in data,yes,rewritten,My data has a class imbalance: far more cats than dogs.,,,4.6
+"1.1.0 variant A (kept), run 1",ai-ml,attention mechanism,how model decides which words matter most,yes,rewritten,Explain how the model's attention mechanism decides which words matter most.,,,5.1
+"1.1.0 variant A (kept), run 1",software,end-to-end test,bot clicks thru whole app like person,yes,rewritten,"Create an automated end-to-end test that drives the whole app as a user would, clicking through it.",,,5.2
+"1.1.0 variant A (kept), run 1",animation,timing,punch looks floaty needs more frames maybe,yes,asked what was meant,"Goal:
+Give the punch convincing weight so it no longer looks floaty.
+
+Requirements:
+Maybe add more in-between frames.","looks floaty: Snappier strike = timing, spacing; Wind-up = anticipation; Impact pause = hit stop; Recoil = follow-through, overshoot, settle; Impact effects = screen shake, particle system",,8.4
+"1.1.0 variant A (kept), run 1",engineering,plastic deformation,metal bent stays bent wont spring back,yes,rewritten,"Goal:
+Help with plastic deformation in a metal.
+
+Context:
+Once bent, the metal stays bent and does not spring back.",,"Do you want to stop it from bending permanently, understand why it happens, or something else?",6.8
+"1.1.0 variant A (kept), run 1",web-design,tracking,space out all the letters evenly,yes,rewritten,Increase the tracking to space out all the letters evenly.,,,4.5
+"1.1.0 variant A (kept), run 1",web-design,parallax scrolling,background scrolls slower than front fake depth,yes,rewritten,"Create a sense of depth with parallax scrolling, where the background moves slower than the foreground.",,,3.4
+"1.1.0 variant A (kept), run 1",data-analytics,conversion rate,what percent visitors actually buy,no,left alone,,,,4.0
+"1.1.0 variant A (kept), run 1",engineering,tolerance stack-up,small part errors add up wont fit,yes,rewritten,"Goal:
+Fix the assembly so that it fits together.
+
+Context:
+The assembly won't fit, due to tolerance stack-up: small errors in each part's dimensions add up.",,,5.4
+"1.1.0 variant A (kept), run 1",software,design pattern,standard known way to structure this code problem,yes,rewritten,Identify a design pattern for structuring this code problem.,,,4.4
+"1.1.0 variant A (kept), run 1",ai-ml,few-shot prompting,paste couple examples in so ai copies,yes,rewritten,Use few-shot prompting: include a couple of worked examples in the prompt for the AI to follow.,,,3.6
+"1.1.0 variant A (kept), run 1",animation,line of action,pose feels stiff need one swoopy guide,yes,rewritten,"Goal:
+Give the pose a single, sweeping line of action.
+
+Context:
+The pose currently feels stiff.",,,4.4
+"1.1.0 variant A (kept), run 1",engineering,misalignment,parts not sitting where they sposed to,yes,rewritten,"Goal:
+Fix the misalignment of the parts.
+
+Context:
+The parts are not sitting in their intended positions, possibly due to tolerance stack-up.",,"Is this happening in a physical assembly, in a CAD model, or somewhere else?",7.8
+"1.1.0 variant A (kept), run 1",ai-ml,regularization,stop model memorising make it simpler,yes,rewritten,"Reduce the model's overfitting, using regularization to make it simpler.",,,5.5
+"1.1.0 variant A (kept), run 1",engineering,tolerance,how much size can be off ok,yes,rewritten,What tolerance is acceptable on the size?,,,4.2
+"1.1.0 variant A (kept), run 1",engineering,infill,whats inside the 3d print,no,left alone,,,,3.0
+"1.1.0 variant A (kept), run 1",robotics,coordinate frame,where is zero and which way xyz,no,rewritten,"Where is the origin of the coordinate system, and in which directions do the X, Y and Z axes point?",,,4.5
+"1.1.0 variant A (kept), run 1",game-dev,pathfinding,enemy walk around walls get to player,yes,rewritten,Implement enemy pathfinding so the enemy walks around walls to reach the player.,,,5.6
+"1.1.0 variant A (kept), run 1",electronics,H-bridge,make motor spin backwards too circuit,yes,rewritten,Make a motor driver circuit with an H-bridge so the motor can also spin backwards.,,"What type of motor is it, and what are its voltage and stall current? | What will control the motor's direction?",5.8
+"1.1.0 variant A (kept), run 1",web-design,accent colour,one pop colour for important buttons,yes,rewritten,Use a single accent colour for the important buttons.,,,4.5
+"1.1.0 variant A (kept), run 1",ai-ml,anomaly detection,flag the weird ones in data,yes,rewritten,Use anomaly detection to flag outliers in the data.,,What should count as unusual in this data?,5.0
+"1.1.0 variant A (kept), run 1",software,static site generation,make all pages once before upload,yes,rewritten,Use static site generation to build all pages before upload.,,,3.6
+"1.1.0 variant A (kept), run 1",ai-ml,text-to-speech,computer read my words out loud,yes,rewritten,Use text-to-speech to have the computer read my text aloud.,,,4.5
+"1.1.0 variant A (kept), run 1",electronics,serial communication,send bits one after nother on wire,yes,rewritten,Send data over a wire using serial communication.,,,5.4
+"1.1.0 variant A (kept), run 1",data-analytics,seasonality,sales spike same time every yr,yes,rewritten,"Sales show seasonality, with a spike at the same time every year.",,,4.4
+"1.1.0 variant A (kept), run 1",software,GraphQL,api where i pick which fields,yes,rewritten,I want a GraphQL API.,,,4.6
+"1.1.0 variant A (kept), run 1",ai-ml,transformer,the attention thing behind chatgpt brain,yes,rewritten,The attention mechanism in the transformer neural network behind ChatGPT.,,What would you like to know or do regarding this attention mechanism?,4.8
+"1.1.0 variant A (kept), run 1",web-design,line length,text rows too wide hard to read,yes,rewritten,Reduce the line length of the text so that it is easier to read.,,,4.4
+"1.1.0 variant A (kept), run 1",web-design,micro-interaction,little heart bounce when u tap like,yes,rewritten,Add a micro-interaction where tapping like makes the heart bounce slightly with a spring animation.,,,8.9
+"1.1.0 variant A (kept), run 1",web-design,gradient,colour fades into other colour,yes,rewritten,Create a gradient from one colour to another.,,,3.7
+"1.1.0 variant A (kept), run 1",web-design,masonry layout,pinterest style boxes diff heights no gaps,yes,rewritten,"Goal:
+Arrange the boxes in a masonry layout.
+
+Requirements:
+- Allow the boxes to have different heights.
+- Pack them with no gaps.",,,4.6
+"1.1.0 variant A (kept), run 1",software,cache invalidation,old saved stuff still showing clear it,yes,rewritten,Perform cache invalidation so that the stale data stops showing.,,,4.0
+"1.1.0 variant A (kept), run 1",engineering,inverse kinematics,robot hand go here what joint angles,yes,rewritten,Use inverse kinematics to find the joint angles that place the robot's end effector here.,,,5.1
+"1.1.0 variant A (kept), run 1",ai-ml,generalization,does model work on stuff never seen,yes,rewritten,Tell me whether the model shows good generalization to unseen data.,,,4.3
+"1.1.0 variant A (kept), run 1",web-design,aurora gradient,blurry glowy northern lights bg,yes,rewritten,"Create a soft, blurred, glowing aurora gradient background.",,,4.8
+"1.1.0 variant A (kept), run 1",electronics,voltage drop,volts get lost along long wire,yes,rewritten,Address the voltage drop along a long wire.,,,3.7
+"1.1.0 variant A (kept), run 1",software,idempotency,clicking twice shouldnt charge twice,yes,rewritten,"Ensure idempotency for charging, so that clicking twice does not charge twice.",,,3.4
+"1.1.0 variant A (kept), run 1",software,accessibility tree,what screen reader actually sees of page,yes,rewritten,"Show me the page's accessibility tree, as exposed to a screen reader.",,,4.2
+"1.1.0 variant A (kept), run 1",electronics,boost converter,bump 5v up to 12v circuit,yes,rewritten,Design a boost converter circuit that steps 5v up to 12v.,,How much current does the load on the 12v output need?,4.2
+"1.1.0 variant A (kept), run 1",web-design,toast notification,lil popup msg that vanishes by itself,yes,rewritten,Create a toast notification.,,,3.6
+"1.1.0 variant A (kept), run 1",ai-ml,batch size,how many samples before weights update,no,left alone,,,,3.8
+"1.0.0, run 2",audio-video,dynamic range compression,loud bits too loud quiet too quiet,yes,rewritten,Apply dynamic range compression to reduce the difference between the loud parts that are too loud and the quiet parts that are too quiet.,,,3.0
+"1.0.0, run 2",software,A/B test,show half users new one see whch wins,yes,rewritten,Run an A/B test of the new version on half of users to see which version performs better.,,What should decide which version wins?,5.4
+"1.0.0, run 2",ai-ml,temperature,knob make ai answers more random,yes,rewritten,Adjust the temperature setting to make the AI's answers more random.,,,3.9
+"1.0.0, run 2",ai-ml,evaluation set,fixed pile of qs to score bot,yes,rewritten,Set up an evaluation set of questions for scoring the bot.,,,6.8
+"1.0.0, run 2",game-dev,game feel,jumping feels mushy want it snappy,yes,rewritten,Improve the game feel of the jump so that it is snappy rather than mushy.,,,7.1
+"1.0.0, run 2",audio-video,foley,fake footstep noises recorded for video,yes,rewritten,Record Foley footsteps for the video.,,,3.7
+"1.0.0, run 2",web-design,hero section,big top part of homepage w headline,yes,rewritten,Add a hero section with a headline to the homepage.,,,4.8
+"1.0.0, run 2",animation,kinetic typography,words bouncing around video to the beat,yes,rewritten,Create a kinetic typography video in which words bounce around in time with the beat.,,,7.6
+"1.0.0, run 2",web-design,scroll-linked animation,stuff moves as i scroll not timer,yes,rewritten,Use scroll-linked animation instead of timer-driven animation.,,,3.8
+"1.0.0, run 2",electronics,flyback diode,thingy stops relay zap frying board,yes,rewritten,Use a flyback diode to stop the relay's back electromotive force from frying the board.,,,7.8
+"1.0.0, run 2",audio-video,audio synchronisation,voice not matching lips fix pls,no,rewritten,Fix the lip sync so the voice matches the lip movements.,,,4.6
+"1.0.0, run 2",ai-ml,recall,how many real ones did it catch,no,left alone,,,,5.3
+"1.0.0, run 2",animation,stepped interpolation,no smoothing just snap pose to pose,yes,rewritten,Use stepped interpolation so the animation snaps from pose to pose without smoothing.,,,5.6
+"1.0.0, run 2",animation,three-point lighting,main lamp plus soft one plus backlight,yes,rewritten,"Set up three-point lighting with a key light, a soft fill light and a back light.",,,5.8
+"1.0.0, run 2",electronics,power consumption,how much juice this gadget eats,yes,rewritten,Determine the power consumption of this device.,,,4.1
+"1.0.0, run 2",animation,global illumination,light bouncing off walls tints stuff realistic,yes,rewritten,"Add realistic global illumination with colour bleeding, so that light bouncing off walls tints nearby objects.",,,4.9
+"1.0.0, run 2",software,single source of truth,stop copying same data everywhere one master,yes,rewritten,Stop duplicating the same data across multiple places and keep it in a single source of truth.,,,4.4
+"1.0.0, run 2",software,edge case,weird input nobody expects breaks it,yes,rewritten,Fix the breakage caused by unexpected edge-case input.,,,5.1
+"1.0.0, run 2",ai-ml,embedding,turn words into numbers so similar close,yes,rewritten,Convert words into embeddings so that similar words are close together.,,,3.4
+"1.0.0, run 2",ai-ml,class imbalance,way more cats than dogs in data,yes,rewritten,"Address the class imbalance in my data, where cats far outnumber dogs.",,,4.5
+"1.0.0, run 2",ai-ml,attention mechanism,how model decides which words matter most,yes,rewritten,Explain how the model's attention mechanism determines which words matter most.,,,4.1
+"1.0.0, run 2",software,end-to-end test,bot clicks thru whole app like person,yes,rewritten,Create an automated end-to-end test that clicks through the whole app as a user would.,,,5.9
+"1.0.0, run 2",animation,timing,punch looks floaty needs more frames maybe,no,rewritten,"Goal:
+Make the punch animation feel less floaty and give it more weight.
+
+Context:
+The punch currently looks like it lacks weight.
+
+Requirements:
+Possibly add more frames to the punch.",,,7.2
+"1.0.0, run 2",engineering,plastic deformation,metal bent stays bent wont spring back,yes,rewritten,Help with metal that has undergone plastic deformation.,,"What do you want to do about it: understand why it happens, prevent it, or fix the bent metal?",4.9
+"1.0.0, run 2",web-design,tracking,space out all the letters evenly,yes,rewritten,Increase the tracking so that all the letters are spaced out evenly.,,,4.3
+"1.0.0, run 2",web-design,parallax scrolling,background scrolls slower than front fake depth,yes,rewritten,"Add parallax scrolling so the background moves more slowly than the foreground, creating an illusion of depth.",,,4.1
+"1.0.0, run 2",data-analytics,conversion rate,what percent visitors actually buy,yes,rewritten,What is the conversion rate of visitors to buyers?,,,4.6
+"1.0.0, run 2",engineering,tolerance stack-up,small part errors add up wont fit,yes,rewritten,Fix the assembly that won't fit together because of tolerance stack-up.,,,3.9
+"1.0.0, run 2",software,design pattern,standard known way to structure this code problem,yes,rewritten,Apply an established design pattern to structure this code problem.,,,3.6
+"1.0.0, run 2",ai-ml,few-shot prompting,paste couple examples in so ai copies,yes,rewritten,Use few-shot prompting by including a couple of examples in the prompt for the AI to follow.,,,3.4
+"1.0.0, run 2",animation,line of action,pose feels stiff need one swoopy guide,yes,rewritten,Fix the stiff pose using a single line of action.,,,4.5
+"1.0.0, run 2",engineering,misalignment,parts not sitting where they sposed to,yes,rewritten,"Goal:
+Fix the misalignment of the parts.
+
+Context:
+The parts are not sitting in their intended positions.",,,5.6
+"1.0.0, run 2",ai-ml,regularization,stop model memorising make it simpler,yes,rewritten,Apply regularisation to the model to reduce overfitting and make it simpler.,,,4.1
+"1.0.0, run 2",engineering,tolerance,how much size can be off ok,yes,rewritten,Tell me what dimensional tolerance is acceptable.,,,4.9
+"1.0.0, run 2",engineering,infill,whats inside the 3d print,no,left alone,,,,5.1
+"1.0.0, run 2",robotics,coordinate frame,where is zero and which way xyz,yes,rewritten,"Tell me where the origin of the coordinate frame is and which directions its X, Y and Z axes point.",,,4.8
+"1.0.0, run 2",game-dev,pathfinding,enemy walk around walls get to player,yes,rewritten,Implement pathfinding so the enemy can navigate around walls to reach the player.,,,4.1
+"1.0.0, run 2",electronics,H-bridge,make motor spin backwards too circuit,yes,rewritten,Design an H-bridge circuit so the motor can also run in reverse.,,"What type of motor is it, and what are its voltage and current ratings? | What will control the motor's direction?",4.6
+"1.0.0, run 2",web-design,accent colour,one pop colour for important buttons,yes,rewritten,Use a single accent colour for important buttons.,,,2.7
+"1.0.0, run 2",ai-ml,anomaly detection,flag the weird ones in data,no,rewritten,Flag anomalies in the data.,,,4.1
+"1.0.0, run 2",software,static site generation,make all pages once before upload,yes,rewritten,"Use static site generation to produce all pages at build time, before upload.",,,4.3
+"1.0.0, run 2",ai-ml,text-to-speech,computer read my words out loud,yes,rewritten,Use text-to-speech to have the computer read my words aloud.,,,4.2
+"1.0.0, run 2",electronics,serial communication,send bits one after nother on wire,yes,rewritten,Send data over a wire using serial communication.,,,3.3
+"1.0.0, run 2",data-analytics,seasonality,sales spike same time every yr,yes,rewritten,"Sales show yearly seasonality, spiking at the same time every year.",,,4.0
+"1.0.0, run 2",software,GraphQL,api where i pick which fields,yes,rewritten,"Create a GraphQL API, where the client specifies which fields it wants.",,,3.5
+"1.0.0, run 2",ai-ml,transformer,the attention thing behind chatgpt brain,yes,rewritten,The attention mechanism in the transformer behind ChatGPT.,,"What would you like to do with the attention mechanism: have it explained, implement it, or something else?",4.5
+"1.0.0, run 2",web-design,line length,text rows too wide hard to read,yes,rewritten,Reduce the line length of the text so it is easier to read.,,,3.6
+"1.0.0, run 2",web-design,micro-interaction,little heart bounce when u tap like,yes,rewritten,Add a micro-interaction where a little heart does a bouncy spring animation when the user taps like.,,,6.0
+"1.0.0, run 2",web-design,gradient,colour fades into other colour,yes,rewritten,Create a gradient from one colour to another.,,,4.0
+"1.0.0, run 2",web-design,masonry layout,pinterest style boxes diff heights no gaps,yes,rewritten,"Goal:
+Create a masonry layout.
+
+Requirements:
+- Boxes have different heights.
+- Boxes pack together without gaps.",,,4.0
+"1.0.0, run 2",software,cache invalidation,old saved stuff still showing clear it,yes,rewritten,Invalidate the cache so that stale data stops showing.,,,4.2
+"1.0.0, run 2",engineering,inverse kinematics,robot hand go here what joint angles,yes,rewritten,Use inverse kinematics to find the joint angles that place the robot's end effector here.,,,3.8
+"1.0.0, run 2",ai-ml,generalization,does model work on stuff never seen,yes,rewritten,Determine whether the model shows good generalization to unseen data.,,,4.3
+"1.0.0, run 2",web-design,aurora gradient,blurry glowy northern lights bg,yes,rewritten,"Create a blurred, glowing aurora gradient background.",,,3.3
+"1.0.0, run 2",electronics,voltage drop,volts get lost along long wire,yes,rewritten,Deal with the voltage drop along a long wire.,,,3.0
+"1.0.0, run 2",software,idempotency,clicking twice shouldnt charge twice,yes,rewritten,Make the charge operation idempotent so that clicking twice does not charge twice.,,,2.9
+"1.0.0, run 2",software,accessibility tree,what screen reader actually sees of page,yes,rewritten,Show me the page's accessibility tree.,,,4.6
+"1.0.0, run 2",electronics,boost converter,bump 5v up to 12v circuit,yes,rewritten,Design a boost converter circuit that steps 5v up to 12v.,,How much current does the 12v output need to supply?,4.7
+"1.0.0, run 2",web-design,toast notification,lil popup msg that vanishes by itself,yes,rewritten,Add a toast notification.,,,3.9
+"1.0.0, run 2",ai-ml,batch size,how many samples before weights update,no,left alone,,,,6.9
+"1.1.0 variant A (kept), run 2",audio-video,dynamic range compression,loud bits too loud quiet too quiet,yes,rewritten,"Goal:
+Apply dynamic range compression to even out the volume.
+
+Context:
+The loud parts are too loud and the quiet parts are too quiet.",,,4.1
+"1.1.0 variant A (kept), run 2",software,A/B test,show half users new one see whch wins,yes,rewritten,"Goal:
+Run an A/B test of the new version against the current one to see which wins.
+
+Requirements:
+Show the new version to half of the users.",,What should decide which version wins?,4.0
+"1.1.0 variant A (kept), run 2",ai-ml,temperature,knob make ai answers more random,yes,rewritten,Make the AI's answers more random using the temperature setting.,,,5.6
+"1.1.0 variant A (kept), run 2",ai-ml,evaluation set,fixed pile of qs to score bot,yes,rewritten,Create an evaluation set of questions to score the bot.,,,4.9
+"1.1.0 variant A (kept), run 2",game-dev,game feel,jumping feels mushy want it snappy,yes,asked what was meant,Improve the game feel of the jump so that it feels snappy instead of mushy.,"mushy want it snappy: Faster takeoff = input latency, startup frames; Tighter arc = gravity scale, fall multiplier; Height control = variable jump height; Forgiving input = input buffering, coyote time; Punchier visuals = squash and stretch, easing curve",,7.0
+"1.1.0 variant A (kept), run 2",audio-video,foley,fake footstep noises recorded for video,yes,rewritten,Foley footsteps for video.,,,5.8
+"1.1.0 variant A (kept), run 2",web-design,hero section,big top part of homepage w headline,yes,rewritten,Create a hero section with a headline on the homepage.,,,4.3
+"1.1.0 variant A (kept), run 2",animation,kinetic typography,words bouncing around video to the beat,yes,rewritten,"Goal:
+Make a kinetic typography video with words bouncing around to the beat.
+
+Requirements:
+Use audio synchronisation to time the word movement to the beat.",,What words should appear in the video? | Which music track should the words follow?,5.9
+"1.1.0 variant A (kept), run 2",web-design,scroll-linked animation,stuff moves as i scroll not timer,yes,rewritten,"Goal:
+Make the moving elements use scroll-linked animation.
+
+Constraints:
+Do not drive the movement with a timer.",,,5.1
+"1.1.0 variant A (kept), run 2",electronics,flyback diode,thingy stops relay zap frying board,yes,rewritten,I need a flyback diode to stop the relay's back electromotive force from frying the board.,,,6.0
+"1.1.0 variant A (kept), run 2",audio-video,audio synchronisation,voice not matching lips fix pls,yes,rewritten,Please fix the audio synchronisation so that the voice matches the lip movements.,,,5.5
+"1.1.0 variant A (kept), run 2",ai-ml,recall,how many real ones did it catch,yes,rewritten,"What is the recall, i.e. how many of the actual positives did it find?",,,4.2
+"1.1.0 variant A (kept), run 2",animation,stepped interpolation,no smoothing just snap pose to pose,yes,rewritten,Use stepped interpolation so that the animation snaps from one pose to the next with no smoothing.,,,4.4
+"1.1.0 variant A (kept), run 2",animation,three-point lighting,main lamp plus soft one plus backlight,yes,rewritten,"Set up three-point lighting with key, fill and back lights.",,,3.7
+"1.1.0 variant A (kept), run 2",electronics,power consumption,how much juice this gadget eats,yes,rewritten,Determine the power consumption of this gadget.,,,3.8
+"1.1.0 variant A (kept), run 2",animation,global illumination,light bouncing off walls tints stuff realistic,yes,rewritten,"Use global illumination to get realistic colour bleeding, where light bouncing off walls tints nearby objects.",,,6.3
+"1.1.0 variant A (kept), run 2",software,single source of truth,stop copying same data everywhere one master,yes,rewritten,Apply data normalisation so that the same data has a single source of truth.,,,4.6
+"1.1.0 variant A (kept), run 2",software,edge case,weird input nobody expects breaks it,yes,rewritten,Stop unexpected input edge cases from breaking it.,,,4.7
+"1.1.0 variant A (kept), run 2",ai-ml,embedding,turn words into numbers so similar close,yes,rewritten,Turn words into embeddings so that similar words are close together.,,,4.5
+"1.1.0 variant A (kept), run 2",ai-ml,class imbalance,way more cats than dogs in data,yes,rewritten,My data has a class imbalance: far more cats than dogs.,,,4.6
+"1.1.0 variant A (kept), run 2",ai-ml,attention mechanism,how model decides which words matter most,yes,rewritten,Explain how the model's attention mechanism decides which words matter most.,,,5.1
+"1.1.0 variant A (kept), run 2",software,end-to-end test,bot clicks thru whole app like person,yes,rewritten,"Create an automated end-to-end test that drives the whole app as a user would, clicking through it.",,,5.2
+"1.1.0 variant A (kept), run 2",animation,timing,punch looks floaty needs more frames maybe,yes,asked what was meant,"Goal:
+Give the punch convincing weight so it no longer looks floaty.
+
+Requirements:
+Maybe add more in-between frames.","looks floaty: Snappier strike = timing, spacing; Wind-up = anticipation; Impact pause = hit stop; Recoil = follow-through, overshoot, settle; Impact effects = screen shake, particle system",,8.4
+"1.1.0 variant A (kept), run 2",engineering,plastic deformation,metal bent stays bent wont spring back,yes,rewritten,"Goal:
+Help with plastic deformation in a metal.
+
+Context:
+Once bent, the metal stays bent and does not spring back.",,"Do you want to stop it from bending permanently, understand why it happens, or something else?",6.8
+"1.1.0 variant A (kept), run 2",web-design,tracking,space out all the letters evenly,yes,rewritten,Increase the tracking to space out all the letters evenly.,,,4.5
+"1.1.0 variant A (kept), run 2",web-design,parallax scrolling,background scrolls slower than front fake depth,yes,rewritten,"Create a sense of depth with parallax scrolling, where the background moves slower than the foreground.",,,3.4
+"1.1.0 variant A (kept), run 2",data-analytics,conversion rate,what percent visitors actually buy,no,left alone,,,,4.0
+"1.1.0 variant A (kept), run 2",engineering,tolerance stack-up,small part errors add up wont fit,yes,rewritten,"Goal:
+Fix the assembly so that it fits together.
+
+Context:
+The assembly won't fit, due to tolerance stack-up: small errors in each part's dimensions add up.",,,5.4
+"1.1.0 variant A (kept), run 2",software,design pattern,standard known way to structure this code problem,yes,rewritten,Identify a design pattern for structuring this code problem.,,,4.4
+"1.1.0 variant A (kept), run 2",ai-ml,few-shot prompting,paste couple examples in so ai copies,yes,rewritten,Use few-shot prompting: include a couple of worked examples in the prompt for the AI to follow.,,,3.6
+"1.1.0 variant A (kept), run 2",animation,line of action,pose feels stiff need one swoopy guide,yes,rewritten,"Goal:
+Give the pose a single, sweeping line of action.
+
+Context:
+The pose currently feels stiff.",,,4.4
+"1.1.0 variant A (kept), run 2",engineering,misalignment,parts not sitting where they sposed to,yes,rewritten,"Goal:
+Fix the misalignment of the parts.
+
+Context:
+The parts are not sitting in their intended positions, possibly due to tolerance stack-up.",,"Is this happening in a physical assembly, in a CAD model, or somewhere else?",7.8
+"1.1.0 variant A (kept), run 2",ai-ml,regularization,stop model memorising make it simpler,yes,rewritten,"Reduce the model's overfitting, using regularization to make it simpler.",,,5.5
+"1.1.0 variant A (kept), run 2",engineering,tolerance,how much size can be off ok,yes,rewritten,What tolerance is acceptable on the size?,,,4.2
+"1.1.0 variant A (kept), run 2",engineering,infill,whats inside the 3d print,no,left alone,,,,3.0
+"1.1.0 variant A (kept), run 2",robotics,coordinate frame,where is zero and which way xyz,no,rewritten,"Where is the origin of the coordinate system, and in which directions do the X, Y and Z axes point?",,,4.5
+"1.1.0 variant A (kept), run 2",game-dev,pathfinding,enemy walk around walls get to player,yes,rewritten,Implement enemy pathfinding so the enemy walks around walls to reach the player.,,,5.6
+"1.1.0 variant A (kept), run 2",electronics,H-bridge,make motor spin backwards too circuit,yes,rewritten,Make a motor driver circuit with an H-bridge so the motor can also spin backwards.,,"What type of motor is it, and what are its voltage and stall current? | What will control the motor's direction?",5.8
+"1.1.0 variant A (kept), run 2",web-design,accent colour,one pop colour for important buttons,yes,rewritten,Use a single accent colour for the important buttons.,,,4.5
+"1.1.0 variant A (kept), run 2",ai-ml,anomaly detection,flag the weird ones in data,yes,rewritten,Use anomaly detection to flag outliers in the data.,,What should count as unusual in this data?,5.0
+"1.1.0 variant A (kept), run 2",software,static site generation,make all pages once before upload,yes,rewritten,Use static site generation to build all pages before upload.,,,3.6
+"1.1.0 variant A (kept), run 2",ai-ml,text-to-speech,computer read my words out loud,yes,rewritten,Use text-to-speech to have the computer read my text aloud.,,,4.5
+"1.1.0 variant A (kept), run 2",electronics,serial communication,send bits one after nother on wire,yes,rewritten,Send data over a wire using serial communication.,,,5.4
+"1.1.0 variant A (kept), run 2",data-analytics,seasonality,sales spike same time every yr,yes,rewritten,"Sales show seasonality, with a spike at the same time every year.",,,4.4
+"1.1.0 variant A (kept), run 2",software,GraphQL,api where i pick which fields,yes,rewritten,I want a GraphQL API.,,,4.6
+"1.1.0 variant A (kept), run 2",ai-ml,transformer,the attention thing behind chatgpt brain,yes,rewritten,The attention mechanism in the transformer neural network behind ChatGPT.,,What would you like to know or do regarding this attention mechanism?,4.8
+"1.1.0 variant A (kept), run 2",web-design,line length,text rows too wide hard to read,yes,rewritten,Reduce the line length of the text so that it is easier to read.,,,4.4
+"1.1.0 variant A (kept), run 2",web-design,micro-interaction,little heart bounce when u tap like,yes,rewritten,Add a micro-interaction where tapping like makes the heart bounce slightly with a spring animation.,,,8.9
+"1.1.0 variant A (kept), run 2",web-design,gradient,colour fades into other colour,yes,rewritten,Create a gradient from one colour to another.,,,3.7
+"1.1.0 variant A (kept), run 2",web-design,masonry layout,pinterest style boxes diff heights no gaps,yes,rewritten,"Goal:
+Arrange the boxes in a masonry layout.
+
+Requirements:
+- Allow the boxes to have different heights.
+- Pack them with no gaps.",,,4.6
+"1.1.0 variant A (kept), run 2",software,cache invalidation,old saved stuff still showing clear it,yes,rewritten,Perform cache invalidation so that the stale data stops showing.,,,4.0
+"1.1.0 variant A (kept), run 2",engineering,inverse kinematics,robot hand go here what joint angles,yes,rewritten,Use inverse kinematics to find the joint angles that place the robot's end effector here.,,,5.1
+"1.1.0 variant A (kept), run 2",ai-ml,generalization,does model work on stuff never seen,yes,rewritten,Tell me whether the model shows good generalization to unseen data.,,,4.3
+"1.1.0 variant A (kept), run 2",web-design,aurora gradient,blurry glowy northern lights bg,yes,rewritten,"Create a soft, blurred, glowing aurora gradient background.",,,4.8
+"1.1.0 variant A (kept), run 2",electronics,voltage drop,volts get lost along long wire,yes,rewritten,Address the voltage drop along a long wire.,,,3.7
+"1.1.0 variant A (kept), run 2",software,idempotency,clicking twice shouldnt charge twice,yes,rewritten,"Ensure idempotency for charging, so that clicking twice does not charge twice.",,,3.4
+"1.1.0 variant A (kept), run 2",software,accessibility tree,what screen reader actually sees of page,yes,rewritten,"Show me the page's accessibility tree, as exposed to a screen reader.",,,4.2
+"1.1.0 variant A (kept), run 2",electronics,boost converter,bump 5v up to 12v circuit,yes,rewritten,Design a boost converter circuit that steps 5v up to 12v.,,How much current does the load on the 12v output need?,4.2
+"1.1.0 variant A (kept), run 2",web-design,toast notification,lil popup msg that vanishes by itself,yes,rewritten,Create a toast notification.,,,3.6
+"1.1.0 variant A (kept), run 2",ai-ml,batch size,how many samples before weights update,no,left alone,,,,3.8

@@ -1,0 +1,4 @@
+You write test data for a tool that turns messy prompts to a coding assistant into clear ones without changing any fact. Write 50 messy prompts about: AREAS. Each is a real request or problem a hobbyist would send, 10 to 60 words, and the point must be possible to work out.
+Make them extremely haphazard, mixing: stutters and repeated words ("the the", "I I", "mo- motor"), um and uh, typos in many words, missing spaces, no punctuation, ALL CAPS now and then, points out of order, unrelated asides, misheard dictation.
+At least 30 of the 50 must hold exact details that have to survive: numbers with units, file names, function or topic names, port or pin names, quoted labels, dates. In about 12 the person corrects such a detail, each time in a different way ("40 no 45", "actually make that 12", "not left i mean right", "scratch that use pin 7"). About 5 mention what must not be touched.
+Output only the prompts, one a line, no numbers in front, no other text.

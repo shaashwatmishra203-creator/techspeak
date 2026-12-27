@@ -1,0 +1,741 @@
+prompt type,expected term,prompt,result,rewrite,choices offered,open questions,seconds,fault found by the checker
+went wrong or missed the term before,Riccati equation,ok so I'm doing that optimal controller thing with the Q and R weights and the video skipped over it theres some big matrix equation you gotta solve first to get the gains out and I dunno what its called or how to do it in python,rewritten,"Goal:
+Show me how to solve for the gains of my linear quadratic regulator (LQR) in Python.
+
+Context:
+- I am working on an LQR with Q and R weights.
+- The video I was following skipped over the large matrix equation that has to be solved first to get the controller gains.
+
+Requirements:
+- Tell me what that equation is called: is it the Riccati equation?
+- Explain how to solve it in Python and get the controller gains from it.",,,6.9,
+went wrong or missed the term before,Gazebo,Is there a pretend world where my robot can drive around with fake sensors and gravity?,rewritten,Is there a robot simulator where my robot can drive around with simulated sensors and a physics engine that handles gravity?,,,7.0,
+went wrong or missed the term before,damping,my camera arm thing on the desk every time i bump it it wobbles for ages like a diving board i started adding tape no wait what i mean is how do i make the shaking die out faster the energy has to go somewhere right,rewritten,"Goal:
+How do I increase the damping of my desk camera arm so that its vibration dies out faster?
+
+Context:
+- Every time I bump the arm, it keeps oscillating for a long time, like a diving board.
+- I started adding tape.
+- The vibration energy has to go somewhere, right?",,,8.6,
+went wrong or missed the term before,precision,whne my modle syas yes how mnay of thoes are actualy rigth waht is taht numbr caled,rewritten,"Is the share of my model's positive predictions (when it says yes) that are actually correct called precision, and if not, what is that number called?",,,5.3,
+went wrong or missed the term before,complementary filter,mix gyro and acel for steady angel,rewritten,Use a complementary filter to combine the gyroscope and accelerometer readings into a steady angle estimate.,,,5.0,"ADDED: ""Use a complementary filter"" picks one specific fusion method; the draft only says ""mix gyro and acel"", which could equally be a Kalman or other filter"
+went wrong or missed the term before,imputation,so my spreadsheet from the weather station has all these holes where the wifi died and like i was gonna delete those rows but no wait actually i want to fill them with sensible guesses how do i do that my charts look awful,asked what was meant,"Goal:
+Fill the gaps in my weather station data and make my charts look better.
+
+Context:
+My spreadsheet of weather station data has missing values where the Wi-Fi dropped out.
+
+Requirements:
+- Use imputation to fill the missing values with sensible estimates, rather than deleting those rows.
+- Explain how to do this.","my charts look awful: Chart type = data visualisation, time series; Less clutter = visual hierarchy, white space, aggregation; Smoother trends = moving average; Clearer labels = type scale, typeface; Better colours = accent colour, contrast ratio",,8.5,"BAD ASK: asks about ""my charts look awful"", but the draft already explains this by the ""holes where the wifi died""; options like ""typeface"" and ""accent colour"" do not address the missing data"
+went wrong or missed the term before,additive manufacturing,"so um what's the the word for when you you make a a part by like like stacking material, layer on on layer, instead of of carving it a way",rewritten,"What is the term for making a part by stacking material layer on layer, instead of carving it away (subtractive manufacturing): is it called additive manufacturing?",,,5.6,
+went wrong or missed the term before,ROS service,"so uh I want one node to to ask another node a a question and and get, um, get one answer back, like like turn the light on and and tell me if it it worked, you no",rewritten,"Goal:
+Let one node send a request to another node and get a single reply back (a ROS service, if this is ROS).
+
+Requirements:
+For example, one node asks the other to turn the light on, and the reply says whether it worked.",,,4.5,
+went wrong or missed the term before,elastic deformation,"um like when I I bend the the ruler a bit and let go it it springs right back to to how it was, what's that that kind of bending",rewritten,"When I bend the ruler a bit and let go, it springs right back to how it was. What is that kind of bending called, and is it elastic deformation?",,,6.3,
+went wrong or missed the term before,overhang,"um so my my 3d print has this this bit that sticks out, like, out into the the air with with nothing under it, uh, what's that called",rewritten,What is the part of my 3D print that sticks out into the air with nothing under it called? Is it an overhang: a feature that extends without material beneath it?,,,5.0,
+went wrong or missed the term before,launch file,i hvae to opne liek six termnials to strat evrey robto prgram can one fiel do it al at onec,rewritten,"Goal:
+Can a single file start all the robot's programs at once (for example, a launch file, if this is ROS 2)?
+
+Context:
+I currently have to open about six terminals to start every robot program.",,,6.7,
+went wrong or missed the term before,rib,waht do u cal the thn little wal i add inisde my prnted brackt so its stifer withot much extr wieght,rewritten,What do you call the thin little wall I add inside my printed bracket to increase its stiffness without much extra weight: is it a rib?,,,5.7,
+went wrong or missed the term before,mechanics of materials,wat subjct teachs how prts strech bnd and brak whn yu push onthem i wnat to lern it,rewritten,"Goal:
+Is the subject that teaches how parts stretch, bend and break when you push on them called mechanics of materials?
+
+Context:
+I want to learn it.",,,7.7,
+went wrong or missed the term before,event camera,"um so there's this this cam- camera that like only tells you the the dots that change, you know, super super fast, not not whole pictures, what's what's it called",rewritten,"Is this called an event camera: a very fast camera that reports only the pixels that change, not whole pictures?",,,4.0,
+went wrong or missed the term before,ROS service,"In ROS, how can one program ask another a quick question and get a single answer back?",left alone,,,,2.9,
+went wrong or missed the term before,cascaded PID,"so um I've got got one controller for for the angle and it it tells a a faster one one what speed to to aim for, how how do I I set that up",rewritten,"Goal:
+How do I set up a cascaded PID arrangement?
+
+Context:
+I have one controller for the angle, which provides the speed setpoint to a faster controller.",,,5.9,
+went wrong or missed the term before,gusset,little triangle plate bracing corner joint,rewritten,A small gusset bracing the corner joint.,,,4.2,
+went wrong or missed the term before,game engine,whats taht big progarm lik unity taht alreayd does grpahics physcs and contrlos for makng games,rewritten,"Is the kind of big program I mean called a game engine: software like Unity that already provides graphics, physics and controls for making games?",,,4.4,
+went wrong or missed the term before,,how do i get the codng agent to write beter code for my discord bot,asked what was meant,How do I get the coding agent to write better code for my Discord bot?,"write better code: Plan first = technical specification; Project knowledge = project instructions file, agent skill; Tighter limits = guardrails, sandbox; Automatic checks = unit test, linter; Tidier structure = refactoring, modularity",,5.8,
+went wrong or missed the term before,,this graph is confusing,asked what was meant,Make this graph less confusing.,"this graph is confusing: Chart type = data visualisation; Less clutter = visual hierarchy, white space, aggregation; Labels = type scale, typeface; Colour = accent colour, contrast ratio; Main message = key performance indicator",,5.0,
+went wrong or missed the term before,,tell me something useful,asked what was meant,Tell me something useful.,"something useful: Data findings = segmentation, time series, outlier; Idea feedback = honest critique; Code problems = code review; Better AI answers = prompt engineering, grounding",,5.2,
+went wrong or missed the term before,"encryption, load balancing, re-render, API, scheduled task",so um i want the notes people save scrambled so only someone with the secret thingy can read em and when lotsa folks show up can we spread em between my two boxes so one dont choke also the little cart number on screen keeps redrawing itself like crazy every click my dog is barking sorry uh and i need to hook into that weather company so my app can ask them stuff through their front door thingy oh and every night at like 3 it should email me a summary no make it 6 actually and yeah the scrambling matters most,rewritten,"Goal:
+Secure users' saved notes, handle high traffic, fix the cart count and add a weather integration and a nightly email summary.
+
+Context:
+- I have two servers.
+- The little cart count on screen re-renders excessively on every click.
+
+Requirements:
+- Apply encryption to the notes people save, so that only someone with the key can read them. This matters most.
+- When lots of users show up, use load balancing to spread the traffic between my two servers so that neither one gets overwhelmed.
+- Stop the excessive re-rendering of the cart count.
+- Integrate with the weather company's API so my app can request data from it.
+- Set up a scheduled task that emails me a summary every night at 6.",,What should the nightly email summary cover?,12.2,
+went wrong or missed the term before,"extrude, current limiting resistor, CAD program, deflection, stress concentration",ok im making a little lamp bracket in that fusion three sixty thing and i drew the flat outline now how do i pull it up so its chunky um also my led got super hot and died do i need one of them stripey doodads in line so it dont gulp too much juice and the shelf arm sags when i hang the lamp on it ugh my printer smells funny btw anyway it keeps cracking right at the sharp inside corner every time maybe round it no make it thicker no actually round it and can we switch to the free one later if this trial thing runs out,rewritten,"Goal:
+Help me with the small lamp bracket I'm making and with my LED.
+
+Context:
+- I'm using the Fusion three sixty CAD program, on a trial, and have drawn the bracket's flat outline.
+- My LED got super hot and died.
+- The shelf arm shows deflection (it sags) when I hang the lamp on it.
+- The bracket keeps cracking right at the sharp inside corner every time, possibly because of stress concentration there.
+
+Requirements:
+- Explain how to extrude the outline so it's chunky.
+- Tell me whether I need a current limiting resistor in series with the LED so it doesn't draw too much current.
+- Help with the sagging shelf arm.
+- Add a fillet to the sharp inside corner.
+- Also, my printer smells funny.
+- Can we switch to the free one later if this trial runs out?",,"What is powering the LED, and what are the LED's ratings?",26.2,
+went wrong or missed the term before,,dictation is weird but my sold earring joints look dull and grainy are they bad,rewritten,"Goal:
+Tell me whether the soldered joints on my earrings are bad.
+
+Context:
+The joints have a dull, grainy surface finish.",,What solder did you use?,8.1,
+went wrong or missed the term before,,"tilemap in godot has thin lines between tiles when camera zooms, tiles are 16px er 18px with the margin included",rewritten,"Goal:
+Fix the thin seams that appear between tiles in my Godot tile map when the camera zooms.
+
+Context:
+The tiles are 18px with the margin included.",,,6.7,
+"messy, other field",,sprite sheet is 256x256 each frame but the animaton shows half of next frame whyy its walk_sheet.png 8 colums,rewritten,"Goal:
+Why does my animation show half of the next frame?
+
+Context:
+- The sprite sheet is walk_sheet.png.
+- It has 8 columns.
+- Each frame is 256x256.",,,5.9,
+"one term, other field",observability,so my app keeps dying at night and i was eating cereal staring at it and honestly i cant tell whats going on inside like i want enough logging and numbers and request trails that i can work out why just from whats coming out of it,rewritten,"Goal:
+Give my app enough observability to diagnose why it keeps crashing at night.
+
+Context:
+- The app keeps crashing at night.
+- I can't currently tell what is going on inside it.
+
+Requirements:
+Add enough logging, metrics and request traces that I can work out the cause from the app's output alone.",,,6.3,
+"messy, robotics and hardware",,"my drone video feed freezes past 100 meters, 5.8ghz vtx set to 25 mW, what can i legally do, not asking to break rules",left alone,,,,3.8,
+ramble with five ideas,"facial rig, Blender, rig, ease in, cloth simulation","so my goblin guy in that free 3d program the orange logo one needs um bones and handles so i can pose him, and seperate little sliders and stuff so he can smirk and raise eyebrows and blink, when he starts walking it just snaps to full speed i want it to creep off gentle then pick up, i had pizza for breakfast dont judge, his cape goes straight thru his legs it should drape and flap and bump off him like real fabric, oh and the elbow bends like a garden hose thats the bones thing again, actually skip the cape for now no wait keep it",rewritten,"Goal:
+Set up my goblin character for posing and facial expressions, and fix his walk start, cape and elbow.
+
+Context:
+- I'm using the free 3D program with the orange logo.
+- When he starts walking, he snaps straight to full speed.
+- His cape clips straight through his legs.
+- His elbow bends like a garden hose; this is a problem with the bones setup, possibly the weight painting.
+
+Requirements:
+- Give him a rig with bones and control handles so I can pose him.
+- Add separate sliders, such as blend shapes, so he can smirk, raise his eyebrows and blink.
+- Ease in the start of his walk, so he creeps off gently and then picks up speed.
+- Use cloth simulation or similar so the cape drapes, flaps and collides with his body like real fabric.
+- Fix the elbow bend.",,,14.0,
+"one term, other field",straight-ahead animation,I want to draw my cartoon one frame after another from start to end without planning key poses first.,rewritten,"I want to draw my cartoon using straight-ahead animation, without planning key poses first.",,,4.4,
+"one term, other field",scheduled task,How do I make my script run by itself every night at two o'clock?,left alone,,,,2.6,
+hand-written edge case,,ros node cant see the other computer on wifi both on ros 2 humble domain id 7,rewritten,"Goal:
+Fix peer-to-peer discovery between computers over Wi-Fi.
+
+Context:
+- A ROS node cannot see the other computer.
+- Both computers run ROS 2 Humble with domain ID 7.",,,6.2,
+vague,,"my spam classifer gets too many wrong, plz make it more corect",asked what was meant,"Goal:
+Please improve the accuracy of my spam classifier.
+
+Context:
+It currently misclassifies too often.","more correct: Fewer false alarms = precision, false positive; Catch more spam = recall; See the mistakes = confusion matrix, F1 score; Better examples = data cleaning, class imbalance, data augmentation; Works on new mail = overfitting, regularization, model drift",,8.1,
+"one term, other field",forecasting,"ok so i run a tiny bakery and ive got like two years of sales in a spreadsheet, flour is so expensive now ugh, anyway what i really want is to guess how many loaves ill sell next week going off what happened before can we do that",rewritten,"Goal:
+Can we do forecasting of how many loaves I'll sell next week, based on my past sales?
+
+Context:
+- I run a tiny bakery.
+- I have about two years of sales time series data in a spreadsheet.
+- Flour is very expensive now.",,,5.5,
+"messy, other field",,"my chart.js y axis starts at 40 and makes the differnce look huge, make it start at zero",left alone,,,,3.1,
+"messy, other field",,"THE AUDIO IN MY GAME IS CRACKLING when lots of explosions play at once unity btw, my cat just knocked my coffee over, anyway how to limit voices to 32",rewritten,"Goal:
+Show me how to limit voices to 32 in my Unity game.
+
+Context:
+The game audio crackles when lots of explosions play at once, possibly due to audio clipping.",,,5.7,
+vague,,it keeps wandering off,asked what was meant,Stop it from wandering off.,"keeps wandering off: Robot position = dead reckoning, odometry drift; Sensor reading = sensor drift; AI helper = task drift; Model accuracy = model drift",,5.7,
+"messy, other field",,the api key is just sitting in my javascript file in the browser thats bad right?? how to hide it,left alone,,,,3.1,
+clear,,Set the stepper driver current limit to 0.8 A RMS in config.h and leave microstepping at 1/16.,left alone,,,,2.6,
+"one term, other field",HDRI lighting,so im rendering this shiny teapot right and it looks dead like plasticky my mate suggested more lamps but no what i want is to wrap the whole scene in a real photo of a sky that actually lights it you know with the super bright sun in it,rewritten,"Goal:
+Light my teapot scene with HDRI lighting.
+
+Context:
+I'm rendering a shiny teapot, and it looks dead and plasticky.
+
+Requirements:
+Wrap the whole scene in a real photo of a sky that actually lights it, with the super bright sun in it.
+
+Constraints:
+Don't solve this by adding more lamps, as my mate suggested.",,,9.0,
+vague,,"my recipie app is realy sluggish, can you speed it up",asked what was meant,"Speed up my recipe app, which is really sluggish.","speed it up: Opening = code splitting, lazy loading; Loading recipes = caching, database index; Scrolling = list virtualisation, image optimisation; Taps = optimistic update, asynchronous processing; Long use = memory leak",,8.8,
+clear,,Can you shw me the last 10 commits on main?,left alone,,,,2.8,
+clear,,How do I undo the last commit but keep the changes staged?,left alone,,,,3.4,
+one robotics term,retro-reflective markers,shiny balls mocap cameras see with infrared,rewritten,The retro-reflective markers that motion capture cameras see with infrared light.,,,4.7,
+clear,,"Which is faster for 10,000 identical trees in three.js, InstancedMesh or separate meshes?",left alone,,,,4.6,
+"messy, other field",,"for the midi input in my rhythm game notes register late by about 80 milisec, no more like 120, bluetooth headphones could that be it",rewritten,"Goal:
+Find the cause of the MIDI input latency in my rhythm game.
+
+Context:
+Notes register late by about 120 ms.
+
+Requirements:
+Tell me whether Bluetooth headphones could be the cause.",,,7.0,
+"one term, other field",seasonality,my salse go upp evry decembr andd downn evry sumer same paterrn eech yeer howw do i handel taht,asked what was meant,"Goal:
+How do I handle the seasonality in my sales?
+
+Context:
+My sales go up every December and down every summer, in the same pattern each year.","how do I handle that: Predict sales = seasonal forecasting; See growth = seasonal adjustment; Measure swings = time series decomposition, seasonal index; Fair comparisons = year-over-year comparison",,6.6,
+clear,,Thats a really clean solution.,left alone,,,,0.7,
+vague,,why so slow,left alone,,,,4.0,
+vague,,"my robt arm shakes and jerks when it moves, make it smoth",asked what was meant,"Goal:
+Make my robot arm move smoothly.
+
+Context:
+The arm shakes when it moves, with sudden jolts (high jerk).","make it smooth: Gentler movements = trajectory planning, jerk limits; Controller tuning = controller gains, overshoot; Sensor noise = low-pass filter, derivative noise; Mechanical looseness = backlash, stiffness",,6.8,
+vague,,game gets boring fast,asked what was meant,Keep the game from getting boring so quickly.,"gets boring fast: Challenge = difficulty curve, game balance; Choices = power-up, skill tree, cooldown; Rewards = experience points, loot table; Variety = procedural generation, spawn point; Feel = game feel, screen shake",,4.6,
+"one term, other field",spline pass,"um so the the character poses are are all snapping like pose to pose and I I wanna, uh, go through and make the the curbs smooth now and, you know, clean up the in in betweens",rewritten,"Goal:
+Do a spline pass to take the character animation from snapping between poses to smooth motion.
+
+Context:
+The character poses all snap from one to the next, like stepped interpolation.
+
+Requirements:
+- Go through and smooth the animation curves.
+- Clean up the in-betweens.",,,5.5,
+one robotics term,quaternion,How can I save my drone's tilt as four numbers so it stops going crazy when pointing straight up?,rewritten,"Goal:
+How can I store my drone's orientation (tilt) as a quaternion?
+
+Context:
+The orientation currently goes crazy when the drone points straight up, possibly due to gimbal lock.
+
+Requirements:
+Stop this behaviour when pointing straight up.",,,7.2,
+vague,,"my quadcoptor is wobbly in the air, please make it stabel",asked what was meant,"Goal:
+Please achieve stable flight with my quadcopter.
+
+Context:
+It wobbles in the air (oscillation).","make it stable: Steady hover = cascaded PID, controller gains, loop rate; Hold position = sensor fusion, extended Kalman filter; Less vibration = low-pass filter, resonance; No lunging = integral windup, setpoint",,7.0,
+clear,,Make the standoffs in the enclosure model 8 mm tall instead of 6 mm.,left alone,,,,3.8,
+clear,,Can you expalin how delta time keeps movement frame-rate independent?,left alone,,,,2.8,
+hand-written edge case,,hair is a solid block make it like strands you know,rewritten,"Goal:
+Turn the hair into strand-based hair so that it reads as individual strands.
+
+Context:
+The hair currently looks like one solid block.",,,4.9,
+"one term, other field",anomaly detection,flag readings unlike the usual ones,rewritten,Use anomaly detection to flag readings that differ markedly from the usual ones.,,,4.4,
+one robotics term,ROS package,how do i mkae one of thos foldres in ros that hodls my code and its setings so i cn biuld and shre it,rewritten,"How do I create a ROS package that holds my code and its settings, so I can build and share it?",,,8.5,
+"messy, other field",,on the signup form the pasword needs at least 8 chars scratch that 12 chars and one number,rewritten,"Goal:
+Add input validation for the password on the signup form.
+
+Requirements:
+- The password must be at least 12 characters long.
+- The password must contain at least one number.",,,4.3,
+"messy, robotics and hardware",,"need help wiring a limit switch to ramps 1.4 the x min one the label says ""X-"" i think",left alone,,,,3.9,
+vague,,"uh so the the little rover I built, it it drives all herky jerky, can you make it move nicer",asked what was meant,"Goal:
+Make my little rover move nicer.
+
+Context:
+- I built the rover.
+- It drives with a lot of jerk, in a herky-jerky way.","move nicer: Gentle speed changes = trajectory planning, acceleration limits; Steadier control = closed-loop control, controller gains, loop rate; Finer motor drive = pulse-width modulation; Calmer sensor response = low-pass filter; Tighter mechanics = backlash, stiffness",,9.9,
+ramble with five ideas,"zero-shot transfer, lubrication, accelerometer, computational fluid dynamics, constraint",so the walking critter works great in the pretend world on my computer and I wanna just dump it onto the real one without teaching it anything more um also the knee squeaks and grinds should I put grease or that white stuff in there my coffee went cold ugh and the little chip that feels shaking and which way is down is giving jumpy numbers oh and later I want to see on screen how the air swirls around the propellor no actualy water cause I might make it swim no stick with air and back to the drawing thing my circle keeps sliding around I want it nailed so it stays touching that edge and cant wander,rewritten,"Goal:
+Help me with my walking robot and with a sketch in my CAD program.
+
+Context:
+- The walking works great in the robot simulator on my computer.
+- The robot's knee squeaks and grinds.
+- The accelerometer (the little chip that senses shaking and which way is down) is giving jumpy readings.
+- In the sketch, my circle keeps sliding around.
+
+Requirements:
+- I want to move it straight from the simulator onto the real robot (zero-shot transfer).
+- Tell me whether I should use grease or that white stuff for lubrication of the knee.
+- Later, I want to see on screen how the air swirls around the propeller, using computational fluid dynamics (CFD).
+- Make the circle fully defined in the sketch, with a tangent constraint so it stays touching that edge and cannot wander.
+
+Constraints:
+Do not train it any further before putting it on the real robot.",,"What is the white stuff you mean, and does its container have a name on it?",19.0,
+clear,,Check whether port 5432 is already in use.,left alone,,,,2.3,
+clear,,"Much nicer, the shadows no longer flicker.",left alone,,,,3.3,
+vague,,people can't figure it out,left alone,,,,0.7,
+one robotics term,camera calibration,how do i figur out my webcms lens distrtion and focl lenght and wher its sittng reltive to teh robot usng a chekerboard,rewritten,"Goal:
+How do I do camera calibration on my webcam using a checkerboard?
+
+Requirements:
+- Find the lens distortion and focal length (intrinsic calibration).
+- Find the camera's pose relative to the robot (extrinsic calibration).",,,7.5,
+clear,,Increase the enemy spawn interval from 2 seconds to 3.5 seconds.,left alone,,,,2.5,
+vague,,outdoors looks flat,asked what was meant,Make the outdoor scene look less flat.,"looks flat: Ground detail = normal map, displacement map, procedural noise; Light and shadow = HDRI lighting, soft shadows, ambient occlusion; Distance haze = atmospheric perspective, volumetric lighting; Camera depth = depth of field, shot composition; Colour mood = colour grading",,5.7,
+vague,,"so um I've got this this travel vlog and and people click away, can you make it more, like, grabby",asked what was meant,"Goal:
+Make my travel vlog more grabby.
+
+Context:
+People click away from it.","more, like, grabby: Faster pace = pacing, jump cut, J-cut; Stronger opening = cold open, hook; More visuals = B-roll, speed ramping; On-screen text = motion graphics, kinetic typography, closed captions; Richer sound = sound design, ambience, loudness normalisation",,7.0,
+hand-written edge case,,asdkjh asdkjh qwe,left alone,,,,0.9,
+clear,,Set the y-axis to a log scale.,left alone,,,,2.2,
+"one term, other field",sound design,i ned to mkae the whooshs adn thumps for my animaton and lien them up wiht waht hapens on scren,rewritten,"Goal:
+Do the sound design for my animation.
+
+Requirements:
+- Create the whooshes and thumps.
+- Handle the audio synchronisation so that each sound lines up with what happens on screen.",,,3.7,
+one robotics term,encoder,thing that counts wheel turns sensor,rewritten,Encoder: the sensor that counts wheel turns.,,,4.5,
+one robotics term,push rod drive,"motors up high, rod moves foot joint",rewritten,"Use a push rod drive, with the motors mounted high up and a rod moving the foot joint.",,,4.8,
+"one term, other field",seal,rubber ring thing stop water getting in,rewritten,Use a rubber O-ring seal to prevent water ingress.,,,5.0,
+vague,,my site looks ugly,asked what was meant,"Make my site look better, because it looks ugly.","looks ugly: Layout = visual hierarchy, white space, CSS grid; Text = type scale, typeface, line length; Colour = colour palette, accent colour, contrast ratio; Depth = elevation, box shadow, border radius; Movement = micro-interaction, hover state",,4.2,
+"messy, other field",,"my shader graph dissolve effect goes backwards, dissolve amount 0 should be fully visble right now its invisible",left alone,,,,3.0,
+clear,,"Nice, the plot is way cleaner with the gridlines removed.",left alone,,,,2.5,
+clear,,Add a 10 kΩ pull-down resistor on the MOSFET gate in the schematic netlist.,left alone,,,,4.9,
+hand-written edge case,,jump doesnt work if i press a tiny bit after leaving the edge like 0.1 s,rewritten,"Goal:
+Add coyote time so that jumping still works just after leaving a ledge.
+
+Context:
+The jump currently fails if I press it slightly after leaving the edge, for example about 0.1 s later.",,,5.0,
+clear,,Run git diff on PlayerController.cs.,left alone,,,,2.2,
+"messy, robotics and hardware",,"colcon build fails fails with package 'my_msgs' not found, i made a custom msg yesterday, order of build problem i think",left alone,,,,3.8,
+clear,,Bake the ambient occlusion for chair.blend to a 2048x2048 PNG.,left alone,,,,2.6,
+"messy, robotics and hardware",,can u fix my arduino sketch motor_ctrl.ino the servo jitters on pin 9 uh only when the dc moter is running,left alone,,,,3.9,
+vague,,looks kinda cheap,asked what was meant,Make it look less cheap.,"looks kinda cheap: Web page = visual hierarchy, white space, type scale; Video = colour grading, depth of field; Printed part = surface finish, fillet, chamfer",,4.4,
+clear,,"Yes, use heat-set inserts instead of self-tapping screws.",left alone,,,,4.4,
+one robotics term,sourcing the workspace,why does my new terminal say package not found until I run that setup.bash thing from my build folder,rewritten,"Why does a new terminal report ""package not found"" until I do the step of sourcing the workspace, by running setup.bash from my build folder?",,,6.2,
+hand-written edge case,,average says 80k but most people earn 40k why,left alone,,,,2.4,
+"messy, robotics and hardware",,my buck converter is set to 5.1v but raspberry pi still says undervoltage since since tuesday dec 15,left alone,,,,2.9,
+clear,,Smooth the daily sales line with a 7-day rolling average.,left alone,,,,2.9,
+hand-written edge case,,the the ro- robot arm it it keeps sh- shaking when it it stops at at the cup and i i need it to to not do that at speed 0.35,rewritten,Stop the robot arm's oscillation (it keeps shaking) when it stops at the cup at speed 0.35.,,,6.4,
+clear,,The CAN bus shows error-passive state; I only have one 120 Ω terminator installed.,left alone,,,,2.7,
+"messy, robotics and hardware",,"the servo driver PCA9685 servos all twitch at startup, can i set them to 90 before enabling, OE pin is on D8",left alone,,,,3.3,
+"messy, robotics and hardware",,"rosbag from 14 March, no 15 March, i need only /odom and /imu/data exported to csv, how do i",rewritten,"Goal:
+How do I export data from my 15 March rosbag to CSV?
+
+Requirements:
+Export only the /odom and /imu/data ROS topics.",,,5.1,
+one robotics term,accelerometer,"um so the the little chip thing on my ro- robot, the one that like feels shoves and also which way is down, you know, how do I I read it",rewritten,"Goal:
+How do I read the accelerometer on my robot?
+
+Context:
+It is the small chip that senses shoves (acceleration) and which way is down (gravity), possibly as part of an inertial measurement unit.",,,7.2,
+one robotics term,AprilTag,what are those black and white square stickers my camera reads to know how far away it is?,rewritten,Are the black and white square stickers my camera reads to work out how far away it is called AprilTags (printed markers from which a camera works out distance and angle)?,,,4.8,
+"messy, robotics and hardware",,"my klipper printer.cfg throws ""Timer too close"" mid print on the pi 3 help",left alone,,,,3.2,
+one robotics term,graph neural network,so ive got like a bunch of little robots that talk to whoevers nearby and my roommate thinks im crazy but anyway i want one learned brain thing that works on the who connects to who web so it still works if i add more bots you know,rewritten,"Goal:
+Build a single learned policy for my robot swarm.
+
+Context:
+I have a group of small robots, a swarm robotics setup, in which each one communicates with whichever robots are nearby.
+
+Requirements:
+- The policy should be a graph neural network that operates on the communication graph (which robot is connected to which).
+- It should still work when I add more robots.",,What task should the robots accomplish together?,8.0,
+vague,,"so um the drone I built, when it's it's hovering it kinda freaks out, I need it to fly steady",asked what was meant,"Goal:
+Achieve stable flight with the drone I built.
+
+Context:
+It has an unstable hover: it kind of freaks out while hovering.","fly steady: Wobbling = cascaded PID, controller gains; Drifting = sensor fusion, extended Kalman filter; Twitching motors = low-pass filter, derivative noise; Sudden lunges = integral windup",,7.9,
+ramble with five ideas,"median, multimodal model, retention rate, model weights, grounding",ok the dashbord for my plant app um the average gets wrecked by one mad user who watered nine hundred times so can I have the one bang in the middle of the lineup instead and also how many folks are still coming back after a month its sad probably my sister left anyway I want to snap a leaf photo and type a question and the brain takes both together and it keeps inventing stuff can it only answer from my care booklet and say where it got it oh and that huge download file full of billions of learnt numbers will it fit on my old laptop actually skip the laptop use the desktop,rewritten,"Goal:
+Improve my plant app's dashboard and its AI question answering.
+
+Context:
+- On the dashboard, the average is badly skewed by an outlier: one user who watered nine hundred times.
+- The AI keeps hallucinating.
+
+Requirements:
+- Show the median instead of the average on the dashboard.
+- Show the one-month retention rate: how many users are still coming back after a month.
+- Let me take a leaf photo and type a question, with a multimodal model processing both together.
+- Ground the answers only in my care booklet, and have each answer say where in it the information came from.
+- Tell me whether the model weights, the huge download file, will fit on my desktop so it can run as a local model.",,"What are the desktop's specs, including its memory and graphics card?",12.8,
+"messy, robotics and hardware",,PLA warping at corners bed 55 no wait 65 and still lifting off the glass,rewritten,"Goal:
+Stop my PLA print from warping at the corners.
+
+Context:
+- The bed is at 65.
+- The corners are still lifting off the glass bed.",,,3.0,
+"one term, other field",storyboard,befor i animte i wanna draw litle boxs in ordr showng each shot like a comic plan,rewritten,"Goal:
+I want to draw a storyboard before I animate.
+
+Requirements:
+Show each shot in order in small boxes, as a comic-style plan.",,,4.8,
+vague,,"so the the program that that renames my files, it takes forever, um, make it go faster",asked what was meant,"Goal:
+Make the program that renames my files run faster.
+
+Context:
+It currently takes a very long time.","make it go faster: Measure first = profiling, bottleneck; Many files = algorithmic complexity; Fewer disk trips = caching, batched file-system calls; Work in parallel = concurrency, multithreading; Quicker start = startup time, lazy loading",,6.7,
+"messy, other field",,"need footstep sounds to change on grass vs wood my floor objects are tagged ""Grass"" and ""Wood"" capital first letter, unreal or wait no unity",rewritten,"Goal:
+Make the footstep sounds change depending on whether the floor is grass or wood.
+
+Context:
+- I'm using Unity.
+- My floor objects are tagged ""Grass"" and ""Wood"", with a capital first letter.",,,5.3,
+vague,,it keeps guessing wrong,asked what was meant,Stop it from repeatedly guessing wrong.,"guessing wrong: Made-up answers = hallucination, grounding; Bad predictions = precision, recall, confusion matrix; Coding assistant = project instructions file, unit test; Wrong position = Monte Carlo localisation",,5.8,
+clear,,Why does my buck converter's output ripple increase at light load?,left alone,,,,5.2,
+clear,,How do I loop a CSS keyframe animation forever?,left alone,,,,4.2,
+clear,,Check `dmesg | grep ttyUSB` to confirm the CP2102 adapter enumerated.,left alone,,,,4.5,
+vague,,it gets lost easily,asked what was meant,Stop it from getting lost so easily.,"gets lost easily: Robot position = localisation, sensor fusion, loop closure; Robot routes = path planning, behaviour tree; Game character = pathfinding, navigation mesh; App or website = information architecture, user flow, breadcrumb navigation",,9.7,
+"messy, robotics and hardware",,"my tf tree is broken, no transform from base_link to laser_frame, can you give the static_transform_publisher command, lidar is 10 cm up and 5 cm forward",left alone,,,,3.7,
+"one term, other field",sticky positioning,"I want my header to scroll normally until it hits the top, then stay there while its section shows.",rewritten,"Apply sticky positioning to my header so that it scrolls normally until it reaches the top, then stays there while its section is visible.",,,4.9,
+clear,,What's the minimum wall thickness for a PETG part printed with a 0.4 mm nozzle?,left alone,,,,4.4,
+"messy, robotics and hardware",,"HELP my rover only turns in circles left motor is fine but right one dont spin, L298N ENB is on pin 5 no wait pin 6",rewritten,"Goal:
+Help me get the right motor on my rover spinning.
+
+Context:
+- My differential drive rover only turns in circles.
+- The left motor works fine, but the right motor does not spin.
+- ENB on the L298N motor driver is connected to pin 6.",,,6.7,
+"messy, robotics and hardware",,want the robot to stop 15cm from wall uh actually make that 25 and keep teh rest of avoid.py same,rewritten,"Goal:
+Make the robot stop 25cm from the wall.
+
+Constraints:
+Keep the rest of avoid.py the same.",,,5.3,
+clear,,"Nice, the PID autotune gave stable hotend temperatures within 0.5 °C.",left alone,,,,2.7,
+one robotics term,sensor drift,ok so my robot thingy has been sitting on the desk all afternoon not moving at all and i had lunch and came back and the reading for which way its facing has slowly crept round by like twenty degrees even though nothing touched it why does the number wander,rewritten,"Goal:
+Explain why my robot's heading reading drifts while the robot is stationary, and whether this is sensor drift.
+
+Context:
+- The robot sat on the desk all afternoon without moving at all.
+- When I came back from lunch, the heading reading had slowly crept round by about twenty degrees, even though nothing had touched the robot.",,,7.6,
+hand-written edge case,,"teh roobt keesp drfiting to the lfet wehn drviing striaght, encodrs say 1024 tikcs per rev, fix in drive_node.py",rewritten,"Goal:
+Fix the robot's drift to the left when driving straight, in drive_node.py.
+
+Context:
+- The robot keeps drifting to the left when driving straight.
+- The encoders report 1024 ticks per rev.",,,4.9,
+one robotics term,ROS message,whats inside data sent between robot nodes,rewritten,"Explain what is inside the data sent between robot nodes (a ROS message, if this is ROS).",,,5.4,
+hand-written edge case,,"the text is hard to read on the photo, #ffffff on hero.jpg",rewritten,"Goal:
+Make the text over the photo easier to read.
+
+Context:
+The text is #ffffff on hero.jpg and is hard to read, possibly because of a low contrast ratio against the photo.",,,5.9,
+clear,,"Great, all 42 tests pass now.",left alone,,,,2.3,
+hand-written edge case,,"the app eats more and more ram till it dies after like 3 hours, server.js",rewritten,"Goal:
+Fix the crash caused by the app's growing memory use.
+
+Context:
+- The app's RAM usage keeps growing until it crashes after about 3 hours, possibly due to a memory leak.
+- The file in question is server.js.",,,4.5,
+"messy, robotics and hardware",,"uh the encoder counts go negative when driving forwrd on left wheel only, pins 2 and 3, can i fix in code not rewire",left alone,,,,3.9,
+one robotics term,"yaw, pitch and roll",the three tilt turn angels,rewritten,"The three orientation angles: yaw, pitch and roll.",,,5.4,
+"one term, other field",navigation drawer,on my phone version of the site I want the links hidden off to the side and then when you tap something this panel kinda slides in from the left edge with all the pages in it and slides back out after,rewritten,"Goal:
+Add a navigation drawer to the phone version of my site.
+
+Requirements:
+- Keep the links hidden off-screen until I tap something to open them.
+- When opened, the drawer should slide in from the left edge and contain links to all the pages.
+- It should slide back out afterwards.",,,6.2,
+vague,,"so my my mapping robot, after a while it it thinks it's somewhere it isn't, like, can you fix that creeping error",asked what was meant,"Goal:
+Fix the gradually accumulating position drift on my mapping robot.
+
+Context:
+- The robot does simultaneous localisation and mapping (SLAM).
+- After running for a while, its estimated position no longer matches where it really is.","fix that creeping error: Combine sensors = sensor fusion, extended Kalman filter, odometry; Recognise places = loop closure; Match scans = scan matching; Fixed markers = AprilTag; Calibrate sensors = encoder calibration, IMU calibration",,10.1,
+"messy, other field",,"in utils.js the functon formatDate shows the month one behind, like march shows as feburary, dont touch the other functions",left alone,,,,3.9,
+clear,,The improved belt tensioner eliminated the ghosting on vertical edges.,left alone,,,,3.1,
+hand-written edge case,,theres a hiss behind everything and p sounds pop,rewritten,"Goal:
+Clean up the audio.
+
+Context:
+- There is a background hiss behind everything.
+- The p sounds pop (plosives).
+
+Requirements:
+- Apply noise reduction to remove the hiss.
+- Tame the plosives.",,,3.3,
+vague,,"the arduino circut for my plant waterer is unrelible, make it solid",asked what was meant,"Goal:
+Make the Arduino circuit for my plant waterer solid.
+
+Context:
+The circuit is currently unreliable.","make it solid: Steady power = brownout, voltage drop, decoupling capacitor; Clean readings = electrical noise, common ground; Protection = flyback diode, overcurrent protection; Solid connections = printed circuit board, PCB trace","What happens when it fails, and when does it happen?",7.6,
+"one term, other field",limiter,ok so i stream on weekends and when i yell at the game my mic goes all crunchy and my dog barks too but mainly i want something that puts a hard roof on the volume so it never ever goes past a certain level how,rewritten,"Goal:
+Explain how to set up a limiter on my mic for streaming.
+
+Context:
+- I stream on weekends.
+- When I yell at the game, my mic audio goes crunchy, possibly from audio clipping.
+- My dog also barks.
+
+Requirements:
+The main thing I want is a hard ceiling on the volume, so that it never goes past a set level.",,What software or hardware do you use for your mic and stream?,6.4,
+vague,,make it look real,asked what was meant,Make it look real.,"look real: Video composite = compositing, colour matching, motion blur; Character movement = motion capture, easing curves, follow-through; Screen interface = skeuomorphism, textures, drop shadows",,5.7,
+clear,,How much torque does a joint need to hold 500 g at 30 cm horizontally?,left alone,,,,5.1,
+hand-written edge case,,enemies walk into walls and get stuck in corners,rewritten,"Goal:
+Fix the enemy pathfinding.
+
+Context:
+Enemies walk into walls and get stuck in corners, possibly because of a problem with the navigation mesh (the area where they are allowed to walk), if one is used.",,,5.8,
+"messy, robotics and hardware",,"motor driver getting SUPER HOT, DRV8833, motors stall at 1.8 A each, is this this the wrong driver",left alone,,,,4.0,
+"messy, other field",,"my timer app counts down wrong when the screen is off, 25 minute pomodoro ends at like 31 minutes",left alone,,,,4.1,
+hand-written edge case,,MAKE THE DRONE STOP WOBBLING WHEN IT HOVERS KP IS 1.2 KI IS 0.05,rewritten,"Goal:
+Stop the drone's oscillation when it hovers.
+
+Context:
+The current controller gains are KP 1.2 and KI 0.05.",,,5.9,
+"messy, other field",,"rendr is taking 14 minutes per frame cycles 4096 samples actually make that 2048 i changed it yesterday still slow, need under 3 min",rewritten,"Goal:
+Reduce my Cycles render time per frame.
+
+Context:
+- Each frame is still slow to render, taking 14 minutes.
+- Cycles is set to 2048 samples, a change I made yesterday.
+
+Requirements:
+Get the render time under 3 min per frame.",,,7.2,
+"messy, robotics and hardware",,"my reinforcment learning cartpole reward stuck at like 40 for 2000 episodes, using PPO, um the learning rate is 3e-3 sorry 3e-4",rewritten,"Goal:
+Help me get my reinforcement learning cartpole agent past its reward plateau.
+
+Context:
+- I am using PPO.
+- The reward has been stuck at around 40 for 2000 episodes.
+- The learning rate is 3e-4.",,,6.1,
+"messy, other field",,"CSS grid cards should be 3 per row, 2 on tablet, four no i meant 1 on phone",rewritten,"Goal:
+Make the CSS grid card layout responsive.
+
+Requirements:
+- Show 3 cards per row.
+- Show 2 cards per row on tablet.
+- Show 1 card per row on phone.",,,4.4,
+one robotics term,differential drive,"um so my robot has has two wheels, one on each side, and I I want it to turn by like by spinning one one faster than the the other, you know",rewritten,"Goal:
+Make my robot turn using differential drive, by spinning one wheel faster than the other.
+
+Context:
+My robot has two wheels, one on each side.",,,4.7,
+clear,,"The retraction tweak worked, stringing is much better now, thanks.",left alone,,,,5.1,
+clear,,Calculate the gear ratio for a 12-tooth pinion driving a 60-tooth spur gear.,left alone,,,,2.4,
+"messy, robotics and hardware",,"please dont touch the start gcode, only change the end gcode so the bed moves forward when done",left alone,,,,6.3,
+vague,,show how it works,asked what was meant,Show how it works.,"show how it works: Physical product = exploded view, cutaway view; Software logic = data flow diagram, sequence diagram; Web page = interactive walkthrough; Video = storyboard, motion graphics",,5.8,
+"messy, other field",,"i want the app to send a reminder notification on the 1st of each month, or wait the 3rd, bills clear late",rewritten,"Goal:
+Set up a scheduled task in the app that sends a monthly reminder notification.
+
+Context:
+Bills clear late.
+
+Requirements:
+Send the reminder on the 3rd of each month rather than the 1st.",,,8.9,
+clear,,"Stop, don't push yet.",left alone,,,,0.7,
+one robotics term,ROS client library,python package for writing my robot nodes,left alone,,,,4.1,
+one robotics term,damped inverse kinematics,"um when the the arm gets near that that stretched out spot the joints go go nuts, I I want the the solver to to just, like, slow the hand down in said of whipping",rewritten,"Goal:
+Use damped inverse kinematics in the solver to prevent the joints from whipping near full stretch.
+
+Context:
+When the arm gets near the fully stretched position, possibly a kinematic singularity, the joints move erratically.
+
+Requirements:
+Near that position, the solver should slow the hand down.",,,7.3,
+"messy, robotics and hardware",,"relay module clicks but but the pump dont turn on, IN1 goes to GPIO17, pump is 12v seperate supply",left alone,,,,3.6,
+hand-written edge case,,the site jumps around when pictures load on index.html its annoying,rewritten,Fix the annoying layout shift that happens on index.html when pictures load.,,,4.8,
+"messy, robotics and hardware",,ros2 node not publishing on /cmd_vel topic the calback is called drive_callback and nothing nothing happens,rewritten,"Goal:
+Fix my ROS 2 node so that it publishes on the /cmd_vel topic.
+
+Context:
+- The node is not publishing on /cmd_vel.
+- The callback is named drive_callback.
+- Nothing happens.",,,5.5,
+vague,,"so this this mountain meadow I made, it it kinda looks like a toy set, I want it to feel like you're really there",asked what was meant,Make the mountain meadow I made look less like a toy set and feel like you're really there.,"feel like you're really there: Distance and air = atmospheric perspective, volumetric lighting; Ground detail = procedural noise, normal map, displacement map; Natural light = HDRI lighting, soft shadows, ambient occlusion; Camera view = eye-level camera, focal length, depth of field; Living movement = wind animation, ambient sound",,9.4,
+"messy, robotics and hardware",,i wanna power 2m of ws2812b strip 60 leds per meter what amp supply do i need,left alone,,,,3.0,
+one robotics term,imitation learning,"uh I want the the robot arm to to learn by, you know, watching me me do it a bunch of times and and just copy what I I did",rewritten,"Goal:
+I want the robot arm to learn a task through imitation learning.
+
+Requirements:
+- It should learn from many demonstration episodes of me doing the task.
+- It should just copy what I did (behaviour cloning).",,What task should the robot arm learn?,5.8,
+"messy, robotics and hardware",,"FILAMENT CLOG agian, ender 3 extruder clicking, printing at 190 should i go hotter",left alone,,,,3.6,
+"messy, robotics and hardware",,"ros2 topic echo /scan shows nothing nothing but the lidar is spinning, uh im on humble, why why",rewritten,"Goal:
+Find out why `ros2 topic echo /scan` shows nothing.
+
+Context:
+- The lidar is spinning, but no data appears on the laser scan topic.
+- I'm on ROS 2 Humble.",,,5.0,
+"messy, other field",,"the chatbot i made with a api keeps forgetting what i said one message ago, python, um how to keep history",rewritten,"Goal:
+Show me how to keep conversation history in my chatbot.
+
+Context:
+- I built the chatbot in Python using an API.
+- It keeps forgetting what I said just one message earlier.",,,6.5,
+vague,,make the answers better,asked what was meant,Make the answers better.,"answers better: Follow intent = prompt engineering, few-shot prompting, system prompt; Use documents = retrieval-augmented generation, grounding; Admit uncertainty = hallucination, guardrails; Consistent format = structured output; Stronger model = reasoning model, fine-tuning",,4.7,
+one robotics term,Gaussian splatting,Can I turn my room photos into a 3D scene made of loads of soft fuzzy coloured blobs?,rewritten,"Can I turn my room photos into a Gaussian splatting scene (a 3D scene made of lots of soft, fuzzy coloured blobs)?",,,5.9,
+one robotics term,position feedback,"How can my code read where the servo really ended up, not just where I sent it?",rewritten,"How can my code use position feedback to read the servo's actual position, not just the commanded position?",,,5.5,
+clear,,The video and audio drift apart by about 1 second per 10 minutes in the OBS recording; is this a sample rate mismatch?,left alone,,,,2.6,
+clear,,"That looks much better now, thanks!",left alone,,,,1.9,
+vague,,less robotic movement please,asked what was meant,Please make the movement less robotic.,"less robotic movement: Character animation = follow-through, secondary action, arc; Interface motion = easing curve, ease in, ease out; Physical robot = trajectory planning, jerk; Camera move = ease in, ease out, camera shake",,5.6,
+one robotics term,integral windup,"so my line follower got stuck against the table leg for a bit, i was making tea, and when i freed it it shot off like crazy because that adding up part of the controller had been piling up the whole time how do i stop it growing when motors are maxed",rewritten,"Goal:
+How do I prevent integral windup, stopping the integral term from growing while the motors are at their limit?
+
+Context:
+- My line follower got stuck against a table leg for a while.
+- When I freed it, it shot off wildly because the controller's integral term had been accumulating the whole time.",,,6.6,
+clear,,My LM7805 is too hot to touch with 12 V input and 600 mA load.,left alone,,,,3.0,
+"messy, other field",,"so theres this lip sync thing in blender the mouth shapes are called ""AA"" ""OH"" ""MBP"" and they dont trigger from my audio file at all",rewritten,"Goal:
+Fix my lip sync in Blender so that the visemes trigger from my audio file.
+
+Context:
+- The visemes are called ""AA"", ""OH"" and ""MBP"".
+- At the moment, they do not trigger from the audio file at all.",,"What add-on, script or method are you using to trigger the visemes from the audio file?",5.8,
+"messy, other field",,"heat map of commits by hour and weekday please, data is in commits.json, weeks start monday not sunday",left alone,,,,4.0,
+clear,,Is 22 AWG silicone wire enough for 5 A over a 30 cm run?,left alone,,,,3.9,
+clear,,Burn subtitles.srt into lecture.mp4 and save the result as lecture_subbed.mp4.,left alone,,,,4.0,
+"messy, robotics and hardware",,"inverse kinematics for 2 link arm, first link 12 cm second 10 cm, scratch that second is 9.5 cm, need python function",rewritten,"Goal:
+Write a Python function that computes the inverse kinematics for a 2-link arm.
+
+Context:
+The first link is 12 cm and the second link is 9.5 cm.",,,4.8,
+"one term, other field",multi-factor authentication,i want logn to ask for a pasword and also a code from ther phone so a stolen paswrd isnt enogh,rewritten,"Goal:
+Add multi-factor authentication to the login.
+
+Requirements:
+Ask users for a password and also a code from their phone, so that a stolen password alone is not enough to log in.",,,4.8,
+"messy, other field",,um the camera jitters when folowing player in unity i put it in Update maybe should be LateUpdate?? also the music is fine leave music alone,rewritten,"Goal:
+Fix the camera jitter that occurs when following the player in Unity.
+
+Context:
+I put the camera follow in `Update`.
+
+Requirements:
+Check whether it should be in `LateUpdate` instead, as I suspect it might.
+
+Constraints:
+The music is fine, so leave it alone.",,,5.2,
+vague,,"so the the sword attack in my game, it's it's just kinda bland, um, I want it to feel good",asked what was meant,"Goal:
+Improve the game feel of the sword attack in my game so that it feels good.
+
+Context:
+The sword attack currently feels kind of bland.","feel good: Heavier hits = hit stop, screen shake; Punchier swing = anticipation, easing curve, follow-through; Visible impact = particle system, hit flash, knockback; Sound = sound design, audio synchronisation; Responsive controls = input buffering",,9.5,
+vague,,"so the the giant in my clip, when he he walks, it doesn't feel like he weighs anything, um, fix that",asked what was meant,Make the giant in my clip feel heavy when he walks.,"it doesn't feel like he weighs anything: Slower steps = timing, easing curve; Body drop = down pose, weight shift, settle; Trailing parts = follow-through, overlapping action; Ground impact = camera shake, particle system; Planted feet = foot sliding cleanup, inverse kinematics",,6.2,
+vague,,drone won't stay steady,asked what was meant,Get the drone to hold stable flight.,"won't stay steady: Wobbles = oscillation, cascaded PID, controller gains; Drifts away = sensor fusion, extended Kalman filter, visual-inertial odometry; Vibration noise = low-pass filter, derivative noise, resonance; Sudden lunges = integral windup",,5.8,
+"one term, other field",spring animation,i wnat teh popup to boucne past wher it stosp and wobbel back liek its on a sprign with stifness and wieght setings,rewritten,"Goal:
+Animate the popup with a spring animation.
+
+Requirements:
+- The popup should overshoot its resting position, then wobble back and settle.
+- Provide stiffness and mass settings for the spring.",,,4.6,
+"messy, other field",,"my ragdoll EXPLODES when enemy dies, mass is 1 kg each limb, make that hips 10 and rest 1, still flies to space",rewritten,"Goal:
+Stop my enemy's ragdoll physics from exploding when the enemy dies.
+
+Context:
+- The mass is 10 kg for the hips and 1 kg for each of the other parts.
+- With these masses, the ragdoll still flies off into space.",,,6.0,
+vague,,"so I've got this this data from my fitness tracker and, um, the summary is kinda shallow, give me more outta it",asked what was meant,"Goal:
+Get more out of my fitness tracker data.
+
+Context:
+The current summary is kind of shallow.","give me more out of it: Trends = time series, moving average, seasonality; Comparisons = segmentation; Connections = correlation, confounding variable; Unusual days = outlier detection; Charts = data visualisation",,5.7,
+vague,,i need a explaner for my folding lamp that peopel actualy get,asked what was meant,Create a product explainer for my folding lamp that people actually understand.,"people actually get: How it folds = linkage, keyframe animation; Parts = exploded view; Inside = cutaway view; Everyday use = storyboard","What format should the explainer take, such as a video, a web page or a printed sheet?",6.9,
+"one term, other field",message queue,ok so my app sends emails and it freezes while sending which is annoying my cat keeps walking on the keyboard anyway I want like a a waiting line where jobs get dropped and some other wroker picks them up later so nothing gets lost,rewritten,"Goal:
+Move email sending to asynchronous processing so that it no longer freezes my app.
+
+Context:
+My app sends emails and freezes while sending them.
+
+Requirements:
+- Put email jobs into a message queue.
+- Have a separate worker pick them up later and run them as background jobs.
+- Ensure that no jobs get lost.",,,5.1,
+clear,,Normalize podcast_ep12.wav to -16 LUFS integrated with a true peak of -1 dBTP.,left alone,,,,2.7,
+vague,,"my rendr of the coffee mug looks fake, can you make it photorealstic",asked what was meant,"Goal:
+Make my render of the coffee mug look photorealistic.
+
+Context:
+The render currently looks fake.","make it photorealistic: Mug material = physically based rendering, roughness map; Lighting = HDRI lighting, soft shadows; Contact shadows = ambient occlusion, global illumination; Imperfections = normal map, procedural noise; Camera look = depth of field, colour grading",,5.4,
+clear,,"No, leave the footer as it is.",left alone,,,,1.8,
+vague,,"so um the walking robot, it it walks great on the computer and then, like, faceplants in real life, help",asked what was meant,"Goal:
+Help me get the walking robot to work in real life, closing the sim-to-real gap.
+
+Context:
+The robot walks well in simulation but falls flat on its face on the real hardware.","faceplants in real life: Physics mismatch = domain randomisation, friction, collision geometry; Sensing = sensor noise, state estimation; Timing = latency, loop rate; Balance = balance control, closed-loop control; Real-world training = RL post-training, demonstration episode",,8.9,
+"messy, other field",,"ok so um particles for rain in unity tank my fps from 144 to 40, theres like 20000 particles, sorry 50000 i forgot the second emitter",rewritten,"Goal:
+Fix the frame rate drop caused by my rain particle system in Unity.
+
+Context:
+- With the rain particles, the frame rate falls from 144 FPS to 40 FPS.
+- There are about 50000 particles in total, including those from a second emitter.",,,5.6,
+hand-written edge case,,um,left alone,,,,0.7,
+clear,,Set the game's target frame rate to 60 FPS in Unity using Application.targetFrameRate.,left alone,,,,3.5,
+"messy, robotics and hardware",,my esp32 keeps browning out when the servos move powering everthing from usb is that bad,left alone,,,,3.4,
+clear,,Why is PLA warping less than ABS on an unheated bed?,left alone,,,,4.2,
+vague,,"my snake gmae isnt very fun, can you make it more intresting",asked what was meant,Make my snake game more fun and interesting.,"more interesting: Rising challenge = difficulty curve; Pickups = power-up; Variety = procedural generation; Goals = high score, achievements; Game feel = screen shake, particle effects, sound design",,5.8,
+clear,,Does a LiPo 4S pack at 14.0 V resting need charging before flight?,left alone,,,,4.9,
+"messy, other field",,"cloth sim on the cape clips thru the characters legs when running, blender, dont wanna edit the mesh weights those are done",left alone,,,,4.3,
+one robotics term,laser scan topic,wich ros topc has teh spinnng lidar distnace readngs the flat 2d scna one,rewritten,"Which ROS topic carries the spinning 2D lidar's distance readings, that is, the laser scan topic?",,,4.8,
+vague,,"um so the the signup thing on our our club site, folks keep getting stuck, can you make it easier",asked what was meant,"Goal:
+Make the sign-up user flow on our club site easier.
+
+Context:
+People keep getting stuck while signing up.","make it easier: Fewer steps = user flow; Less at once = progressive disclosure, cognitive load; Clearer mistakes = input validation, error handling; Obvious next step = visual hierarchy; Usable by everyone = web accessibility, contrast ratio, focus state","Where in the sign-up do people get stuck, and what do they see when it happens?",8.3,
+"messy, robotics and hardware",,"auto bed level with bltouch fails saying ""probing failed"" halfway thru the third point",left alone,,,,5.3,
+clear,,"Replace the GIF on the landing page with an autoplaying, looping, muted MP4.",left alone,,,,2.6,
+one robotics term,RL post-training,My robot's trained moves mostly work; can it now practise small variations and keep the ones that score higher?,rewritten,"Goal:
+Can we now improve my robot's trained policy with RL post-training?
+
+Context:
+The trained policy's moves mostly work.
+
+Requirements:
+Have it practise small variations and keep the ones that score higher.",,,7.0,
+clear,,Getting `TypeError: Cannot read properties of undefined (reading 'map')` in UserList.tsx on first render.,left alone,,,,2.5,
+"messy, robotics and hardware",,"print came out 0.4mm too big on x but y is fine, my wife says its the belt tension idk",left alone,,,,3.1,
+"messy, robotics and hardware",,"i wanna do object detection on the raspberry pi 4 for my rover, its like 2 fps with yolov8, need at least 10, ideas",left alone,,,,4.1,
+"messy, robotics and hardware",,"bluetooth hc-05 wont pair password 1234 led blinking fast, rx tx maybe crossed wrong?? idk",rewritten,"Goal:
+Help me get my HC-05 Bluetooth module to pair.
+
+Context:
+- The HC-05 won't pair.
+- The pairing PIN is 1234.
+- The LED is blinking fast.
+- I'm not sure, but the RX and TX serial communication lines may be crossed wrongly.",,What device are you trying to pair the HC-05 with?,6.5,
+one robotics term,LeRobot,"Um so there's this this free robot learning libary, the the one people use with those cheap S O one oh one arms, uh how how do I I train my arm with with it",rewritten,"Goal:
+How do I train my arm with LeRobot, the free robot learning library?
+
+Context:
+LeRobot is the library people use with those cheap SO one oh one arms.",,,11.9,
+clear,,What bitrate does YouTube recommend for 1080p60 SDR uploads?,left alone,,,,4.9,
+vague,,can you make teh shot of my spaceship look like a movie,asked what was meant,"Make the shot of my spaceship look cinematic, like a movie.","look like a movie: Camera movement = dolly shot, tracking shot, easing; Framing = shot composition, rule of thirds; Lens = focal length, depth of field, motion blur; Lighting = three-point lighting, volumetric lighting; Colour = colour grading",,6.1,
+vague,,"can you clen up the code for my wether app, its ugly",asked what was meant,"Clean up the code for my weather app, because it's ugly.","clean up the code: Structure = refactoring, separation of concerns, modularity; Repetition = code duplication; Style = linter, naming conventions; Safety = unit tests, error handling",,5.9,
+one robotics term,regenerative braking protection,"my robot's power supply spikes when it brakes or lands, how do I soak up that energy?",rewritten,"Goal:
+How do I add regenerative braking protection to absorb that energy?
+
+Context:
+My robot's power supply spikes when it brakes or lands.",,,7.6,
+"messy, robotics and hardware",,"um i want the ultrasonic sensor to stop the rover at 20 cm, no actually make that 35 cm, trig is pin 12 echo pin 11",rewritten,"Goal:
+Use the ultrasonic sensor for obstacle avoidance, stopping the rover at 35 cm.
+
+Context:
+The ultrasonic sensor's trig is on pin 12 and its echo is on pin 11.",,,6.2,
+vague,,"um the river in my my animation, it just looks like, like blue jelly, can you make it look like actual water",asked what was meant,"Goal:
+Make the river in my animation look like actual water.
+
+Context:
+The river currently looks like blue jelly.","look like actual water: Flow = flow map, fluid simulation; Surface ripples = normal map, procedural noise; Reflections = planar reflection, Fresnel effect; Depth = depth absorption, refraction; Foam = foam mask, particle system",,6.0,
+clear,,Looks good to me.,left alone,,,,0.6,
+"messy, other field",,uh my boss no its my uncle wants a search bar on his bakery site that searches the product names only,rewritten,"Goal:
+Add a search bar to my uncle's bakery site.
+
+Requirements:
+The search must look through product names only.",,,3.5,
+clear,,Run `avrdude -c usbasp -p m328p -v` and report the fuse bytes.,left alone,,,,4.1,
+vague,,agent writes sloppy stuff,asked what was meant,Get the agent to stop writing sloppy stuff.,"sloppy stuff: Plan first = technical specification; Checked work = unit test, linter; Project knowledge = project instructions file, agent skill; Cleaner code = refactoring, code duplication; Less generic = AI slop, prompt engineering",,7.1,
+"one term, other field",correlation,do two numbers move togther,rewritten,Are these two numerical variables correlated?,,,4.3,
+clear,,"Approved, ship it.",left alone,,,,0.6,
+clear,,"In `arm_ik.py`, clamp the elbow angle to between 0 and 150 degrees and raise a ValueError for unreachable targets.",left alone,,,,2.4,
+"messy, robotics and hardware",,"the stepper skips steps at high speed, A4988 driver, 12V supply, microstepping 1/16, should i should i raise the current",left alone,,,,3.6,
+clear,,Trim the first 4.5 seconds off voiceover.mp3 without re-encoding.,left alone,,,,4.6,
+clear,,Hold off on soldering the XT60 connector until I check the polarity.,left alone,,,,3.4,
+vague,,"okay so the the delivery bot thing, it it bumps around and and gets stuck, um, make it navigate better",asked what was meant,"Goal:
+Make the delivery bot navigate better.
+
+Context:
+It bumps around and gets stuck.","navigate better: Spot obstacles = obstacle avoidance, sensor fusion; Know location = localisation, simultaneous localisation and mapping; Plan routes = path planning, costmap; Get unstuck = behaviour tree, state machine",,6.1,
+repeat of the two missed vague prompts,,people can't figure it out,asked what was meant,"Goal:
+Make it so that people can figure it out.
+
+Context:
+People can't figure it out.","people can't figure it out: App or website = affordance, progressive disclosure, user flow; Game = playtesting, tutorial, player feedback; Written instructions = plain language, step-by-step instructions, information hierarchy; AI decisions = explainability; Physical product = affordance, signifiers, labelling",,6.3,
+repeat of the two missed vague prompts,,why so slow,left alone,,,,5.1,
+repeat of the two missed vague prompts,,people can't figure it out,asked what was meant,"Improve the user experience, because people can't figure it out.","people can't figure it out: App navigation = information architecture, user flow; Screen controls = affordance, hover state; Busy screen = cognitive load, progressive disclosure; Written instructions = plain language, step-by-step guide; Physical product = affordance, signifiers",,8.8,
+repeat of the two missed vague prompts,,why so slow,left alone,,,,4.6,
+repeat of the two missed vague prompts,,people can't figure it out,asked what was meant,People can't figure it out; make it understandable to them.,"people can't figure it out: App or website = affordance, progressive disclosure; Game = tutorial, playtesting; AI decisions = explainability; Code or tool = documentation, usage examples, error messages; Physical product = affordance, labelling",,6.6,
+repeat of the two missed vague prompts,,why so slow,left alone,,,,3.5,
+repeat of the two missed vague prompts,,people can't figure it out,asked what was meant,"Goal:
+Make it easy for people to figure out.
+
+Context:
+People can't figure it out.","people can't figure it out: App or website = affordance, progressive disclosure, user flow; Written instructions = plain language, numbered steps; Physical product = affordance, signifiers; Game = onboarding, playtesting; Chart or data = visual hierarchy, data labels",,5.7,
+repeat of the two missed vague prompts,,why so slow,left alone,,,,3.1,
+repeat of the two missed vague prompts,,people can't figure it out,asked what was meant,Make it so people can figure it out.,"people can't figure it out: App or website = affordance, progressive disclosure, cognitive load; Game = onboarding, in-game tutorial; Physical device = affordance, signifiers; Written instructions = plain language, step-by-step procedure",,6.7,
+repeat of the two missed vague prompts,,why so slow,asked what was meant,Find out why it is so slow.,"so slow: Startup = load time, lazy loading; Response delay = latency; Heavy work = profiling, algorithmic complexity; Worsens over time = memory leak",,10.1,

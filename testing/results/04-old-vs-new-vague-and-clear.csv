@@ -1,0 +1,305 @@
+version,prompt is,area,prompt,result,rewrite,choices offered,open questions,seconds
+1.0.0,vague,3D and animation,make the walk cycle feel more alive,rewritten,Make the walk cycle feel more alive.,,What about the walk cycle currently feels lifeless to you?,5.9
+1.0.0,vague,3D and animation,can you make this more realistic,left alone,,,,4.7
+1.0.0,vague,3D and animation,it needs more weight,left alone,,,,4.4
+1.0.0,vague,websites,homepage shoud look more profesional,rewritten,Make the homepage look more professional.,,What about the current homepage looks unprofessional to you?,4.0
+1.0.0,vague,websites,"clean up the navbar, its ugly",rewritten,"Goal:
+Restyle the navbar to give it a cleaner, more minimalist look.
+
+Context:
+The navbar currently looks ugly.",,What looks ugly to you about the navbar?,6.8
+1.0.0,vague,websites,can you modernize the whole site,rewritten,Modernise the entire website.,,"What feels outdated about the site now, and what should ""modern"" mean for it: the visual design, the underlying code, or both? | Is there anything that must stay as it is, such as branding, content or page structure?",6.5
+1.0.0,vague,robots and drones,robot arm should move more naturally,rewritten,Make the robot arm's motion more natural.,,"What looks unnatural about the current motion (for example, jerky starts and stops, constant speed, straight-line paths, or joints all moving at once)? | Is this a physical robot arm or an animated or simulated one?",5.5
+1.0.0,vague,robots and drones,improve the hover stabilty,left alone,,,,4.7
+1.0.0,vague,games,make the jump feel better,rewritten,Improve the game feel of the jump.,,What feels wrong about the jump at the moment?,6.0
+1.0.0,vague,games,okay so like make the combat juicier,rewritten,Improve the game feel of the combat to make it juicier.,,,4.9
+1.0.0,vague,games,make it more fun,rewritten,Make it more fun.,,What currently feels unfun or missing when you use or play it?,5.8
+1.0.0,vague,audio and video,edit the intro so its more engaging,left alone,,,,3.1
+1.0.0,vague,audio and video,give this a more professional vibe,left alone,,,,6.7
+1.0.0,vague,code,make the backend more robust,rewritten,Improve the robustness of the backend.,,"What problems or failures are you seeing, or want the backend to withstand?",5.0
+1.0.0,vague,code,optimise this,left alone,,,,5.8
+1.0.0,vague,code,this feels hacky do it right,left alone,,,,3.8
+1.0.0,vague,data charts,the dashboard needs to look beter,rewritten,Improve the visual design of the dashboard.,,What about the dashboard's current appearance do you want improved?,4.5
+1.0.0,vague,data charts,make this more insightful,left alone,,,,4.9
+1.0.0,clear,conversation,yes go ahead,left alone,,,,4.2
+1.0.0,clear,conversation,"thanks, that's much better",left alone,,,,3.7
+1.0.0,clear,conversation,option 2 please,left alone,,,,3.8
+1.0.0,clear,conversation,nice work on the clean refactor,left alone,,,,3.5
+1.0.0,clear,3D and animation,set the cube's roughness to 0.2,left alone,,,,2.2
+1.0.0,clear,3D and animation,rename the Better_Rig collection to Rig_v2,left alone,,,,4.6
+1.0.0,clear,websites,why is the footer overlapping on mobile?,left alone,,,,4.2
+1.0.0,clear,websites,add smooth scrolling to the anchor links,left alone,,,,3.8
+1.0.0,clear,robots and drones,set max altitude to 30 meters,left alone,,,,5.2
+1.0.0,clear,robots and drones,check the battery voltage in the latest log,left alone,,,,3.4
+1.0.0,clear,games,double the player's jump height,left alone,,,,5.0
+1.0.0,clear,games,does the smooth camera setting affect aiming?,left alone,,,,4.9
+1.0.0,clear,audio and video,normalize the podcast audio to -16 LUFS,left alone,,,,4.7
+1.0.0,clear,code,run the tests again,left alone,,,,4.7
+1.0.0,clear,code,what does the retry decorator do?,left alone,,,,4.4
+1.0.0,clear,code,delete the unused import on line 4,left alone,,,,4.0
+1.0.0,clear,data charts,make the y-axis start at zero,left alone,,,,4.0
+1.0.0,clear,data charts,export the chart as a PNG,left alone,,,,4.0
+1.0.0,vague,3D and animation,"the render looks kinda cheap, fix it",rewritten,Improve the visual quality of the render so it no longer looks somewhat cheap.,,"What makes the render look cheap to you, for example the materials, lighting, colours or motion?",3.8
+1.0.0,vague,3D and animation,um make the camera move more cinematic,rewritten,Make the camera movement feel more cinematic.,,"What should feel more cinematic about the camera movement: for example, its path, speed changes, framing or handheld feel?",4.5
+1.0.0,vague,websites,make the landing page pop,rewritten,Make the landing page more visually striking.,,"What should stand out more on the landing page, or what currently feels flat to you?",5.3
+1.0.0,vague,websites,I want it to feel premium,rewritten,Give it a premium feel.,,"What does ""premium"" mean to you here: the visual style, the motion and interactions, the wording, or something else? | Is there an example that has the premium feel you have in mind?",4.5
+1.0.0,vague,websites,make this more user friendly,left alone,,,,4.5
+1.0.0,vague,robots and drones,make the drone fly smoother,rewritten,Make the drone's flight smoother.,,"What does the unsmooth flight look like: sudden jolts when starting or stopping, wobbling or jittering around the target position, abrupt movement between points along a path, or something else? | When does it happen: while hovering, during manual flight, or during autonomous flight?",7.0
+1.0.0,vague,robots and drones,the rover needs to be smarter about obstacles,rewritten,Improve the rover's obstacle avoidance.,,"What does the rover currently do when it encounters an obstacle, and what should it do differently?",3.7
+1.0.0,vague,robots and drones,"it's too twitchy, sort it out",left alone,,,,6.1
+1.0.0,vague,games,"enemies are dumb, make them smarter",rewritten,Improve the enemy AI so that enemies behave more intelligently.,,"What do the enemies currently do that seems dumb, and how would you like them to behave instead?",4.6
+1.0.0,vague,games,the level is boring,rewritten,"Make the level more engaging, as it currently feels boring.",,What makes the level feel boring to you when you play it?,4.7
+1.0.0,vague,audio and video,make the audio sound nicer,rewritten,Improve how the audio sounds.,,What about the current sound would you like to be different?,3.5
+1.0.0,vague,audio and video,"the voice sounds weird, fix that",rewritten,Fix the voice so it no longer sounds weird.,,What sounds weird about the voice? Describe what you hear and when it happens.,4.8
+1.0.0,vague,code,clean up this code,rewritten,Refactor this code.,,,4.3
+1.0.0,vague,code,refactor it so its nicer,left alone,,,,4.0
+1.0.0,vague,code,just make it work properly,left alone,,,,3.6
+1.0.0,vague,data charts,make the chart easier to read,left alone,,,,4.1
+1.0.0,vague,data charts,jazz up the graphs for the presentation,rewritten,Make the graphs for the presentation more visually appealing and lively.,,,5.4
+1.0.0,vague,data charts,it's too busy,left alone,,,,3.4
+1.0.0,clear,conversation,"looks good, ship it",left alone,,,,4.7
+1.0.0,clear,conversation,"no, keep the old one",left alone,,,,4.0
+1.0.0,clear,conversation,wow that animation is so smooth now,left alone,,,,5.1
+1.0.0,clear,conversation,"sounds good, continue",left alone,,,,2.8
+1.0.0,clear,3D and animation,render frames 1 to 120 at 1080p,left alone,,,,3.8
+1.0.0,clear,websites,change the header background to #1a1a2e,left alone,,,,4.6
+1.0.0,clear,websites,run the dev server,left alone,,,,3.6
+1.0.0,clear,websites,increase body font size to 18px,left alone,,,,3.9
+1.0.0,clear,robots and drones,lower the PID P gain to 0.8,left alone,,,,3.0
+1.0.0,clear,robots and drones,is the lidar publishing on /scan?,left alone,,,,3.3
+1.0.0,clear,games,cap the frame rate at 60,left alone,,,,2.6
+1.0.0,clear,audio and video,trim the first 5 seconds off intro.mp4,left alone,,,,4.3
+1.0.0,clear,audio and video,convert clean_take.wav to mp3,left alone,,,,4.0
+1.0.0,clear,code,"commit this with message ""fix login bug""",left alone,,,,2.4
+1.0.0,clear,code,is there a faster way than bubble sort here?,left alone,,,,3.9
+1.0.0,clear,code,check if npm run lint comes back clean,left alone,,,,5.0
+1.0.0,clear,data charts,switch the pie chart to a bar chart,left alone,,,,2.5
+1.0.0,clear,data charts,did the query get faster after indexing?,left alone,,,,2.6
+1.1.0 early build,vague,3D and animation,make the walk cycle feel more alive,asked what was meant,Make the walk cycle feel more alive.,"feel more alive: Body weight = weight shift, hip bob; Softer timing = easing curve, spacing; Trailing parts = follow-through, overlapping action; Small extras = secondary action; Personality = posture, exaggeration",,7.4
+1.1.0 early build,vague,3D and animation,can you make this more realistic,asked what was meant,Make this more realistic.,"more realistic: Surfaces = physically based rendering, normal map, roughness map; Lighting = global illumination, soft shadows, ambient occlusion; Movement = easing curve, follow-through, squash and stretch; Water = Gerstner waves, fluid simulation; Camera look = depth of field, motion blur, colour grading",,8.7
+1.1.0 early build,vague,3D and animation,it needs more weight,asked what was meant,Give it more weight.,"more weight: Movement build-up = anticipation, timing; Landing = squash and stretch, settle, overshoot; Impact effects = camera shake, particle system; Bolder text = font weight; More prominence = visual hierarchy",,6.1
+1.1.0 early build,vague,websites,homepage shoud look more profesional,asked what was meant,Make the homepage look more professional.,"more profesional: Clearer layout = visual hierarchy, white space, CSS grid; Consistent styling = design system, design tokens; Text = typeface, type scale, line length; Calmer colours = colour palette, accent colour, contrast ratio; Polished details = micro-interaction, hover state, easing curve",,4.5
+1.1.0 early build,vague,websites,"clean up the navbar, its ugly",asked what was meant,Clean up the navbar and improve its appearance.,"its ugly: Less clutter = minimalism, white space, visual hierarchy; Text = type scale, typeface; Colours = colour palette, accent colour, contrast ratio; Depth = elevation, box shadow, border radius; Interaction = hover state, micro-interaction",,5.1
+1.1.0 early build,vague,websites,can you modernize the whole site,asked what was meant,Modernise the whole site.,"modernize the whole site: Calm and simple = minimalism, white space, flat design; Glassy = glassmorphism, backdrop blur, aurora gradient; Tiled = bento grid, card layout, border radius; Bold = neubrutalism, kinetic typography; Current behaviour = responsive design, dark mode, view transition",,4.2
+1.1.0 early build,vague,robots and drones,robot arm should move more naturally,asked what was meant,Make the robot arm move more naturally.,"move more naturally: Gentle timing = trajectory planning, jerk limits, easing; Curved paths = joint-space interpolation, path blending; Less shaking = controller gains, overshoot; Less jitter = low-pass filter, loop rate; Mechanical play = backlash, stiffness",,5.4
+1.1.0 early build,vague,robots and drones,improve the hover stabilty,asked what was meant,Improve the hover stability.,"improve the hover stabilty: Less wobble = cascaded PID, controller gains, loop rate; Less drift = sensor fusion, extended Kalman filter, visual-inertial odometry; Less vibration = low-pass filter, resonance; Smoother recovery = integral windup, setpoint",,5.1
+1.1.0 early build,vague,games,make the jump feel better,asked what was meant,Improve the game feel of the jump.,"feel better: Forgiving controls = coyote time, input buffering; Jump arc = variable jump height, fall gravity multiplier; Body movement = squash and stretch, anticipation; Landing impact = particle system, screen shake; Sound = sound design, audio synchronisation",,5.8
+1.1.0 early build,vague,games,okay so like make the combat juicier,asked what was meant,Make the combat feel juicier.,"juicier: Heavier hits = hit stop, screen shake; Visual effects = particle system, hit flash; Livelier movement = anticipation, squash and stretch, easing curve; Punchier sound = sound design, audio synchronisation; Snappier controls = input buffering",,5.4
+1.1.0 early build,vague,games,make it more fun,asked what was meant,Make it more fun.,"more fun: Challenge = difficulty curve, game balance; Choices = power-up, skill tree, cooldown; Rewards = experience points, loot table, game checkpoint; Variety = procedural generation, spawn point; Feel = game feel, screen shake",,5.1
+1.1.0 early build,vague,audio and video,edit the intro so its more engaging,asked what was meant,Edit the intro to make it more engaging.,"more engaging: Stronger opening = hook, cold open; Faster pace = pacing, jump cut, J-cut; More visuals = b-roll, speed ramping; On-screen text = motion graphics, kinetic typography, closed captions; Richer sound = sound design, ambience, loudness normalisation",,5.4
+1.1.0 early build,vague,audio and video,give this a more professional vibe,asked what was meant,Give this a more professional feel.,"more professional vibe: Web or app = visual hierarchy, white space, type scale; Writing = formal register, concision; Slides or document = layout grid, typography, colour palette; Video = colour grading, pacing, sound design; Audio = noise reduction, equalisation, loudness normalisation",,4.7
+1.1.0 early build,vague,code,make the backend more robust,asked what was meant,Make the backend more robust.,"more robust: Bad input = input validation, edge case handling, error handling; Failing services = retry with backoff, circuit breaker, graceful degradation; Heavy load = rate limiting, load balancing, message queue; Testing = unit test, integration test, continuous integration; Visibility = logging, observability",,4.4
+1.1.0 early build,vague,code,optimise this,asked what was meant,Optimise this.,"optimise: Find bottleneck = profiling, bottleneck analysis; First load = code splitting, lazy loading; Response time = caching, database indexing, N+1 query removal; Heavy work = algorithmic complexity, asynchronous processing, background jobs; Memory use = memory leak fixes, garbage collection",,5.1
+1.1.0 early build,vague,code,this feels hacky do it right,asked what was meant,Rework this so it is done properly rather than in a hacky way.,"feels hacky: Structure = refactoring, separation of concerns, modularity; Repetition = code duplication, design pattern; Readability = linter, technical debt; Reliability = input validation, edge case, error handling; Safety net = unit test, integration test",,4.6
+1.1.0 early build,vague,data charts,the dashboard needs to look beter,asked what was meant,Make the dashboard look better.,"look beter: Clearer layout = visual hierarchy, white space, CSS grid; Better charts = data visualisation; Less clutter = aggregation, visual hierarchy; Colour = colour palette, accent colour, contrast ratio; Text and labels = type scale, typeface",,5.1
+1.1.0 early build,vague,data charts,make this more insightful,asked what was meant,Make this more insightful.,"more insightful: Compare groups = segmentation, cohort analysis; Change over time = time series, seasonality, moving average; Possible causes = correlation, confounding variable, A/B test; Trustworthiness = sample size, statistical significance, outlier",,4.3
+1.1.0 early build,clear,conversation,yes go ahead,left alone,,,,1.7
+1.1.0 early build,clear,conversation,"thanks, that's much better",left alone,,,,1.1
+1.1.0 early build,clear,conversation,option 2 please,left alone,,,,1.2
+1.1.0 early build,clear,conversation,nice work on the clean refactor,left alone,,,,2.6
+1.1.0 early build,clear,3D and animation,set the cube's roughness to 0.2,left alone,,,,2.7
+1.1.0 early build,clear,3D and animation,rename the Better_Rig collection to Rig_v2,left alone,,,,2.6
+1.1.0 early build,clear,websites,why is the footer overlapping on mobile?,left alone,,,,3.6
+1.1.0 early build,clear,websites,add smooth scrolling to the anchor links,left alone,,,,3.3
+1.1.0 early build,clear,robots and drones,set max altitude to 30 meters,left alone,,,,2.7
+1.1.0 early build,clear,robots and drones,check the battery voltage in the latest log,left alone,,,,2.7
+1.1.0 early build,clear,games,double the player's jump height,left alone,,,,2.4
+1.1.0 early build,clear,games,does the smooth camera setting affect aiming?,left alone,,,,2.9
+1.1.0 early build,clear,audio and video,normalize the podcast audio to -16 LUFS,left alone,,,,2.9
+1.1.0 early build,clear,code,run the tests again,left alone,,,,2.6
+1.1.0 early build,clear,code,what does the retry decorator do?,left alone,,,,2.8
+1.1.0 early build,clear,code,delete the unused import on line 4,left alone,,,,4.0
+1.1.0 early build,clear,data charts,make the y-axis start at zero,left alone,,,,2.8
+1.1.0 early build,clear,data charts,export the chart as a PNG,left alone,,,,2.6
+1.1.0 early build,vague,3D and animation,"the render looks kinda cheap, fix it",asked what was meant,Make the render look less cheap.,"looks kinda cheap: Surfaces = physically based rendering, roughness map, normal map, subsurface scattering; Lighting = HDRI lighting, soft shadows, ambient occlusion, global illumination; Imperfections = procedural noise, displacement map; Camera finish = depth of field, motion blur, colour grading; Clean image = denoising",,4.8
+1.1.0 early build,vague,3D and animation,um make the camera move more cinematic,asked what was meant,Make the camera move more cinematic.,"more cinematic: Smooth glide = easing curve, ease in, ease out; Push in = dolly shot; Follow subject = tracking shot; Handheld feel = camera shake; Film lens = focal length, depth of field, motion blur",,5.4
+1.1.0 early build,vague,websites,make the landing page pop,asked what was meant,Make the landing page pop.,"pop: Colour = accent colour, colour palette, contrast ratio; Layout = visual hierarchy, white space, hero section; Type = type scale, typeface; Depth = elevation, box shadow; Movement = micro-interaction, hover state, scroll-triggered animation",,5.5
+1.1.0 early build,vague,websites,I want it to feel premium,asked what was meant,Make it feel premium.,"feel premium: Page layout = white space, visual hierarchy, minimalism; Type and colour = type scale, tracking, colour palette; Interface movement = micro-interaction, easing curve, skeleton screen; Video finish = colour grading, sound design, motion graphics; Physical object = surface finish",,5.4
+1.1.0 early build,vague,websites,make this more user friendly,asked what was meant,Make this more user friendly.,"more user friendly: Finding things = information architecture, user flow; Less clutter = progressive disclosure, white space; Clear feedback = empty state, toast notification, hover state; Accessibility = web accessibility, contrast ratio, focus state",,4.6
+1.1.0 early build,vague,robots and drones,make the drone fly smoother,asked what was meant,Make the drone fly more smoothly.,"fly smoother: Less wobble = PID tuning, cascaded PID, loop rate; Less drift = sensor fusion, extended Kalman filter, visual-inertial odometry; Less vibration = low-pass filter, resonance; Gentler movements = trajectory planning, jerk limiting; Better recovery = integral windup, setpoint",,5.1
+1.1.0 early build,vague,robots and drones,the rover needs to be smarter about obstacles,asked what was meant,Make the rover smarter about obstacles.,"smarter about obstacles: Detecting obstacles = lidar, depth camera, object detection; Keeping distance = costmap, path planning; Moving obstacles = obstacle avoidance, model predictive control; Getting unstuck = behaviour tree, state machine; Knowing position = localisation, simultaneous localisation and mapping",,4.9
+1.1.0 early build,vague,robots and drones,"it's too twitchy, sort it out",asked what was meant,Reduce the twitchiness.,"too twitchy: Starts and stops = trajectory planning, jerk; Overreaction = controller gains, oscillation; Sensor jitter = derivative noise, low-pass filter; Lunging = integral windup; Loose mechanics = backlash, stiffness",,5.7
+1.1.0 early build,vague,games,"enemies are dumb, make them smarter",asked what was meant,Make the enemies behave more intelligently.,"make them smarter: Movement = pathfinding, navigation mesh, obstacle avoidance; Noticing = aggro range, raycasting; Deciding = behaviour tree, state machine; Teamwork = group AI, flanking; Difficulty = difficulty curve, game balance",,4.7
+1.1.0 early build,vague,games,the level is boring,asked what was meant,"Goal:
+Make the level more fun to play.
+
+Context:
+The level is boring.","boring: Challenge = difficulty curve, game balance; Choices = power-up, skill tree, cooldown; Rewards = experience points, loot table, game checkpoint; Variety = procedural generation, spawn point; Feel = game feel, screen shake",,4.4
+1.1.0 early build,vague,audio and video,make the audio sound nicer,asked what was meant,Make the audio sound nicer.,"sound nicer: Background noise = noise reduction, noise gate; Tone = equalisation; Loudness = dynamic range compression, loudness normalisation, limiter; Room echo = reverberation reduction; Mouth sounds = de-essing, plosive removal",,4.8
+1.1.0 early build,vague,audio and video,"the voice sounds weird, fix that",asked what was meant,Fix the weird-sounding voice.,"sounds weird: Tone = equalisation; Echo = reverberation; Noise = noise reduction, noise gate; Level = dynamic range compression, loudness normalisation, limiter; Mouth sounds = sibilance, plosive",,4.8
+1.1.0 early build,vague,code,clean up this code,asked what was meant,Clean up this code.,"clean up: Structure = refactoring, separation of concerns, modularity; Repetition = code duplication; Style = linter, naming conventions; Leftovers = dead code removal; Safety = unit tests, error handling",,5.7
+1.1.0 early build,vague,code,refactor it so its nicer,asked what was meant,Refactor it to make the code nicer.,"nicer: Structure = separation of concerns, modularity; Repetition = code duplication; Untangling = spaghetti code, control flow; Naming and style = naming conventions, linter",,4.8
+1.1.0 early build,vague,code,just make it work properly,asked what was meant,Make it work properly.,"work properly: Software crashes = error handling, input validation, edge case; Flaky circuit = brownout, decoupling capacitor, floating input; Real robot = domain randomisation, latency, camera calibration; AI model = overfitting, generalization",,5.9
+1.1.0 early build,vague,data charts,make the chart easier to read,asked what was meant,Make the chart easier to read.,"easier to read: Chart type = data visualisation; Less clutter = visual hierarchy, white space, aggregation; Labels = type scale, direct labelling; Colour = accent colour, contrast ratio; Main message = descriptive title, annotation",,4.2
+1.1.0 early build,vague,data charts,jazz up the graphs for the presentation,asked what was meant,Jazz up the graphs for the presentation.,"jazz up the graphs: Colour = accent colour, contrast ratio; Less clutter = visual hierarchy, white space; Clear message = key performance indicator, annotation; Chart type = data visualisation; Movement = build animation",,4.5
+1.1.0 early build,vague,data charts,it's too busy,asked what was meant,Make it less busy.,"too busy: Less at once = progressive disclosure, cognitive load; More breathing room = white space, spacing scale; Clearer priority = visual hierarchy; Calmer styling = colour palette, typographic scale; Easier finding = information architecture, grouping",,5.5
+1.1.0 early build,clear,conversation,"looks good, ship it",left alone,,,,1.1
+1.1.0 early build,clear,conversation,"no, keep the old one",left alone,,,,1.1
+1.1.0 early build,clear,conversation,wow that animation is so smooth now,left alone,,,,2.8
+1.1.0 early build,clear,conversation,"sounds good, continue",left alone,,,,1.5
+1.1.0 early build,clear,3D and animation,render frames 1 to 120 at 1080p,left alone,,,,2.7
+1.1.0 early build,clear,websites,change the header background to #1a1a2e,left alone,,,,2.7
+1.1.0 early build,clear,websites,run the dev server,left alone,,,,1.3
+1.1.0 early build,clear,websites,increase body font size to 18px,left alone,,,,2.7
+1.1.0 early build,clear,robots and drones,lower the PID P gain to 0.8,left alone,,,,2.7
+1.1.0 early build,clear,robots and drones,is the lidar publishing on /scan?,left alone,,,,2.6
+1.1.0 early build,clear,games,cap the frame rate at 60,left alone,,,,2.6
+1.1.0 early build,clear,audio and video,trim the first 5 seconds off intro.mp4,left alone,,,,2.7
+1.1.0 early build,clear,audio and video,convert clean_take.wav to mp3,left alone,,,,3.9
+1.1.0 early build,clear,code,"commit this with message ""fix login bug""",left alone,,,,2.5
+1.1.0 early build,clear,code,is there a faster way than bubble sort here?,left alone,,,,4.7
+1.1.0 early build,clear,code,check if npm run lint comes back clean,left alone,,,,2.7
+1.1.0 early build,clear,data charts,switch the pie chart to a bar chart,left alone,,,,2.7
+1.1.0 early build,clear,data charts,did the query get faster after indexing?,left alone,,,,2.7
+1.1.0 variant A (kept),vague,3D and animation,make the walk cycle feel more alive,asked what was meant,Make the walk cycle feel more alive.,"feel more alive: Timing = easing curve, spacing, timing; Weight = squash and stretch, settle; Trailing parts = follow-through, overlapping action; Personality = secondary action",,5.5
+1.1.0 variant A (kept),vague,3D and animation,can you make this more realistic,asked what was meant,Make this more realistic.,"more realistic: Movement = easing curve, anticipation, follow-through; Water = Gerstner waves, fluid simulation, Jacobian foam; Outdoor scene = displacement map, HDRI lighting, volumetric lighting",,5.1
+1.1.0 variant A (kept),vague,3D and animation,it needs more weight,asked what was meant,Give it more weight.,"needs more weight: Heavier movement = anticipation, timing, settle; Stronger impact = squash and stretch, camera shake, particle system; Bolder text = font weight, visual hierarchy; Deeper sound = low-end boost, layering; Physical mass = mass, centre of mass",,7.3
+1.1.0 variant A (kept),vague,websites,homepage shoud look more profesional,asked what was meant,Make the homepage look more professional.,"more profesional: Clearer layout = visual hierarchy, white space, CSS grid; Consistent style = design system, design tokens, type scale; Quieter design = minimalism, colour palette, accent colour; Better text = typeface, type scale, line length; Polished feel = micro-interaction, hover state, easing curve",,5.7
+1.1.0 variant A (kept),vague,websites,"clean up the navbar, its ugly",asked what was meant,"Clean up the navbar, which looks ugly.","clean up: Less clutter = progressive disclosure, white space; Clearer order = visual hierarchy, information architecture; Phone layout = responsive design, navigation drawer; Tidier code = refactoring, code duplication",,7.3
+1.1.0 variant A (kept),vague,websites,can you modernize the whole site,asked what was meant,Modernize the whole site.,"modernize: Calm and simple = minimalism, white space, flat design; Glassy = glassmorphism, backdrop blur, aurora gradient; Tiled = bento grid, card layout, border radius; Bold = neubrutalism, kinetic typography; Current behaviour = responsive design, dark mode, view transition",,5.2
+1.1.0 variant A (kept),vague,robots and drones,robot arm should move more naturally,asked what was meant,Make the robot arm move more naturally.,"move more naturally: Gentle starts = trajectory planning, jerk limiting; Less twitching = controller gains, overshoot, low-pass filter; Human-like paths = minimum-jerk trajectory, joint-space interpolation; Expressive movement = anticipation, follow-through, easing curve; Mechanical slop = backlash, stiffness",,5.6
+1.1.0 variant A (kept),vague,robots and drones,improve the hover stabilty,asked what was meant,Improve the hover stability.,"improve the hover stabilty: Less wobble = cascaded PID, controller gains, loop rate; Less drift = sensor fusion, extended Kalman filter, visual-inertial odometry; Less vibration = low-pass filter, resonance; Gust recovery = integral windup, setpoint",,6.0
+1.1.0 variant A (kept),vague,games,make the jump feel better,asked what was meant,Improve the game feel of the jump.,"feel better: Forgiving controls = input buffering, coyote time; Jump arc = gravity scale, variable jump height; Body motion = squash and stretch, anticipation; Landing impact = screen shake, particle system; Sound = sound design, audio synchronisation",,5.7
+1.1.0 variant A (kept),vague,games,okay so like make the combat juicier,asked what was meant,Improve the game feel of the combat.,"juicier: Heavier hits = hit stop, screen shake; Hit effects = particle system, hit flash; Attack motion = anticipation, easing curve, squash and stretch; Snappier controls = input buffering; Sound = sound design, audio synchronisation",,5.1
+1.1.0 variant A (kept),vague,games,make it more fun,asked what was meant,Make it more fun.,"more fun: Challenge = difficulty curve, game balance, playtesting; Choices = power-up, skill tree, cooldown; Rewards = experience points, loot table, game checkpoint; Variety = procedural generation, spawn point; Game feel = game feel, screen shake",,6.0
+1.1.0 variant A (kept),vague,audio and video,edit the intro so its more engaging,asked what was meant,Edit the intro so it is more engaging.,"more engaging: Faster pace = pacing, jump cut, J-cut; More visuals = b-roll, speed ramping; On-screen text = motion graphics, kinetic typography, closed captions; Richer sound = sound design, ambience, loudness normalisation; Polished look = colour grading, white balance, image stabilisation",,5.8
+1.1.0 variant A (kept),vague,audio and video,give this a more professional vibe,asked what was meant,Give this a more professional feel.,"more professional vibe: Web page = visual hierarchy, white space, type scale; Video = pacing, colour grading, sound design; Audio = noise reduction, equalisation, loudness normalisation; Writing = formal register, concision, consistent tone",,7.1
+1.1.0 variant A (kept),vague,code,make the backend more robust,asked what was meant,Make the backend more robust.,"more robust: Bad input = input validation, edge cases, error handling; Failing services = retry with backoff, circuit breaker, graceful degradation; Heavy load = rate limiting, load balancing, message queue; Testing = unit tests, integration tests, continuous integration; Visibility = logging, observability",,4.6
+1.1.0 variant A (kept),vague,code,optimise this,asked what was meant,Optimise this.,"optimise this: Find bottleneck = profiling, bottleneck analysis; First load = code splitting, lazy loading, content delivery network; Responses = caching, database indexing, N+1 query; Heavy work = asynchronous processing, background jobs, algorithmic complexity; Memory = memory leak, garbage collection",,4.9
+1.1.0 variant A (kept),vague,code,this feels hacky do it right,asked what was meant,"Redo this properly, because it feels hacky.","this feels hacky do it right: Proper fix = root cause analysis; Structure = refactoring, separation of concerns, modularity; Repetition = code duplication, design pattern; Reliability = input validation, error handling, edge cases; Safe changes = unit tests, integration tests",,5.7
+1.1.0 variant A (kept),vague,data charts,the dashboard needs to look beter,asked what was meant,Make the dashboard look better.,"look beter: Layout = visual hierarchy, white space, CSS grid; Chart types = data visualisation; Less clutter = aggregation, visual hierarchy; Readable text = type scale, typeface; Colour = colour palette, accent colour, contrast ratio",,5.3
+1.1.0 variant A (kept),vague,data charts,make this more insightful,asked what was meant,Make this more insightful.,"more insightful: Compare groups = segmentation, cohort analysis; Trends over time = time series, seasonality, moving average; Likely causes = correlation, confounding variables, A/B test; Trustworthiness = sample size, statistical significance, outliers",,5.1
+1.1.0 variant A (kept),clear,conversation,yes go ahead,left alone,,,,1.1
+1.1.0 variant A (kept),clear,conversation,"thanks, that's much better",left alone,,,,1.2
+1.1.0 variant A (kept),clear,conversation,option 2 please,left alone,,,,1.1
+1.1.0 variant A (kept),clear,conversation,nice work on the clean refactor,left alone,,,,2.5
+1.1.0 variant A (kept),clear,3D and animation,set the cube's roughness to 0.2,left alone,,,,3.6
+1.1.0 variant A (kept),clear,3D and animation,rename the Better_Rig collection to Rig_v2,left alone,,,,2.8
+1.1.0 variant A (kept),clear,websites,why is the footer overlapping on mobile?,left alone,,,,3.9
+1.1.0 variant A (kept),clear,websites,add smooth scrolling to the anchor links,left alone,,,,3.2
+1.1.0 variant A (kept),clear,robots and drones,set max altitude to 30 meters,left alone,,,,3.0
+1.1.0 variant A (kept),clear,robots and drones,check the battery voltage in the latest log,left alone,,,,2.7
+1.1.0 variant A (kept),clear,games,double the player's jump height,left alone,,,,2.5
+1.1.0 variant A (kept),clear,games,does the smooth camera setting affect aiming?,left alone,,,,3.1
+1.1.0 variant A (kept),clear,audio and video,normalize the podcast audio to -16 LUFS,left alone,,,,3.5
+1.1.0 variant A (kept),clear,code,run the tests again,left alone,,,,2.6
+1.1.0 variant A (kept),clear,code,what does the retry decorator do?,left alone,,,,2.8
+1.1.0 variant A (kept),clear,code,delete the unused import on line 4,left alone,,,,2.6
+1.1.0 variant A (kept),clear,data charts,make the y-axis start at zero,left alone,,,,2.8
+1.1.0 variant A (kept),clear,data charts,export the chart as a PNG,left alone,,,,2.7
+1.1.0 variant A (kept),vague,3D and animation,"the render looks kinda cheap, fix it",asked what was meant,Fix the render so that it no longer looks cheap.,"looks kinda cheap: Surfaces = physically based rendering, normal map, roughness map; Lighting = HDRI lighting, soft shadows, global illumination; Imperfections = procedural noise, displacement map; Camera finish = depth of field, motion blur, colour grading; Grain = denoising",,5.1
+1.1.0 variant A (kept),vague,3D and animation,um make the camera move more cinematic,asked what was meant,Make the camera movement more cinematic.,"more cinematic: Smooth speed = easing curve, ease in, ease out; Camera path = dolly shot, tracking shot; Framing = shot composition, rule of thirds, staging; Lens look = focal length, depth of field, motion blur; Handheld feel = camera shake",,5.3
+1.1.0 variant A (kept),vague,websites,make the landing page pop,asked what was meant,Make the landing page pop.,"pop: Bolder colour = accent colour, contrast ratio; Stronger opening = hero section, visual hierarchy, type scale; More depth = elevation, box shadow; Movement = micro-interaction, scroll-triggered animation; Breathing room = white space, minimalism",,4.9
+1.1.0 variant A (kept),vague,websites,I want it to feel premium,asked what was meant,Make it feel premium.,"feel premium: Web layout = white space, visual hierarchy, type scale; Interface movement = micro-interaction, easing curve, skeleton screen; Video finish = colour grading, sound design, motion graphics; Physical product = surface finish",,5.1
+1.1.0 variant A (kept),vague,websites,make this more user friendly,asked what was meant,Make this more user friendly.,"more user friendly: Finding things = information architecture, user flow; Less clutter = progressive disclosure, cognitive load, white space; Clear feedback = empty state, toast notification, hover state; Accessibility = web accessibility, contrast ratio, focus state",,4.8
+1.1.0 variant A (kept),vague,robots and drones,make the drone fly smoother,asked what was meant,Make the drone fly more smoothly.,"fly smoother: Less wobble = cascaded PID, controller gains, loop rate; Gentler movements = trajectory planning, jerk limits; Less drifting = sensor fusion, extended Kalman filter, visual-inertial odometry; Less vibration = low-pass filter, resonance",,5.7
+1.1.0 variant A (kept),vague,robots and drones,the rover needs to be smarter about obstacles,asked what was meant,Make the rover's obstacle avoidance smarter.,"smarter about obstacles: Seeing obstacles = lidar, depth camera, object detection; Keeping clearance = costmap; Better routes = path planning, model predictive control; Getting unstuck = behaviour tree, state machine; Safety stop = collision detection, control barrier function",,6.7
+1.1.0 variant A (kept),vague,robots and drones,"it's too twitchy, sort it out",asked what was meant,Fix the excessive twitchiness.,"too twitchy: Planned path = trajectory planning, jerk; Controller = controller gains, damping, overshoot; Sensor noise = low-pass filter, derivative noise; Mechanics = backlash, stiffness",,7.6
+1.1.0 variant A (kept),vague,games,"enemies are dumb, make them smarter",asked what was meant,Make the enemies behave more intelligently.,"make them smarter: Movement = pathfinding, navigation mesh, obstacle avoidance; Noticing = aggro range, raycasting; Decisions = behaviour tree, state machine; Teamwork = group AI, flanking; Fair challenge = difficulty curve, game balance",,6.1
+1.1.0 variant A (kept),vague,games,the level is boring,asked what was meant,"Goal:
+Make the level more fun to play.
+
+Context:
+The level is boring.","boring: Challenge = difficulty curve, game balance, playtesting; Choices = power-up, cooldown; Rewards = experience points, loot table, game checkpoint; Variety = procedural generation, spawn point; Feel = game feel, screen shake",,5.0
+1.1.0 variant A (kept),vague,audio and video,make the audio sound nicer,asked what was meant,Make the audio sound nicer.,"sound nicer: Background noise = noise reduction, noise gate; Tone = equalisation; Volume level = dynamic range compression, loudness normalisation, limiter; Room echo = reverberation; Mouth sounds = sibilance, plosive",,4.2
+1.1.0 variant A (kept),vague,audio and video,"the voice sounds weird, fix that",asked what was meant,Fix the weird-sounding voice.,"the voice sounds weird: Tone = equalisation; Noise = noise reduction, noise gate; Room echo = de-reverberation; Distortion = de-clipping, headroom; Robotic sound = processing artefacts, text-to-speech",,5.7
+1.1.0 variant A (kept),vague,code,clean up this code,asked what was meant,Clean up this code.,"clean up: Structure = refactoring, separation of concerns, modularity; Repetition = code duplication; Style = linter, naming conventions; Safety = unit test, error handling; Leftovers = dead code removal",,4.8
+1.1.0 variant A (kept),vague,code,refactor it so its nicer,asked what was meant,Refactor it to make it nicer.,"nicer: Structure = separation of concerns, modularity; Repetition = code duplication, design pattern; Readability = naming conventions, linter; Safety = unit test, error handling",,5.4
+1.1.0 variant A (kept),vague,code,just make it work properly,asked what was meant,Make it work properly.,"work properly: No crashes = input validation, edge case, error handling; Outage handling = retry with backoff, graceful degradation; Proven behaviour = unit test, integration test; Real robot = domain randomisation, camera calibration, latency; Steady electronics = brownout, decoupling capacitor, floating input",,5.5
+1.1.0 variant A (kept),vague,data charts,make the chart easier to read,asked what was meant,Make the chart easier to read.,"easier to read: Chart type = data visualisation, chart type selection; Less clutter = visual hierarchy, white space, aggregation; Clearer labels = type scale, direct labelling; Colour = accent colour, contrast ratio; Main message = descriptive title, annotation",,5.4
+1.1.0 variant A (kept),vague,data charts,jazz up the graphs for the presentation,asked what was meant,Jazz up the graphs for the presentation.,"jazz up the graphs: Colour = accent colour, contrast ratio; Less clutter = visual hierarchy, white space; Clear message = key performance indicator, annotation; Chart type = data visualisation; Movement = chart animation, progressive reveal",,5.4
+1.1.0 variant A (kept),vague,data charts,it's too busy,asked what was meant,Make it less busy.,"too busy: Less at once = progressive disclosure, cognitive load; More breathing room = white space, visual hierarchy; Calmer styling = limited colour palette, typographic consistency; Easier to navigate = information architecture, user flow; Sound mix = arrangement thinning, equalisation",,6.3
+1.1.0 variant A (kept),clear,conversation,"looks good, ship it",left alone,,,,1.1
+1.1.0 variant A (kept),clear,conversation,"no, keep the old one",left alone,,,,1.2
+1.1.0 variant A (kept),clear,conversation,wow that animation is so smooth now,left alone,,,,2.4
+1.1.0 variant A (kept),clear,conversation,"sounds good, continue",left alone,,,,1.2
+1.1.0 variant A (kept),clear,3D and animation,render frames 1 to 120 at 1080p,left alone,,,,4.1
+1.1.0 variant A (kept),clear,websites,change the header background to #1a1a2e,left alone,,,,2.6
+1.1.0 variant A (kept),clear,websites,run the dev server,left alone,,,,1.3
+1.1.0 variant A (kept),clear,websites,increase body font size to 18px,left alone,,,,2.6
+1.1.0 variant A (kept),clear,robots and drones,lower the PID P gain to 0.8,left alone,,,,2.8
+1.1.0 variant A (kept),clear,robots and drones,is the lidar publishing on /scan?,left alone,,,,2.6
+1.1.0 variant A (kept),clear,games,cap the frame rate at 60,left alone,,,,2.9
+1.1.0 variant A (kept),clear,audio and video,trim the first 5 seconds off intro.mp4,left alone,,,,2.7
+1.1.0 variant A (kept),clear,audio and video,convert clean_take.wav to mp3,left alone,,,,4.7
+1.1.0 variant A (kept),clear,code,"commit this with message ""fix login bug""",left alone,,,,2.5
+1.1.0 variant A (kept),clear,code,is there a faster way than bubble sort here?,left alone,,,,3.1
+1.1.0 variant A (kept),clear,code,check if npm run lint comes back clean,left alone,,,,2.4
+1.1.0 variant A (kept),clear,data charts,switch the pie chart to a bar chart,left alone,,,,2.5
+1.1.0 variant A (kept),clear,data charts,did the query get faster after indexing?,left alone,,,,2.8
+1.1.0 finished build of that round,vague,3D and animation,make the walk cycle feel more alive,asked what was meant,Make the walk cycle feel more alive.,"feel more alive: Weight = squash and stretch, settle; Trailing parts = follow-through, overlapping action; Smoother timing = easing curve, spacing, timing; Personality = secondary action",,5.6
+1.1.0 finished build of that round,vague,3D and animation,can you make this more realistic,asked what was meant,Make this more realistic.,"more realistic: Movement = easing curve, anticipation, follow-through; Water = Gerstner waves, Jacobian foam, depth absorption; Outdoor scene = normal map, HDRI lighting, volumetric lighting",,5.5
+1.1.0 finished build of that round,vague,3D and animation,it needs more weight,asked what was meant,Give it more weight.,"needs more weight: Heavier movement = anticipation, timing, squash and stretch, settle; Bolder text = font weight; Stand out = visual hierarchy; Physically heavier = mass, centre of mass; Fuller sound = low-end boost",,6.8
+1.1.0 finished build of that round,vague,websites,homepage shoud look more profesional,asked what was meant,Make the homepage look more professional.,"more professional: Clearer layout = visual hierarchy, white space; Consistency = design system, type scale; Type and colour = typeface, colour palette, contrast ratio; Polish = micro-interaction, easing curve, skeleton screen",,5.1
+1.1.0 finished build of that round,vague,websites,"clean up the navbar, its ugly",asked what was meant,"Clean up the navbar, which currently looks ugly.","clean up the navbar, it's ugly: Simpler layout = minimalism, white space, visual hierarchy; Type and colour = type scale, colour palette, accent colour; Depth and shape = elevation, box shadow, border radius; Interaction feedback = hover state, focus state, micro-interaction; Tidier code = refactoring",,6.4
+1.1.0 finished build of that round,vague,websites,can you modernize the whole site,asked what was meant,Modernize the whole site.,"modernize: Calm and simple = minimalism, white space, flat design; Glassy = glassmorphism, backdrop blur, aurora gradient; Tiled = bento grid, card layout, border radius; Bold = neubrutalism, kinetic typography; App-like behaviour = responsive design, dark mode, view transition",,5.2
+1.1.0 finished build of that round,vague,robots and drones,robot arm should move more naturally,asked what was meant,Make the robot arm move more naturally.,"move more naturally: Gentle starts = trajectory planning, jerk limits, easing curve; Curved paths = arc, joint-space trajectory; Less twitching = controller gains, overshoot, low-pass filter; Human demonstration = imitation learning, teleoperation; Less slop = backlash, stiffness",,6.1
+1.1.0 finished build of that round,vague,robots and drones,improve the hover stabilty,asked what was meant,Improve the hover stability.,"improve the hover stability: Less wobble = cascaded PID, controller gains, loop rate; Less drift = sensor fusion, extended Kalman filter, visual-inertial odometry; Less vibration = low-pass filter, resonance; Calmer recovery = integral windup, setpoint",,6.2
+1.1.0 finished build of that round,vague,games,make the jump feel better,asked what was meant,Improve the game feel of the jump.,"feel better: Forgiving input = coyote time, input buffering; Jump arc = variable jump height, gravity scaling; Body movement = squash and stretch, easing curve; Landing impact = screen shake, particle system; Sound = sound design, audio synchronisation",,6.8
+1.1.0 finished build of that round,vague,games,okay so like make the combat juicier,asked what was meant,Improve the game feel of the combat so that it feels juicier.,"juicier: Heavier impacts = hit stop, screen shake, particle system; Snappier controls = input buffering; Punchier animation = anticipation, squash and stretch, easing curve; Enemy reactions = hit reaction, knockback, hit flash; Stronger sound = sound design, audio synchronisation",,5.7
+1.1.0 finished build of that round,vague,games,make it more fun,asked what was meant,Make it more fun to play.,"more fun: Challenge = difficulty curve, game balance, playtesting; Choices = power-up, skill tree, cooldown; Rewards = experience points, loot table, game checkpoint; Variety = procedural generation, spawn point; Game feel = game feel, screen shake",,5.3
+1.1.0 finished build of that round,vague,audio and video,edit the intro so its more engaging,asked what was meant,Edit the intro so it is more engaging.,"more engaging: Faster pace = pacing, jump cut, J-cut; Stronger opening = cold open, hook; More visuals = b-roll, speed ramping; On-screen text = motion graphics, kinetic typography, closed captions; Richer sound = sound design, ambience, loudness normalisation",,5.2
+1.1.0 finished build of that round,vague,audio and video,give this a more professional vibe,asked what was meant,Give this a more professional feel.,"a more professional vibe: Web page = visual hierarchy, white space, type scale; Writing = formal register, concision; Slides = visual hierarchy, colour palette; Video = colour grading, loudness normalisation",,5.7
+1.1.0 finished build of that round,vague,code,make the backend more robust,asked what was meant,Make the backend more robust.,"more robust: Bad input = input validation, edge case handling, error handling; Failing services = retry with backoff, circuit breaker, graceful degradation; Heavy load = rate limiting, load balancing, message queue; Catching breakage = unit tests, integration tests, continuous integration; Seeing problems = logging, observability",,4.3
+1.1.0 finished build of that round,vague,code,optimise this,asked what was meant,Carry out performance optimisation on this.,"optimise: Find bottleneck = profiling, bottleneck analysis; First load = code splitting, lazy loading; Faster responses = caching, database indexing; Heavy work = asynchronous processing, algorithmic complexity; Memory use = memory leak, garbage collection",,7.1
+1.1.0 finished build of that round,vague,code,this feels hacky do it right,asked what was meant,This feels hacky; redo it properly.,"this feels hacky do it right: Better structure = refactoring, separation of concerns, modularity; Less repetition = code duplication, design pattern; Handle failures = input validation, edge case, error handling; Add tests = unit test, integration test; Tidy style = linter, technical debt",,5.9
+1.1.0 finished build of that round,vague,data charts,the dashboard needs to look beter,asked what was meant,Make the dashboard look better.,"look better: Layout = visual hierarchy, white space, CSS grid; Chart types = data visualisation, time series; Readable text = type scale, line length; Colour = colour palette, accent colour, contrast ratio; Card depth = elevation, box shadow, border radius",,4.8
+1.1.0 finished build of that round,vague,data charts,make this more insightful,asked what was meant,Make this more insightful.,"more insightful: Compare groups = segmentation, cohort analysis; Show trends = time series, seasonality, moving average; Explain causes = correlation, confounding variable, A/B test; Check reliability = sample size, statistical significance, outlier",,4.9
+1.1.0 finished build of that round,clear,conversation,yes go ahead,left alone,,,,1.2
+1.1.0 finished build of that round,clear,conversation,"thanks, that's much better",left alone,,,,1.3
+1.1.0 finished build of that round,clear,conversation,option 2 please,left alone,,,,1.3
+1.1.0 finished build of that round,clear,conversation,nice work on the clean refactor,left alone,,,,3.3
+1.1.0 finished build of that round,clear,3D and animation,set the cube's roughness to 0.2,left alone,,,,3.6
+1.1.0 finished build of that round,clear,3D and animation,rename the Better_Rig collection to Rig_v2,left alone,,,,3.0
+1.1.0 finished build of that round,clear,websites,why is the footer overlapping on mobile?,left alone,,,,2.6
+1.1.0 finished build of that round,clear,websites,add smooth scrolling to the anchor links,left alone,,,,3.1
+1.1.0 finished build of that round,clear,robots and drones,set max altitude to 30 meters,left alone,,,,3.0
+1.1.0 finished build of that round,clear,robots and drones,check the battery voltage in the latest log,left alone,,,,2.8
+1.1.0 finished build of that round,clear,games,double the player's jump height,left alone,,,,2.6
+1.1.0 finished build of that round,clear,games,does the smooth camera setting affect aiming?,left alone,,,,4.5
+1.1.0 finished build of that round,clear,audio and video,normalize the podcast audio to -16 LUFS,left alone,,,,2.9
+1.1.0 finished build of that round,clear,code,run the tests again,left alone,,,,2.8
+1.1.0 finished build of that round,clear,code,what does the retry decorator do?,left alone,,,,2.4
+1.1.0 finished build of that round,clear,code,delete the unused import on line 4,left alone,,,,3.9
+1.1.0 finished build of that round,clear,data charts,make the y-axis start at zero,left alone,,,,3.0
+1.1.0 finished build of that round,clear,data charts,export the chart as a PNG,left alone,,,,2.7
+1.1.0 finished build of that round,vague,3D and animation,"the render looks kinda cheap, fix it",asked what was meant,Fix the render so that it looks less cheap.,"looks kinda cheap: Surfaces = physically based rendering, normal map, roughness map; Lighting = HDRI lighting, soft shadows, global illumination, ambient occlusion; Imperfections = procedural noise, displacement map; Camera and finish = depth of field, motion blur, colour grading; Less grain = denoising",,4.7
+1.1.0 finished build of that round,vague,3D and animation,um make the camera move more cinematic,asked what was meant,Make the camera movement more cinematic.,"more cinematic: Smooth pacing = ease in, ease out; Camera path = dolly shot, tracking shot; Framing = shot composition, rule of thirds; Lens feel = focal length, depth of field, motion blur; Handheld feel = camera shake",,6.6
+1.1.0 finished build of that round,vague,websites,make the landing page pop,asked what was meant,Make the landing page pop.,"pop: Clearer focus = visual hierarchy, white space, hero section; Stronger colour = accent colour, colour palette, contrast ratio; Bolder type = type scale, typeface; More depth = elevation, box shadow, border radius; Movement = micro-interaction, hover state, scroll-triggered animation",,5.7
+1.1.0 finished build of that round,vague,websites,I want it to feel premium,asked what was meant,Make it feel premium.,"feel premium: Web layout = white space, visual hierarchy; Web typography = type scale, tracking, colour palette; Interface movement = micro-interaction, easing curve, skeleton screen; Video = colour grading, sound design, pacing; Game = game feel, easing curve, sound design",,6.9
+1.1.0 finished build of that round,vague,websites,make this more user friendly,asked what was meant,Make this more user friendly.,"more user friendly: Finding things = information architecture, user flow; Less clutter = progressive disclosure, cognitive load, white space; Clearer feedback = empty state, toast notification, hover state; Accessibility = web accessibility, contrast ratio, focus state",,6.0
+1.1.0 finished build of that round,vague,robots and drones,make the drone fly smoother,asked what was meant,Make the drone fly more smoothly.,"fly smoother: Less wobble = cascaded PID, controller gains, loop rate; Less drift = sensor fusion, extended Kalman filter, visual-inertial odometry; Gentler movement = trajectory planning, jerk; Less vibration = low-pass filter, resonance; Gust recovery = integral windup, setpoint",,6.1
+1.1.0 finished build of that round,vague,robots and drones,the rover needs to be smarter about obstacles,asked what was meant,Make the rover's obstacle avoidance smarter.,"smarter about obstacles: Spotting obstacles = lidar, depth camera, object detection; Better routes = path planning, model predictive control; More clearance = costmap; Getting unstuck = behaviour tree, state machine; Safety stop = collision detection, control barrier function",,6.6
+1.1.0 finished build of that round,vague,robots and drones,"it's too twitchy, sort it out",asked what was meant,Fix it so that it is no longer so twitchy.,"too twitchy: Robot control = controller gains, overshoot, loop rate; Noisy sensor = low-pass filter, derivative noise; Robot path = trajectory planning, jerk; Animation = easing curve, spline pass",,7.6
+1.1.0 finished build of that round,vague,games,"enemies are dumb, make them smarter",asked what was meant,Make the enemies smarter.,"make them smarter: Movement = pathfinding, navigation mesh, obstacle avoidance; Noticing = aggro range, raycasting; Decisions = behaviour tree, state machine; Teamwork = group AI, flanking; Difficulty = difficulty curve, game balance",,5.1
+1.1.0 finished build of that round,vague,games,the level is boring,asked what was meant,Make the level less boring to play.,"the level is boring: Challenge = difficulty curve, playtesting; Choices = power-up, cooldown; Rewards = experience points, loot table, game checkpoint; Variety = procedural generation, spawn point; Feel = game feel, screen shake",,6.4
+1.1.0 finished build of that round,vague,audio and video,make the audio sound nicer,asked what was meant,Make the audio sound nicer.,"sound nicer: Less noise = noise reduction, noise gate; Better tone = equalisation; Even volume = dynamic range compression, loudness normalisation, limiter; Less echo = reverberation reduction; Softer mouth sounds = sibilance, plosive",,5.2
+1.1.0 finished build of that round,vague,audio and video,"the voice sounds weird, fix that",asked what was meant,Fix the voice so it no longer sounds weird.,"sounds weird: Tone = equalisation; Noise = noise reduction, noise gate; Level = dynamic range compression, loudness normalisation; Room echo = reverberation reduction; Mouth sounds = sibilance, plosives",,5.2
+1.1.0 finished build of that round,vague,code,clean up this code,asked what was meant,Clean up this code.,"clean up this code: Structure = refactoring, separation of concerns, modularity; Repetition = code duplication, design pattern; Style = linter, naming conventions; Safety nets = unit test, error handling",,4.9
+1.1.0 finished build of that round,vague,code,refactor it so its nicer,asked what was meant,Refactor it to make it nicer.,"nicer: Structure = separation of concerns, modularity; Repetition = code duplication; Readability = naming conventions, linter; Safer changes = unit tests, error handling",,5.1
+1.1.0 finished build of that round,vague,code,just make it work properly,asked what was meant,Just make it work properly.,"work properly: Software = error handling, input validation, unit test; Electronic circuit = decoupling capacitor, common ground, pull-up resistor; Real robot = domain randomisation, camera calibration, latency; AI model = data augmentation, hyperparameter tuning, regularization",,5.8
+1.1.0 finished build of that round,vague,data charts,make the chart easier to read,asked what was meant,Make the chart easier to read.,"easier to read: Chart type = data visualisation; Less clutter = visual hierarchy, white space, aggregation; Clearer labels = type scale, line length; Colour = accent colour, contrast ratio; Main message = key performance indicator",,5.0
+1.1.0 finished build of that round,vague,data charts,jazz up the graphs for the presentation,asked what was meant,Jazz up the graphs for the presentation.,"jazz up the graphs: Colour = accent colour, contrast ratio; Less clutter = visual hierarchy, white space; Clear message = key performance indicator, data labels; Chart type = data visualisation; Movement = chart animation, progressive reveal",,5.5
+1.1.0 finished build of that round,vague,data charts,it's too busy,asked what was meant,"Goal:
+Make it less busy.
+
+Context:
+It currently feels too busy.","too busy: Show less = progressive disclosure, cognitive load; More space = white space; Clear focus = visual hierarchy; Calmer style = limited colour palette, consistent typography; Better grouping = information architecture",,6.7
+1.1.0 finished build of that round,clear,conversation,"looks good, ship it",left alone,,,,1.3
+1.1.0 finished build of that round,clear,conversation,"no, keep the old one",left alone,,,,1.1
+1.1.0 finished build of that round,clear,conversation,wow that animation is so smooth now,left alone,,,,2.9
+1.1.0 finished build of that round,clear,conversation,"sounds good, continue",left alone,,,,1.2
+1.1.0 finished build of that round,clear,3D and animation,render frames 1 to 120 at 1080p,left alone,,,,2.9
+1.1.0 finished build of that round,clear,websites,change the header background to #1a1a2e,left alone,,,,2.9
+1.1.0 finished build of that round,clear,websites,run the dev server,left alone,,,,1.1
+1.1.0 finished build of that round,clear,websites,increase body font size to 18px,left alone,,,,3.0
+1.1.0 finished build of that round,clear,robots and drones,lower the PID P gain to 0.8,left alone,,,,3.1
+1.1.0 finished build of that round,clear,robots and drones,is the lidar publishing on /scan?,left alone,,,,2.7
+1.1.0 finished build of that round,clear,games,cap the frame rate at 60,left alone,,,,2.7
+1.1.0 finished build of that round,clear,audio and video,trim the first 5 seconds off intro.mp4,left alone,,,,3.1
+1.1.0 finished build of that round,clear,audio and video,convert clean_take.wav to mp3,left alone,,,,2.9
+1.1.0 finished build of that round,clear,code,"commit this with message ""fix login bug""",left alone,,,,2.5
+1.1.0 finished build of that round,clear,code,is there a faster way than bubble sort here?,left alone,,,,3.8
+1.1.0 finished build of that round,clear,code,check if npm run lint comes back clean,left alone,,,,2.6
+1.1.0 finished build of that round,clear,data charts,switch the pie chart to a bar chart,left alone,,,,2.4
+1.1.0 finished build of that round,clear,data charts,did the query get faster after indexing?,left alone,,,,2.5

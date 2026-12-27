@@ -1,0 +1,868 @@
+field,prompt,result,rewrite,choices offered,open questions,seconds,fault found by the checker
+robotics and hardware,"um so my my robot arm the the elbow servo jiters when i hold it still, its on pin 9 and powered from the arduino 5V pin, is that why",rewritten,"Goal:
+Tell me whether the way the servo is powered is causing the problem, possibly through voltage drop.
+
+Context:
+- The elbow servo on my robot arm jitters when I hold it still.
+- The servo is on pin 9 and powered from the Arduino 5V pin.",,,7.7,
+robotics and hardware,"HELP my rover only turns in circles left motor is fine but right one dont spin, L298N ENB is on pin 5 no wait pin 6",rewritten,"Goal:
+Help me fix my differential drive rover, which only turns in circles.
+
+Context:
+- The left motor works, but the right motor does not spin.
+- ENB on the L298N motor driver is connected to pin 6.",,,7.1,
+robotics and hardware,"ros2 topic echo /scan shows nothing nothing but the lidar is spinning, uh im on humble, why why",rewritten,"Goal:
+Find out why `ros2 topic echo /scan` shows nothing.
+
+Context:
+- No messages appear from the laser scan topic when I echo it.
+- The lidar is spinning.
+- I'm on ROS 2 Humble.",,,6.1,
+robotics and hardware,"can you fix teh pid in motor_ctrl.py it overshoots like crazy kp is 2.5 i mean 1.5, dont touch the encoder reading part",rewritten,"Goal:
+Fix the severe overshoot of the PID controller in motor_ctrl.py.
+
+Context:
+Among the controller gains, Kp is currently 1.5.
+
+Constraints:
+Do not change the encoder reading code.",,,5.9,
+robotics and hardware,"drone flips on takeof immediatly, i swapped props yesterday, also my cat knocked it off the table, betaflight 4.4, motor order maybe??",rewritten,"Goal:
+Help me fix my drone flipping immediately on takeoff.
+
+Context:
+- I swapped the props yesterday.
+- My cat also knocked the drone off the table.
+- It runs Betaflight 4.4 firmware.
+- Maybe the motor order is the problem?",,,9.6,
+robotics and hardware,"so the the walking robot the hexapod it it walks backwards when i send forward, leg_gait.py funciton tripod_step, dont rewrite the whole thing",rewritten,"Goal:
+Fix the hexapod walking backwards when I send it a forward command.
+
+Context:
+The relevant code is the function tripod_step in leg_gait.py.
+
+Constraints:
+Don't rewrite the whole thing.",,,8.6,
+robotics and hardware,"IMU drifting like 3 degres per minit on yaw, its MPU6050 on i2c adress 0x68, can i fix this without a magnetomter",rewritten,"Goal:
+Can I fix the yaw sensor drift on my IMU without a magnetometer?
+
+Context:
+- The IMU is an MPU6050 at I2C address 0x68.
+- Its yaw drifts by about 3 degrees per minute.",,,8.0,
+robotics and hardware,"gazebo sim my robot falls thru the floor lol, i think collision tag missing in my_bot.urdf but not sure wich link",left alone,,,,4.8,
+robotics and hardware,"um i want the ultrasonic sensor to stop the rover at 20 cm, no actually make that 35 cm, trig is pin 12 echo pin 11",rewritten,"Goal:
+Add obstacle avoidance so that the rover stops at 35 cm, using the ultrasonic sensor.
+
+Context:
+The ultrasonic sensor's trig is on pin 12 and its echo is on pin 11.",,,5.5,
+robotics and hardware,"ROS2 NODE CRASHES when i publish to /cmd_vel faster than 50 hz, python rclpy, what im doing wrong",rewritten,"Goal:
+Find what I am doing wrong that makes my ROS 2 node crash.
+
+Context:
+- The node is written in Python with rclpy.
+- It crashes when I publish to the velocity command topic /cmd_vel faster than 50 hz.",,,6.0,
+robotics and hardware,"the stepper skips steps at high speed, A4988 driver, 12V supply, microstepping 1/16, should i should i raise the current",left alone,,,,4.5,
+robotics and hardware,"my reinforcment learning cartpole reward stuck at like 40 for 2000 episodes, using PPO, um the learning rate is 3e-3 sorry 3e-4",rewritten,"Goal:
+Help me get my reinforcement learning CartPole agent's reward past its plateau.
+
+Context:
+- The reward has plateaued at around 40 for 2000 episodes.
+- I am using PPO.
+- The learning rate is 3e-4.",,,6.8,
+robotics and hardware,"camra node publishes on /image_raw but rviz says no image, the the QoS thing maybe? someone said best effort",rewritten,"Goal:
+Get the camera image to show in RViz.
+
+Context:
+- The camera ROS node publishes on /image_raw, but RViz says no image.
+- The cause may be the quality of service (QoS) settings; someone mentioned best effort.",,,4.9,
+robotics and hardware,"write me a launch file that starts lidar_node and slam_toolbox together, package name is rover_bringup, not rover_base, i mean dont edit rover_base at all",rewritten,"Goal:
+Write a launch file that starts lidar_node and slam_toolbox together.
+
+Requirements:
+Use rover_bringup as the ROS package.
+
+Constraints:
+Do not edit rover_base at all.",,,6.0,
+robotics and hardware,"servo goes only like 90 degres insted of 180, using Servo.h, pulse 1000 to 2000, do i change that, also what a week",rewritten,"Goal:
+Get my servo motor to move through 180 degrees.
+
+Context:
+- It currently moves only about 90 degrees instead of 180.
+- I am using Servo.h with a pulse width range of 1000 to 2000.
+
+Requirements:
+Tell me whether I should change that pulse width range.",,,7.0,
+robotics and hardware,"my line follower wobbels side to side on the black tape, 5 IR sensors on A0 to A4, wanna go smooth not faster",rewritten,"Goal:
+Stop my line follower's side-to-side oscillation so that it runs smoothly.
+
+Context:
+- It follows black tape.
+- It has 5 IR sensors on A0 to A4.
+
+Constraints:
+The aim is smoother motion, not more speed.",,,6.3,
+robotics and hardware,"esp32 rover wifi drops wen motors start, two tt motors on same battery as the board, 7.4v lipo, brownout???",rewritten,"Goal:
+Fix the Wi-Fi dropping on my ESP32 rover when the motors start.
+
+Context:
+- The Wi-Fi drops when the motors start.
+- Two TT motors run off the same 7.4v LiPo battery as the board.
+- I suspect it might be a brownout, but I'm not sure.",,"How are the board and the motors wired to the battery, including any voltage regulator and motor driver? | Does the ESP32 reset when the motors start, or does only the Wi-Fi connection drop?",6.1,
+robotics and hardware,"inverse kinematics for 2 link arm, first link 12 cm second 10 cm, scratch that second is 9.5 cm, need python function",rewritten,"Goal:
+Write a Python function for the inverse kinematics of a 2-link arm.
+
+Context:
+The first link is 12 cm and the second link is 9.5 cm.
+
+Expected output:
+A Python function.",,,5.7,
+robotics and hardware,"uh the encoder counts go negative when driving forwrd on left wheel only, pins 2 and 3, can i fix in code not rewire",rewritten,"Goal:
+Can I fix the left wheel's negative encoder counts in code, without rewiring?
+
+Context:
+- The encoder counts go negative when driving forward, on the left wheel only.
+- Pins 2 and 3.",,,6.5,
+robotics and hardware,"colcon build fails fails with package 'my_msgs' not found, i made a custom msg yesterday, order of build problem i think",rewritten,"Goal:
+Fix the `colcon build` failure: package 'my_msgs' not found.
+
+Context:
+- I created a custom ROS message yesterday.
+- I think it may be a package build order problem.",,,4.4,
+robotics and hardware,"drone hovr is fine but it drifts to the the left, not left i mean right, already did accel calibration twice",rewritten,"Goal:
+Stop my drone drifting to the right in hover.
+
+Context:
+- The hover is otherwise fine.
+- I have already calibrated the accelerometer twice.",,"What position sensing, if any, does the drone use while hovering?",5.9,
+robotics and hardware,"the gripper on my arm crushes stuff, want it to stop when current goes over 400 mA using INA219, keep the open angle same",left alone,,,,4.7,
+robotics and hardware,"whats a good way to train my arm to pick blocks, imitaton learning or RL, i got only a laptop no gpu and like 50 demos",left alone,,,,4.0,
+robotics and hardware,"nav2 the robot keeps spinning in place near walls, inflation_radius is 0.55, footprint is like 30 by 25 cm, help tune",left alone,,,,4.5,
+robotics and hardware,"i2c scan finds nothing nothing, VL53L0X on A4 A5, i soldered it at midnight so maybe thats it, how to check",rewritten,"Goal:
+Tell me how to check why my I2C scan finds nothing.
+
+Context:
+- The VL53L0X is on the I2C bus on A4 and A5.
+- I soldered it at midnight, so maybe the soldering is the problem.",,,6.1,
+robotics and hardware,"motor driver getting SUPER HOT, DRV8833, motors stall at 1.8 A each, is this this the wrong driver",left alone,,,,3.8,
+robotics and hardware,"my tf tree is broken, no transform from base_link to laser_frame, can you give the static_transform_publisher command, lidar is 10 cm up and 5 cm forward",left alone,,,,3.3,
+robotics and hardware,"pybullet my quadruped just vibrates and then explodes, timestep 1/60, um joint max force i set 500, thats too much?",rewritten,"Goal:
+Help me stop my quadruped robot from vibrating and then exploding in PyBullet.
+
+Context:
+- The timestep is 1/60.
+- I set the joint max force to 500.
+
+Requirements:
+Tell me whether a joint max force of 500 is too much.",,,7.4,
+robotics and hardware,"change the baud rate in serial_bridge.py from 9600 to 57600 no 115200, only that, leave the port /dev/ttyUSB0 alone",rewritten,"Goal:
+Change the baud rate in serial_bridge.py from 9600 to 115200.
+
+Constraints:
+- Change only the baud rate.
+- Leave the port /dev/ttyUSB0 as it is.",,,4.3,
+robotics and hardware,"ok so the the rover should log battery volage every 5 secnds to a csv, file called batt_log.csv, voltage on A7 thru divider",left alone,,,,4.4,
+robotics and hardware,"pixhawk wont arm says compass variance, i fly near my garage which has lots of metal, also is rain a problem",rewritten,"Goal:
+Help me get my Pixhawk flight controller to arm.
+
+Context:
+- It reports ""compass variance"", which concerns the magnetometer (compass).
+- I fly near my garage, which has lots of metal, so magnetic interference is a possibility.
+
+Requirements:
+Also tell me whether rain is a problem, in terms of ingress protection.",,,8.3,
+robotics and hardware,"robot vacuum project: want wall following with sharp IR sensor, keep distance 15cm um 12cm actually, controller in C++",rewritten,"Goal:
+Implement wall following for the robot vacuum.
+
+Context:
+- The project is a robot vacuum.
+- Wall following is to use a Sharp IR sensor.
+
+Requirements:
+- Hold a wall distance setpoint of 12cm (not 15cm).
+- Write the controller in C++.",,,11.3,
+robotics and hardware,"my sim to real gap is huge, policy works in isaac sim but real dog falls in 2 secons, servos are slower than sim i think",asked what was meant,"Goal:
+Reduce the large sim-to-real gap so that my policy works on the real robot dog.
+
+Context:
+- The policy works in Isaac Sim, but the real robot dog falls within 2 seconds.
+- I think the real servos are slower than the simulated ones.","my sim to real gap is huge: Servo behaviour = actuator model, system identification; Timing delays = latency, control loop rate; Varied simulation = domain randomisation; Real-world training = fine-tuning on hardware",,9.5,
+robotics and hardware,"rosbag from 14 March, no 15 March, i need only /odom and /imu/data exported to csv, how do i",rewritten,"Goal:
+How do I export data from the 15 March rosbag to CSV?
+
+Requirements:
+Export only the /odom and /imu/data ROS topics.",,,5.0,
+robotics and hardware,"the servo driver PCA9685 servos all twitch at startup, can i set them to 90 before enabling, OE pin is on D8",left alone,,,,3.6,
+robotics and hardware,"step function in env.py returns done too early when the arm touches table, only fix that, the reward fucntion stays as is, i spent ages on it",left alone,,,,3.5,
+robotics and hardware,"um bluetooth controler for my robot, HC-05, pressing forward makes it go and it never stops even when i let go",rewritten,"Goal:
+Make my robot stop when I let go of forward on the Bluetooth controller.
+
+Context:
+- The robot is controlled by a Bluetooth controller, using an HC-05 for serial communication.
+- Pressing forward makes the robot move, but it keeps moving even after I let go.",,"Does your controller send anything when you release the forward button, and if so, what?",7.6,
+robotics and hardware,"AMCL pose jumps all over the the map, odom seems ok when i drive straight but bad on turns, wheel base set 0.20 m but measured its 0.23",rewritten,"Goal:
+Fix the AMCL pose jumping all over the map.
+
+Context:
+- Odometry seems OK when I drive straight but is bad on turns.
+- The wheel base is set to 0.20 m, but I measured it as 0.23 m.",,,6.1,
+robotics and hardware,"want my biped to stand up from laying down, 10 servos, MG996R, is that even strong enough, robot weighs 1.4 kg no 1.6 kg",rewritten,"Goal:
+I want my biped robot to stand up from lying down.
+
+Context:
+- It has 10 MG996R servo motors.
+- It weighs 1.6 kg.
+
+Requirements:
+Tell me whether these servos even have enough torque for this.",,"What are the lengths of the leg and body segments, and how is the weight distributed between them? | Which joint does each of the servos drive? | What voltage are the servos powered at?",8.3,
+robotics and hardware,"code for reading two DHT22 and a gas sensor on the rover, data pins D4 and D7, scratch that use D2 not D4, MQ-2 on A1",rewritten,"Goal:
+Write firmware to read two DHT22 sensors and an MQ-2 gas sensor on the rover.
+
+Requirements:
+- Use D2 and D7 as the DHT22 data pins (D2, not D4).
+- Read the MQ-2 on A1.",,,11.8,
+robotics and hardware,"micro-ROS agent not connecting to my teensy 4.1, ran it with serial on /dev/ttyACM0, the led just blinks blinks",left alone,,,,3.7,
+robotics and hardware,"my drone video feed freezes past 100 meters, 5.8ghz vtx set to 25 mW, what can i legally do, not asking to break rules",left alone,,,,4.1,
+robotics and hardware,"the arm moves to fast and knocks over my coffee lol, add acceleration limiting to move_to() but keep joint limits unchanged",rewritten,"Goal:
+Add acceleration limiting to `move_to()`.
+
+Context:
+The arm moves too fast and knocks over my coffee.
+
+Constraints:
+Keep the joint limits unchanged.",,,3.7,
+robotics and hardware,"why does ros2 run say no executable found, i added talker to setup.py entry points under 'console_scripts' and and rebuilt",left alone,,,,3.3,
+robotics and hardware,"odometry says 1 m but robot really went 87 cm, wheel diamter in config is 65 mm, ticks per rev 20, um which do i change",left alone,,,,3.9,
+robotics and hardware,"webots controller in python my e-puck wont turn, both velocities i set 3.0, oh wait thats why maybe, how do i turn 90 degrees",rewritten,"Goal:
+Show me how to turn my e-puck 90 degrees using its differential drive.
+
+Context:
+- I am writing a Webots controller in Python.
+- My e-puck won't turn.
+- I set both wheel velocities to 3.0, which may be why.",,,6.9,
+robotics and hardware,"i wanna do object detection on the raspberry pi 4 for my rover, its like 2 fps with yolov8, need at least 10, ideas",left alone,,,,4.0,
+robotics and hardware,"the limit swich on my linear actuator triggers randomly, its on pin 3, rename nothing please just add debounce",left alone,,,,3.6,
+robotics and hardware,"for the school demo on january 9th no the 16th the robot needs to follow a red ball, opencv, my kid named it Bolt",rewritten,"Goal:
+Make the robot follow a red ball for the school demo on January 16th.
+
+Context:
+My kid named the robot Bolt.
+
+Requirements:
+Use OpenCV.",,,9.1,
+robotics and hardware,"PWM on motor whines really loud, can i raise frequncy above 20 kHz on pin 9, will it break millis() or or not",left alone,,,,4.0,
+robotics and hardware,um so my my stepper moter nema 17 keeps skiping steps when i go above 60 mm/s and teh driver is a a4988 whats going on,rewritten,"Goal:
+Explain what is causing the missed steps on my stepper motor.
+
+Context:
+- The motor is a NEMA 17 stepper motor.
+- The motor driver is an A4988.
+- I keep getting missed steps when I go above 60 mm/s.",,What supply voltage is the A4988 running on? | What current limit is set on the A4988? | What microstepping setting are you using?,6.3,
+robotics and hardware,hey the the bed on my printr wont heat past 45C its suposed to hit 60 help,rewritten,"Goal:
+Help me fix the heating problem with my printer's heated bed.
+
+Context:
+The heated bed will not heat past 45C.
+
+Requirements:
+The heated bed should reach 60.",,,10.4,
+robotics and hardware,can u fix my arduino sketch motor_ctrl.ino the servo jitters on pin 9 uh only when the dc moter is running,left alone,,,,4.8,
+robotics and hardware,I2C OLED not showing anyting adress is 0x3C wired SDA to A4 and SCL to A5 my cat keeps stepping on the breadboard btw,rewritten,"Goal:
+Help me get my I2C OLED display working.
+
+Context:
+- The display is not showing anything.
+- Its address is 0x3C.
+- SDA is wired to A4 and SCL to A5.
+- As a side note, my cat keeps stepping on the breadboard.",,Which microcontroller board is the display connected to?,7.1,
+robotics and hardware,"need a gear ratio for a robot arm joint, motor is 300 rpm i want like like 20 rpm output what tooth counts",left alone,,,,3.5,
+robotics and hardware,PLA warping at corners bed 55 no wait 65 and still lifting off the glass,rewritten,"Goal:
+Stop my PLA print from warping at the corners.
+
+Context:
+- The bed is at 65.
+- The corners are still lifting off the glass.",,,5.1,
+robotics and hardware,ros2 node not publishing on /cmd_vel topic the calback is called drive_callback and nothing nothing happens,rewritten,"Goal:
+Fix my ROS 2 node so that it publishes on the velocity command topic /cmd_vel.
+
+Context:
+- The node is not publishing on /cmd_vel.
+- The callback is named drive_callback.
+- Nothing happens.",,,6.2,
+robotics and hardware,whats teh right resistor for a red led on 5v i got 220ohm and 1k in teh drawer,left alone,,,,3.5,
+robotics and hardware,dont change the pid values in pid_config.h just just tell me why the robot oscilates when it stops,left alone,,,,3.9,
+robotics and hardware,my esp32 keeps browning out when the servos move powering everthing from usb is that bad,left alone,,,,3.7,
+robotics and hardware,STRINGING EVERYWHERE on petg nozzle 240 retraction 4mm what do i do,left alone,,,,6.3,
+robotics and hardware,"so the bearing is 608zz and i want a press fit pocket in my print, um how big hole should i make it, i think 22mm but printed holes come out small",left alone,,,,5.1,
+robotics and hardware,layer shift at at layer 87 every single time on benchy_v3.gcode is it the belt or or the file,rewritten,"Goal:
+Determine whether the layer shift is caused by the belt or by the file.
+
+Context:
+When printing benchy_v3.gcode, a layer shift occurs at layer 87 every single time.",,,6.2,
+robotics and hardware,motor driver l298n getting super hot with two 12v motors can i can i swap for something else,left alone,,,,4.6,
+robotics and hardware,"need help wiring a limit switch to ramps 1.4 the x min one the label says ""X-"" i think",left alone,,,,3.5,
+robotics and hardware,my ultrasonic sensor hc-sr04 reads 0 sometimes. trig on D7 echo on D8 scratch that echo is on D6,rewritten,"Goal:
+Fix the faulty readings from my HC-SR04 ultrasonic sensor.
+
+Context:
+- The sensor intermittently reads 0.
+- Trig is on D7 and echo is on D6.",,,5.9,
+robotics and hardware,also unrelated my soldering iron tip is black now how do i clean it,left alone,,,,4.4,
+robotics and hardware,caliper says shaft is 5mm i mean 5.0 flat on one side and my coupler keeps slipping,rewritten,"Goal:
+Stop my coupler from slipping on the shaft.
+
+Context:
+- The shaft measures 5.0 mm with a caliper.
+- It is a D-shaft, with a flat on one side.
+- The coupler keeps slipping.",,"What type of coupler is it, and how does it grip the shaft?",8.8,
+robotics and hardware,"can you write code so the line follower turns left when sensor A0 reads over 500, not left i mean right",rewritten,Write code that makes the line follower turn right when sensor A0 reads over 500.,,,4.0,
+robotics and hardware,the lipo 3s 2200mah is puffy a little is it safe to to keep charging it,left alone,,,,3.7,
+robotics and hardware,"FILAMENT CLOG agian, ender 3 extruder clicking, printing at 190 should i go hotter",left alone,,,,5.0,
+robotics and hardware,want the robot to stop 15cm from wall uh actually make that 25 and keep teh rest of avoid.py same,rewritten,"Goal:
+Make the robot stop 25cm from the wall.
+
+Constraints:
+Keep the rest of avoid.py the same.",,,5.5,
+robotics and hardware,how do i calibrate e-steps i commanded 100mm and only got like 93mm out,left alone,,,,5.9,
+robotics and hardware,my buck converter is set to 5.1v but raspberry pi still says undervoltage since since tuesday dec 15,left alone,,,,3.9,
+robotics and hardware,encoder counts on pins 2 and 3 are going backwards when wheel goes forward do i swap wires or fix in code,left alone,,,,3.7,
+robotics and hardware,"M3 screws into heat set inserts keep spinning, hole was 4.0 mm, iron at 220, the insert just sits loose",rewritten,"Goal:
+Fix my loose heat-set threaded inserts so that M3 screws no longer keep spinning in them.
+
+Context:
+- The hole was 4.0 mm.
+- The iron was at 220.
+- The insert just sits loose.",,What is the outer diameter or part number of the inserts? | What material is the part with the hole made of?,9.8,
+robotics and hardware,"print came out 0.4mm too big on x but y is fine, my wife says its the belt tension idk",left alone,,,,4.4,
+robotics and hardware,"please dont touch the start gcode, only change the end gcode so the bed moves forward when done",left alone,,,,4.7,
+robotics and hardware,"um the servo horn stripped its a mg996r right, no sorry mg90s the little blue one",rewritten,"Context:
+The servo horn on my MG90S servo motor (the little blue one) has stripped.",,What do you want help with regarding the stripped servo horn?,6.2,
+robotics and hardware,serial monitor shows garbage characters baud is 9600 in code monitor set to um 115200 i think thats it??,rewritten,"Goal:
+Fix the garbage characters shown in the serial monitor.
+
+Context:
+- The baud rate is 9600 in the code, but the serial monitor is set to 115200.
+- I think this baud rate mismatch is the cause, but I'm not sure.",,,5.0,
+robotics and hardware,"designing a bracket in fusion, wall thickness 1.2 make that 2 mm, holes 30mm apart, will it hold a nema17",rewritten,"Goal:
+Check whether my bracket has enough strength to hold a nema17.
+
+Context:
+- I am designing the bracket in Fusion.
+- The wall thickness is 2 mm.
+- The holes are 30mm apart.",,"What material and manufacturing process will the bracket use? | How will the bracket be supported, and what load will the motor put on it in use?",9.7,
+robotics and hardware,"relay module clicks but but the pump dont turn on, IN1 goes to GPIO17, pump is 12v seperate supply",left alone,,,,4.1,
+robotics and hardware,"auto bed level with bltouch fails saying ""probing failed"" halfway thru the third point",left alone,,,,5.9,
+robotics and hardware,"my omni wheel robot drifts to the left when i tell it go strait, motors are all same model tho",left alone,,,,7.4,
+robotics and hardware,"need python to read the imu mpu6050 every 50ms, save to log.csv, no wait save it to imu_data.csv",rewritten,"Goal:
+Write Python code that reads the MPU6050 inertial measurement unit (IMU) and saves the data to a CSV file.
+
+Requirements:
+- Use a sampling rate of one reading every 50ms.
+- Save the readings to imu_data.csv, not log.csv.",,,10.4,
+robotics and hardware,mo- mosfet irfz44n not fully turning on from 3.3v gate signal whats a better one,left alone,,,,4.9,
+robotics and hardware,"RESIN PRINTS keep sticking to the fep instead of the plate, bottom exposure 30s, 6 bottom layers",left alone,,,,3.8,
+robotics and hardware,so the the lead screw is T8 with 8mm lead and my z moves twice as far as it should,left alone,,,,3.5,
+robotics and hardware,can u rename the function spinMotor to driveLeft in robot.cpp but leave spinMotorRight alone,left alone,,,,3.0,
+robotics and hardware,i wanna power 2m of ws2812b strip 60 leds per meter what amp supply do i need,left alone,,,,3.2,
+robotics and hardware,"drone frame arm snapped, printed in pla 20 percent infil, should i go petg or or more walls",left alone,,,,4.0,
+robotics and hardware,"my klipper printer.cfg throws ""Timer too close"" mid print on the pi 3 help",left alone,,,,3.2,
+robotics and hardware,capacitor went pop on my board it said 16v and I fed it 19v laptop charger oops,left alone,,,,6.8,
+robotics and hardware,"the hexapod leg 4 servo on channel 11 of pca9685 moves wrong way, channel 12 sorry not 11",rewritten,"Goal:
+Fix the hexapod leg 4 servo motor that moves the wrong way.
+
+Context:
+The servo is on channel 12 of the PCA9685, not channel 11.",,,13.4,
+robotics and hardware,"belt drive question GT2 20 tooth pulley, how many mm per rev um for firmware",left alone,,,,3.8,
+robotics and hardware,"print bed screws are are M4 i think, or M3, the knobs spin but bed dont move",rewritten,"Goal:
+Fix the print bed adjustment.
+
+Context:
+- The print bed screws are M4, I think, or possibly M3.
+- The knobs spin, but the bed doesn't move.",,,7.7,
+robotics and hardware,dictation is weird but my sold earring joints look dull and grainy are they bad,rewritten,"Goal:
+Tell me whether my soldered earring joints are bad.
+
+Context:
+The solder joints on the earrings have a dull, grainy surface finish.",,What solder and heating tool did you use? | What metal are the earring parts made of?,8.7,"CHANGED: ""soldered earring joints"" and ""solder joints on the earrings"" misread the dictation error ""sold earring joints"", which means ""soldering joints""; there are no earrings, so the question about ""earring parts"" is also wrong"
+robotics and hardware,"the date on my test log says 3/12 but i meant december 3 and the motor current was 1.8A that day, why is it higher now 2.4A",left alone,,,,4.7,
+robotics and hardware,"keep the pinout as is, just make the buzzer on D11 beep twice when battery drops below 10.5 volts",left alone,,,,3.0,
+robotics and hardware,"bluetooth hc-05 wont pair password 1234 led blinking fast, rx tx maybe crossed wrong?? idk",rewritten,"Goal:
+Help me troubleshoot why my HC-05 Bluetooth module won't pair.
+
+Context:
+- I am using the password 1234.
+- The module's LED is blinking fast.
+- I'm not sure, but the RX and TX connections might be wired incorrectly.",,"What device are you trying to pair the HC-05 with? | What is the HC-05 connected to, and how are its pins wired?",7.3,
+robotics and hardware,"cnc'd aluminum plate holes are 6mm apart off no i mean off by 6 thou not 6mm, can i just drill them out",rewritten,"Goal:
+Tell me whether I can just drill out the holes to fix them.
+
+Context:
+- I have a CNC-machined aluminum plate.
+- The holes are off by 6 thou.",,"Are the holes off by 6 thou in position (location or spacing) or in diameter? | What goes through the holes, and what kind of fit does it need?",7.1,
+other fields,um so my my walk cycle in blendr the feet keep sliding on teh ground its 24 frames at 30 fps how do i stop the the foot slip,rewritten,"Goal:
+How do I stop the foot sliding in my Blender walk cycle?
+
+Context:
+The walk cycle is 24 frames at 30 fps.",,,5.8,
+other fields,"THE AUDIO IN MY GAME IS CRACKLING when lots of explosions play at once unity btw, my cat just knocked my coffee over, anyway how to limit voices to 32",rewritten,"Goal:
+Show me how to limit voices to 32 in my Unity game.
+
+Context:
+The game audio crackles when lots of explosions play at once, possibly from audio clipping.",,,6.1,
+other fields,hey i i need player.gd to have double jump but dont touch the dash code that finally works and took me forever,left alone,,,,3.1,
+other fields,ffmpeg how do i trim clip.mp4 from 1 minute 20 to to 2 45 without reencoding cuz it takes ages,left alone,,,,3.8,
+other fields,my godot enemy walks thru walls sometimes uh only when its fast like 600 pixels per second no 900 i checked it,rewritten,"Goal:
+Fix my Godot enemy sometimes walking through walls.
+
+Context:
+- The collision detection failure happens only when the enemy is moving fast.
+- I checked the speed: it is 900 pixels per second, not 600.",,,13.5,
+other fields,sprite sheet is 256x256 each frame but the animaton shows half of next frame whyy its walk_sheet.png 8 colums,rewritten,"Goal:
+Explain why my animation shows half of the next frame.
+
+Context:
+- The sprite sheet is walk_sheet.png.
+- It has 8 columns.
+- Each frame is 256x256.",,,5.8,
+other fields,"so theres this lip sync thing in blender the mouth shapes are called ""AA"" ""OH"" ""MBP"" and they dont trigger from my audio file at all",rewritten,"Goal:
+Fix my lip sync setup in Blender.
+
+Context:
+- The visemes are named ""AA"", ""OH"" and ""MBP"".
+- The visemes do not trigger from my audio file at all.",,,5.2,
+other fields,um the camera jitters when folowing player in unity i put it in Update maybe should be LateUpdate?? also the music is fine leave music alone,rewritten,"Goal:
+Fix the camera jitter when it follows the player in Unity.
+
+Context:
+I put the camera follow in Update.
+
+Requirements:
+Check whether it should be in LateUpdate instead; I think maybe it should.
+
+Constraints:
+Leave the music alone; it is fine.",,,5.2,
+other fields,"rendr is taking 14 minutes per frame cycles 4096 samples actually make that 2048 i changed it yesterday still slow, need under 3 min",rewritten,"Goal:
+Speed up my Cycles render.
+
+Context:
+- The render time is currently 14 minutes per frame.
+- I changed the sample count to 2048 yesterday, and it is still slow.
+
+Requirements:
+Get the time per frame under 3 min.",,,7.1,
+other fields,mixamo character imports into unreal lying on its back rotated 90 degres how fix,left alone,,,,3.9,
+other fields,"davinci resolve audio drifts out of sync after like 10 min, footage is from my phone, variable frame rate i think?? timeline is 23.976",rewritten,"Goal:
+Fix the audio synchronisation problem in DaVinci Resolve.
+
+Context:
+- The audio drifts out of sync after about 10 min.
+- The footage is from my phone and, I think, has a variable frame rate.
+- The timeline is 23.976.",,,3.8,
+other fields,"in pygame the the bullet_group collision never fires, i use spritecollide, not left i mean right side of the screen is where it fails",rewritten,"Goal:
+Fix the bullet_group collision that never fires on the right side of the screen.
+
+Context:
+- I'm using pygame.
+- I use spritecollide for the collision check.",,,4.9,
+other fields,wanna fade background music to -18 db when npc talks then bring it back over 1.5 secnds in fmod,left alone,,,,5.3,
+other fields,"the rig the elbow bends bakwards when i move hand IK, pole target is set to elbow_pole.L and pole angle 90 scratch that its -90",rewritten,"Goal:
+Fix the rig so the elbow no longer bends backwards.
+
+Context:
+- The elbow bends backwards when I move the hand IK.
+- The pole target is set to elbow_pole.L.
+- The pole angle is -90.",,,6.1,
+other fields,my game save file savegame.json gets wiped every time i update the build dont change the format tho players already have saves,left alone,,,,5.2,
+other fields,"audacity mic hiss on all my voiceovers noise reduction makes me sound underwater, recorded at 48khz in my closet lol",rewritten,"Goal:
+Get rid of the mic hiss on my voiceovers in Audacity.
+
+Context:
+- The hiss is on all my voiceovers.
+- Applying noise reduction leaves artefacts that make my voice sound underwater.
+- I recorded at 48khz in my closet.
+
+Constraints:
+Avoid making my voice sound underwater.",,,6.9,
+other fields,HOW DO I MAKE water shader that ripples where player steps godot 4 2d top down,left alone,,,,3.9,
+other fields,"ok so um particles for rain in unity tank my fps from 144 to 40, theres like 20000 particles, sorry 50000 i forgot the second emitter",rewritten,"Goal:
+Fix the frame rate drop caused by my rain particle system in Unity.
+
+Context:
+- The rain drops the frame rate from 144 FPS to 40 FPS.
+- There are about 50000 particles in total, including those from the second emitter.",,,7.0,
+other fields,trying to export gif from aseprite and colors go weird and and the transparent part turns black,rewritten,"Goal:
+Fix my GIF export from Aseprite.
+
+Context:
+- The exported GIF has a color shift.
+- The transparent areas turn black in the export.",,,7.8,
+other fields,"my three.js model loads but its completly black, scene.add is fine, file is dragon.glb, maybe lights idk",rewritten,"Goal:
+Fix my three.js model so that it no longer renders completely black.
+
+Context:
+- The model file is dragon.glb.
+- The model loads, but it appears completely black.
+- The scene.add call is fine.
+- The cause may be the lighting, but I'm not sure.",,,7.7,
+other fields,"for the cutscene on march 3 stream i need the dialog box to type letter by letter 40 chars a second no wait 25 is better, gamemaker",rewritten,"Goal:
+Add a typewriter effect to the dialog box in the cutscene.
+
+Context:
+- I'm using GameMaker.
+- The cutscene is for the March 3 stream.
+
+Requirements:
+Set the text speed to 25 characters per second.",,,5.7,
+other fields,"cloth sim on the cape clips thru the characters legs when running, blender, dont wanna edit the mesh weights those are done",left alone,,,,4.9,
+other fields,"premiere keeps crashing exporting h264 4k my gpu is uh 3060 12gb i think, happens at like 87 percent every time",rewritten,"Goal:
+Stop Premiere from crashing when exporting H.264 4K video.
+
+Context:
+- The crash happens at about 87 percent every time.
+- I think my GPU is a 3060 12gb.",,,6.4,
+other fields,"tilemap in godot has thin lines between tiles when camera zooms, tiles are 16px er 18px with the margin included",rewritten,"Goal:
+Fix the thin lines that appear between tiles in my Godot tile map when the camera zooms.
+
+Context:
+The tiles are 16px, or 18px with the margin included.",,,9.5,"CHANGED: ""16px er 18px with the margin included"" is a self-correction to 18px, but the rewrite keeps the retracted value as an alternative: ""16px, or 18px with the margin included"""
+other fields,"i wrote a respawn() function and it it spawns player at 0,0 instead of the checkpoint, checkpoint_pos is set tho i printed it",left alone,,,,3.5,
+other fields,"need footstep sounds to change on grass vs wood my floor objects are tagged ""Grass"" and ""Wood"" capital first letter, unreal or wait no unity",rewritten,"Goal:
+Make the footstep sounds change depending on whether the floor is grass or wood.
+
+Context:
+- I'm using Unity.
+- My floor objects are tagged ""Grass"" and ""Wood"", with a capital first letter.",,,5.4,
+other fields,"stop motion video looks choppy shot at 12 fps and youtube made it worse, should i should i double frames to 24",left alone,,,,3.5,
+other fields,"the jump feels floaty, gravity is 980 jump velocity -400, want snappier but same max height pls",asked what was meant,"Goal:
+Improve the game feel of the jump by making it snappier.
+
+Context:
+- The jump currently feels floaty.
+- Gravity is 980 and jump velocity is -400.
+
+Constraints:
+Keep the same maximum jump height.","snappier: Faster overall = higher gravity, higher jump velocity; Faster fall = fall gravity multiplier; Less hang = apex gravity multiplier",,9.6,
+other fields,"OBS records my game audio twice like an echo, desktop audio and game capture both on i guess, mic is seperate track 2 keep it that way",rewritten,"Goal:
+Stop OBS from recording my game audio twice.
+
+Context:
+- The game audio is doubled in the recording, which sounds like an echo.
+- I guess this is because desktop audio and game capture are both on.
+- My mic is on a separate track, track 2.
+
+Constraints:
+Keep the mic on its separate track 2.",,,5.3,
+other fields,"in blender the boolean on my spaceship hull leaves wierd shading triangles, its for low poly game asset under 5k tris",rewritten,"Goal:
+Fix the triangular shading artefacts left by the boolean on my spaceship hull in Blender.
+
+Context:
+- The artefacts appear after the boolean, possibly because of the topology it leaves.
+- The hull is for a game asset in a low-poly style.
+
+Constraints:
+Keep the polygon count under 5k tris.",,,6.1,
+other fields,"multiplayer lag my friend sees me teleporting, sending position every frame over websocket port 8080 no 3000 thats the new one",rewritten,"Goal:
+Fix the multiplayer lag in the netcode that makes me appear to teleport on my friend's screen.
+
+Context:
+- My position is sent every frame over a WebSocket.
+- The connection is on the new port, 3000.",,,6.5,
+other fields,"my shader graph dissolve effect goes backwards, dissolve amount 0 should be fully visble right now its invisible",left alone,,,,3.6,
+other fields,keyframes in after effects the logo bounce is too linear want easy ease but only on the scale not the rotation,left alone,,,,3.9,
+other fields,"um how do you loop music seamlessly theres a tiny gap, mp3 file, boss_theme_v2.mp3, loop point at 0:32 i mean 1:32",rewritten,"Goal:
+How do I make the music in boss_theme_v2.mp3, an MP3 file, play as a seamless loop?
+
+Context:
+- There is a tiny gap when it loops.
+- The loop point is at 1:32.",,,5.8,
+other fields,"inventory ui buttons dont click after i pause the game, Time.timeScale is 0 and uh maybe the event system i dunno",left alone,,,,5.4,
+other fields,A* pathfinding for my tower defense freezes the game when 60 enemies recalculate at once every time a tower is placed,left alone,,,,3.9,
+other fields,"the 2d skeleton in spine the shoulder pops when arm raises above head, dinner is burning brb, weights on upper_arm bone probably",rewritten,"Goal:
+Fix the shoulder popping when the arm is raised above the head.
+
+Context:
+- This is a 2D skeleton in Spine.
+- The cause is probably the skinning weights on the upper_arm bone.",,,5.9,
+other fields,i need script rename all my frames from frame1.png to frame_0001.png like 300 of them so blender reads in order,left alone,,,,3.8,
+other fields,"my ragdoll EXPLODES when enemy dies, mass is 1 kg each limb, make that hips 10 and rest 1, still flies to space",rewritten,"Goal:
+Fix my ragdoll physics exploding when an enemy dies.
+
+Context:
+- The hips have a mass of 10 kg and each of the other limbs 1 kg.
+- With these masses, the ragdoll still flies off into space.",,,9.7,
+other fields,"green screen keying leaves green edge around my hair in kdenlive, lighting was bad and i cant reshoot",rewritten,"Goal:
+Remove the green fringe around my hair after chroma keying in kdenlive.
+
+Context:
+- Chroma keying leaves a green fringe around my hair.
+- The lighting was bad when the footage was shot.
+
+Constraints:
+I can't reshoot the footage.",,,5.7,
+other fields,"in roblox my door script open for everyone but should only open for players holding item named ""Red Keycard"" dont mess with the close timer its 5 seconds",left alone,,,,6.2,
+other fields,"for the midi input in my rhythm game notes register late by about 80 milisec, no more like 120, bluetooth headphones could that be it",rewritten,"Goal:
+Work out why MIDI input notes in my rhythm game register late.
+
+Context:
+- The latency is about 120 milliseconds.
+- I'm using Bluetooth headphones. Could their latency be the cause?",,,5.7,
+other fields,"normal map looks inverted bumps look like dents, baked in substance for unity, or directx vs opengl thing??",rewritten,"Goal:
+Work out why my normal map looks inverted.
+
+Context:
+- Bumps look like dents.
+- I did the texture baking in Substance, for use in Unity.
+
+Requirements:
+Tell me whether this is a DirectX vs OpenGL normal map format issue.",,,7.2,
+other fields,"want screen shake when player hit, 0.3 seconds, intensity 8 pixels actually not pixels its units, camera2d",rewritten,"Goal:
+Add screen shake when the player is hit.
+
+Requirements:
+- The shake should last 0.3 seconds with an intensity of 8 units.
+- Use camera2d for the shake.",,,5.0,
+other fields,"the the video thumbnail shows black frame, how do i pick frame at 00:00:05 as thumbnail with ffmpeg output thumb.jpg",left alone,,,,3.4,
+other fields,"game jam due january 9 and my web build shows gray screen on itch, works fine in editor, console says SharedArrayBuffer something",left alone,,,,5.4,
+other fields,"health bar goes negative and fills backwards when damge is more than hp, max_hp 100, function is take_damage in enemy.cs",left alone,,,,4.3,
+other fields,"3d print of my game character miniature keeps snapping at ankles, scale is 32mm no sorry 28mm, pose i cant change",asked what was meant,"Goal:
+Stop the 3D-printed miniature of my game character from snapping at the ankles.
+
+Context:
+- The miniature is at 28mm scale.
+- It keeps snapping at the ankles.
+
+Constraints:
+The character's pose cannot be changed.","keeps snapping at ankles: Ankle shape = wall thickness, fillet; Tougher material = toughness, ductility; Print direction = print orientation, layer adhesion; Support removal = support structure; Hidden reinforcement = reinforcing pin","What printing process and material are you using? | When do the ankles snap: during support removal, during handling or at some other time?",9.2,
+other fields,"voice chat in my game picks up the game sounds from speakers and echos back, photon voice, any echo cancel setting??",left alone,,,,5.0,
+other fields,"turntable animation of my car model 360 degrees in 120 frames but it speeds up and slows at ends, want constant, also dont move the lights",rewritten,"Goal:
+Make the turntable animation of my car model rotate at a constant speed.
+
+Context:
+The animation currently has an ease in and ease out at its ends.
+
+Requirements:
+- Rotate 360 degrees in 120 frames.
+- Use linear interpolation for the rotation.
+
+Constraints:
+Don't move the lights.",,,5.3,
+other fields,"um so my my website navbar is is coverin the top of the page when i scroll, its 64px tall and the anchor links land under it how do i fix",rewritten,"Goal:
+Explain how to fix my website's navbar overlapping the page content.
+
+Context:
+- The navbar is 64px tall.
+- It covers the top of the page when I scroll.
+- When I follow anchor links, their targets land underneath it.",,,8.1,
+other fields,"the the login button on my app does nothing nothing when i tap it on android but on iphone its fine, uh flutter btw",rewritten,"Goal:
+Fix the login button in my app on Android.
+
+Context:
+- The app is built with Flutter.
+- Tapping the login button does nothing on Android.
+- It works fine on iPhone.",,,5.0,
+other fields,my postgres qurey takes liek 9 secnds on the ordres table pls help i think i need a index on custmer_id no wait on created_at,rewritten,"Goal:
+Help me reduce the latency of my slow Postgres query.
+
+Context:
+- The query on the ordres table takes about 9 seconds.
+- I think I need a database index on created_at rather than on custmer_id.",,,9.5,
+other fields,"CAn you make teh chart bars blue no sorry i mean the line is blue and bars should be gray, its the matplotlib one in sales_plot.py",rewritten,"Goal:
+Change the colours of the matplotlib chart in sales_plot.py.
+
+Requirements:
+- Make the line blue.
+- Make the bars gray.",,,5.5,
+other fields,so uh im training a imgae classifier and the loss goes NaN after like epoch 3 my learning rate is 0.01 i think thats too hgih??,rewritten,"Goal:
+Fix the loss becoming NaN while training my image classification model.
+
+Context:
+- The loss goes NaN after about epoch 3, possibly due to exploding gradients.
+- My learning rate is 0.01.
+
+Requirements:
+Check whether the learning rate is too high, as I suspect it might be.",,,6.3,
+other fields,my dog keeps barking anyway the contact form on my site sends emails twice twice every time someone hits submit,rewritten,"Goal:
+Fix the duplicate emails from the contact form on my site.
+
+Context:
+The form sends emails twice every time someone hits submit.
+
+Requirements:
+Ensure idempotency, so that a submission has the effect of being sent only once.",,,5.8,
+other fields,"in utils.js the functon formatDate shows the month one behind, like march shows as feburary, dont touch the other functions",left alone,,,,3.7,
+other fields,"we have a a dropdown that says ""Sort by"" and it it should default to newest not oldest",left alone,,,,3.4,
+other fields,"how how do i conect my arduino sensor readings to a web dashbord, data comes every 5 secnds on serial port COM3 actualy its COM4 sorry",rewritten,"Goal:
+How do I connect my Arduino sensor readings to a web dashboard?
+
+Context:
+The data arrives over serial communication every 5 secnds on serial port COM4, not COM3.",,,9.3,
+other fields,"the pie chart has to many slices its unreadable can u group anything under 2% into ""Other""",left alone,,,,3.5,
+other fields,"want my react app to remember dark mode after refresh refresh, its just resets every time ugh",rewritten,"Goal:
+Make my React app persist the dark mode setting across page refreshes.
+
+Context:
+The dark mode setting currently resets on every refresh.",,,5.2,
+other fields,"DONT CHANGE THE DATABSE SCHEMA but i need the signup page to reject duplicate emails, rite now it lets em in",left alone,,,,4.2,
+other fields,my flask app runs on port 5000 but mac says its already in use so um make it 5050 actually make that 8080,rewritten,"Goal:
+Change my Flask app's port to 8080.
+
+Context:
+The app runs on port 5000, but macOS reports that the port is already in use (a port conflict).",,,4.5,
+other fields,"exporting csv from the dashbaord the dates come out as numbers like 45123 wich is is weird, excel thing?",rewritten,"Goal:
+Work out why dates look wrong in CSV exports from the dashboard.
+
+Context:
+When I export a CSV from the dashboard, the dates come out as numbers like 45123, which is weird.
+
+Requirements:
+Tell me whether this is an Excel thing, possibly Excel showing dates as date serial numbers.",,,5.9,
+other fields,i i got a CORS eror when my frontend on localhost:3000 calls the api on localhost:4000 wat do,left alone,,,,4.2,
+other fields,"fine tuning a small langauge model on my recipes, got 800 examples no wait i counted again its 650, is that enuf",rewritten,"Goal:
+Tell me whether I have enough examples for fine-tuning a small language model on my recipes.
+
+Context:
+I have 650 examples.",,What should the fine-tuned model be able to do with the recipes?,5.3,
+other fields,"the images on my portfolio take forever, theyre like 4 MB each how do i make em smaller without looking bad",rewritten,"Goal:
+How do I reduce the file size of the images on my portfolio to improve their load time?
+
+Context:
+The images are about 4 MB each and take a very long time to load.
+
+Constraints:
+Compress them without visible compression artefacts or other noticeable loss of quality.",,,8.2,
+other fields,"um the histogram of ages use bins of 5 years not 10, start at 18, oh and keep the title how it is",rewritten,"Goal:
+Adjust the age histogram.
+
+Requirements:
+- Use 5-year bins instead of 10-year bins.
+- Start the bins at 18.
+
+Constraints:
+Keep the title as it is.",,,4.7,
+other fields,"mongo db keeps disconecting after 30 seconds of idle, node app, started yesterday i think",left alone,,,,6.1,
+other fields,"in the app the todo list when you delete one item it deletes the wrong one, probly the key thing in the list, react natve",rewritten,"Goal:
+Fix item deletion in the app's React Native todo list.
+
+Context:
+- Deleting one item from the list deletes the wrong one.
+- The cause is probably the list's `key` prop.",,,5.2,
+other fields,"ok so the header font is Lobster, not the header the FOOTER, change it to something readable",rewritten,Change the footer typeface from Lobster to a readable one.,,,4.9,
+other fields,my sqlite file game.db got big like 2 gigs after i deleted lots of rows why why didnt it shrink,left alone,,,,3.9,
+other fields,"i want a line graph of my weight from weights.csv columns are date and kg, smooth it with a 7 day average",left alone,,,,2.6,
+other fields,"the mo- modal popup wont close when i press Escape, it closes fine with the X button",left alone,,,,3.8,
+other fields,"train_model.py crashes with CUDA out of memory, batch size is 64 try 16 hmm no lets do 32 first",rewritten,"Goal:
+Fix the CUDA out of memory crash in train_model.py.
+
+Context:
+The batch size is currently 64.
+
+Requirements:
+Try a batch size of 32 first.",,,4.2,
+other fields,can you make the website look good on phones the the sidebar squishes everything below like 600px,rewritten,"Goal:
+Make the website's responsive design look good on phones.
+
+Context:
+Below a viewport width of about 600px, the sidebar squishes everything.
+
+Requirements:
+Fix the layout below that breakpoint so the sidebar no longer squishes the content.",,,4.1,
+other fields,uh my boss no its my uncle wants a search bar on his bakery site that searches the product names only,rewritten,"Goal:
+Add a search bar to my uncle's bakery site.
+
+Requirements:
+The search must cover product names only.",,,3.9,
+other fields,"i have two tables users and orders and i want users who never ordered anything, mysql, pls pls just the query",left alone,,,,3.5,
+other fields,"my chart.js y axis starts at 40 and makes the differnce look huge, make it start at zero",left alone,,,,2.9,
+other fields,"the chatbot i made with a api keeps forgetting what i said one message ago, python, um how to keep history",rewritten,"Goal:
+Show me how to keep conversation history in my chatbot.
+
+Context:
+- I built the chatbot in Python using a large language model API.
+- It keeps forgetting what I said just one message earlier.",,,6.0,
+other fields,"deploy failed it says ""Module not found: ./Header"" but the file is there its header.jsx works on my laptop tho",left alone,,,,4.6,
+other fields,"the scatter plot points overlap so much, 20000 of them, make them see throuh or somthing, alpha maybe",rewritten,"Goal:
+Reduce the overplotting in the scatter plot.
+
+Context:
+The plot has 20000 points, and they overlap heavily.
+
+Requirements:
+Make the points see-through or something similar, perhaps using alpha transparency.",,,5.2,
+other fields,"add a column to the the invoices table called paid_at, not null no actually allow nulls cause old rows dont have it",rewritten,"Goal:
+Add a nullable column called paid_at to the invoices table.
+
+Context:
+Existing rows don't have a value for it.",,,6.6,
+other fields,"my timer app counts down wrong when the screen is off, 25 minute pomodoro ends at like 31 minutes",rewritten,"Goal:
+Fix my timer app so that it counts down accurately when the screen is off.
+
+Context:
+With the screen off, a 25 minute pomodoro ends at about 31 minutes, possibly because of throttling of the countdown while the screen is off.",,,6.9,
+other fields,the api key is just sitting in my javascript file in the browser thats bad right?? how to hide it,left alone,,,,3.3,
+other fields,"set the session timeout to 15 minutes, wait my friend said thats annoying, 45 min",rewritten,"Goal:
+Set the session timeout to 45 min.
+
+Context:
+A friend said that 15 minutes is annoying.",,,7.5,
+other fields,"resently the site footer floats in the middle on short pages, want it stuck at the botom but not fixed",rewritten,"Goal:
+Make the site footer behave as a sticky footer.
+
+Context:
+On short pages, the footer currently sits in the middle of the page.
+
+Requirements:
+The footer should sit at the bottom on short pages.
+
+Constraints:
+Don't use fixed positioning.",,,5.4,
+other fields,"my model gets 99% on training and 61% on test, is that the overfiting thing, its only 300 pics",left alone,,,,3.7,
+other fields,on the signup form the pasword needs at least 8 chars scratch that 12 chars and one number,rewritten,"Goal:
+Apply input validation to the password on the signup form.
+
+Requirements:
+The password must be at least 12 characters long and contain at least one number.",,,5.5,
+other fields,"dashboard bar chart labels are cut off at the bottom, long names like ""Northwest Regional Office"", rotate or flip it idk",rewritten,"Goal:
+Fix the cut-off category labels on the dashboard bar chart.
+
+Context:
+- The labels are truncated at the bottom of the chart.
+- The category names are long, like ""Northwest Regional Office"".
+
+Requirements:
+Either rotate the labels or switch to a horizontal bar chart; I'm not sure which.",,,4.8,
+other fields,in pandas how do i i merge sales.csv and stores.csv on store_id without losing sales that have no store,left alone,,,,3.6,
+other fields,"the dark theme text on the left panel, not left i mean right panel, is gray on gray cant read it",rewritten,"Goal:
+Fix the contrast ratio of the text on the right panel in dark mode so that it is readable.
+
+Context:
+The text is currently gray on gray and I can't read it.",,,3.9,
+other fields,"so my video background autoplays on desktop but NOT on iphone safari, um muted is already set",left alone,,,,3.4,
+other fields,"backup script for the databse shoud run every night at 2am, oh and dont delete the old backups ever",left alone,,,,3.3,
+other fields,"the uh the function getUserScore returns undefined sometimes, i think its async and im not waiting for it",left alone,,,,2.6,
+other fields,"heat map of commits by hour and weekday please, data is in commits.json, weeks start monday not sunday",left alone,,,,3.0,
+other fields,"my esp32 web page to toggle the LED on GPIO 2 works once then freezes, its on pin 4 now i moved it",rewritten,"Goal:
+Fix my ESP32 web page for toggling the LED so that it no longer freezes.
+
+Context:
+- The web page works once and then freezes.
+- The LED was on GPIO 2, but I have moved it and it is now on pin 4.",,,10.3,
+other fields,the checkout total shows 19.999999 dollars lol fix the rounding but leave the tax calculaton alone,left alone,,,,3.2,
+other fields,"i want the app to send a reminder notification on the 1st of each month, or wait the 3rd, bills clear late",rewritten,"Goal:
+Set up a scheduled task in the app that sends a monthly reminder notification.
+
+Context:
+Bills clear late.
+
+Requirements:
+Send the reminder on the 3rd of each month rather than the 1st.",,,10.9,
+other fields,"recomendation thing for my movie list, like suggest stuff based on ratings 1 to 5, dont need anything fancy",rewritten,"Goal:
+Build a simple recommendation system for my movie list.
+
+Requirements:
+Suggest movies based on ratings from 1 to 5.
+
+Constraints:
+Nothing fancy is needed.",,"Are the ratings only yours, or are there ratings from other people too?",4.7,
+other fields,"CSS grid cards should be 3 per row, 2 on tablet, four no i meant 1 on phone",rewritten,"Goal:
+Make the CSS grid card layout responsive.
+
+Requirements:
+Show 3 cards per row, 2 on tablet and 1 on phone.",,,5.7,

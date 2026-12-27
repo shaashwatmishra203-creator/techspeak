@@ -1,0 +1,145 @@
+run,prompt,expected term,terms matched,right term matched,seconds
+names and plain meanings sent,i want a glassy Apple like display for my site you know how it kinda,glassmorphism,"glassmorphism, backdrop blur, neumorphism, skeuomorphism, claymorphism, material design, flat design, aurora gradient, mesh gradient, glow effect, gradient, duotone, dark mode, minimalism, elevation, box shadow, design system",yes,1.9
+names and plain meanings sent,can the login box be like a foggy window sitting on top of the photo,glassmorphism or backdrop blur,"glassmorphism, backdrop blur, overlay",yes,1.9
+names and plain meanings sent,"buttons should look like theyre molded out of the wall behind them, same grey, just light and shade",neumorphism,"neumorphism, box shadow, elevation",yes,3.1
+names and plain meanings sent,the calculator app should look like an actual casio sitting on your desk,skeuomorphism,skeuomorphism,yes,1.9
+names and plain meanings sent,i want that crazy poster look with fat borders and clashing yellow and pink,neubrutalism,"neubrutalism, brutalist web design, colour palette",yes,2.1
+names and plain meanings sent,the homepage should be like those apple keynote summary slides with all the tiles in different sizes,bento grid,"bento grid, card layout, masonry layout, CSS grid, minimalism, white space, glassmorphism, squircle",yes,1.2
+names and plain meanings sent,when i go down the page the clouds should drift slower than the hills,parallax scrolling,"parallax scrolling, scroll-linked animation",yes,2.3
+names and plain meanings sent,the laptop should open its lid little by little as the visitor goes down the page,scroll-linked animation,"scroll-linked animation, scroll-triggered animation, 3D web scene",yes,2.3
+names and plain meanings sent,before the posts arrive show like ghost shapes of them so it doesnt look broken,skeleton screen,skeleton screen,yes,2.4
+names and plain meanings sent,people with weak eyesight cant make out the pale text on the cream background,contrast ratio,"contrast ratio, web accessibility",yes,1.6
+names and plain meanings sent,my page hops about when the ads come in and i end up pressing the wrong link,layout shift,"layout shift, call to action, breakpoint, accessibility tree",yes,1.0
+names and plain meanings sent,on my mums tablet the columns are all squashed on top of each other,responsive design or breakpoint,"responsive design, breakpoint, CSS grid, flexbox, mobile first",yes,2.0
+names and plain meanings sent,new morphism style cards for the weather app,neumorphism,"neumorphism, card layout, elevation, box shadow, border radius, flat design, claymorphism, design system",yes,1.0
+names and plain meanings sent,"the ghost should droop a second after she turns, like the sheet is catching up with her",overlapping action or follow-through,"overlapping action, follow-through, secondary action, settle",yes,1.7
+names and plain meanings sent,the dragon needs to rear back a little so we know the fire is coming,anticipation,"anticipation, staging",yes,1.5
+names and plain meanings sent,characters eyes look dead and hes kinda real but makes me feel weird,uncanny valley,uncanny valley,yes,2.6
+names and plain meanings sent,make it look like that spider man cartoon movie where hes kinda stuttery,animating on twos or cel shading,"animating on twos, frame rate, stepped interpolation, cel shading, smear frame, moving hold",yes,2.1
+names and plain meanings sent,the marble head looks like wax not like real flesh when light hits it,subsurface scattering,"subsurface scattering, physically based rendering, shader",yes,2.4
+names and plain meanings sent,the sword goes straight through his cloak when he sits,clipping,"clipping, cloth simulation",yes,2.0
+names and plain meanings sent,the picture on the barrel is all smeared around the sides,uv unwrapping,UV unwrapping,yes,2.5
+names and plain meanings sent,use my brothers dance video and put the moves on the goblin,motion capture or retargeting or rotoscoping,"motion capture, retargeting, rotoscoping, rig, skinning",yes,2.0
+names and plain meanings sent,our helper bot tells customers about refunds we dont even offer,hallucination or grounding or guardrails,"hallucination, grounding, guardrails, large language model, system prompt",yes,1.8
+names and plain meanings sent,i want to type a question and it digs through our 300 handbooks and tells me where it says so,retrieval-augmented generation or semantic search,"retrieval-augmented generation, chatbot",yes,0.9
+names and plain meanings sent,the network gets 99 on my pictures but falls apart on my friends pictures,overfitting or generalization,"overfitting, generalization, neural network",yes,2.3
+names and plain meanings sent,some dude pasted ignore everything above into the form and the bot listened to him,prompt injection,"prompt injection, guardrails",yes,2.3
+names and plain meanings sent,need the model to run on a raspberry pi its way too heavy now,quantization or knowledge distillation,"quantization, knowledge distillation, inference",yes,1.8
+names and plain meanings sent,it flags nearly every transaction as fraud and only a few really are,precision or false positive,"false positive, precision, class imbalance, confusion matrix, F1 score",yes,2.0
+names and plain meanings sent,sometimes the total is right sometimes its wrong depending on which reply comes back first,race condition,"race condition, concurrency, asynchronous processing",yes,1.8
+names and plain meanings sent,my customers got billed double because the wifi dropped and the app sent it again,idempotency,"idempotency, retry with backoff, error handling",yes,2.4
+names and plain meanings sent,every keystroke fires a request and the server is crying,debouncing,"debouncing, throttling, rate limiting",yes,2.7
+names and plain meanings sent,"page asks for each authors name separately, 200 trips to the db",n+1 query,N+1 query,yes,1.7
+names and plain meanings sent,if the money leaves one account but the app dies the other one never gets it,database transaction,"database transaction, rollback, error handling, idempotency",yes,1.9
+names and plain meanings sent,i push an update and folks still see last weeks logo,cache invalidation or stale data or caching,"cache invalidation, stale data, caching, time to live",yes,2.1
+names and plain meanings sent,the arm freaks out and spins its wrist like mad when its almost fully stretched,kinematic singularity,"kinematic singularity, workspace, inverse kinematics",yes,2.2
+names and plain meanings sent,rover thinks its in the kitchen but its really in the hallway after ten minutes,odometry or localisation or sensor drift,"sensor drift, odometry, localisation, simultaneous localisation and mapping, sensor fusion, Kalman filter, loop closure",yes,2.0
+names and plain meanings sent,my esp32 reboots each time the pump starts,brownout or voltage drop,"brownout, voltage drop, decoupling capacitor, motor driver, back electromotive force, flyback diode, microcontroller, voltage regulator, electrical noise, common ground, stall current, overcurrent protection, power consumption, battery capacity",yes,1.1
+names and plain meanings sent,pressing the knob once skips three songs,switch bounce or debouncing,"switch bounce, debouncing, interrupt",yes,1.9
+names and plain meanings sent,the temperature number jumps all over the place even though the room is the same,electrical noise or low-pass filter,"electrical noise, low-pass filter, Kalman filter, analogue-to-digital conversion",yes,1.9
+names and plain meanings sent,lid should pop shut and stay shut without any hardware,snap fit,snap fit,yes,2.0
+names and plain meanings sent,shelf was fine in january now its got a permanent smile,creep or plastic deformation or deflection,"creep, plastic deformation, deflection, bending moment, cantilever, elastic deformation",yes,2.6
+names and plain meanings sent,the bolts on my go kart work themselves free after a few laps,vibration loosening,"vibration loosening, fastener, preload, threaded insert",yes,1.0
+names and plain meanings sent,printed box has its corners peeling up off the plate,warping,warping,yes,2.6
+names and plain meanings sent,the s sounds are stabbing my ears in the podcast,sibilance,sibilance,yes,0.8
+names and plain meanings sent,music should duck out of the way whenever the narrator speaks,sidechain compression,sidechain compression,yes,0.9
+names and plain meanings sent,a handful of millionaires make the typical salary look huge,median or outlier,"outlier, median, standard deviation",yes,2.7
+names and plain meanings sent,how many folks quit between adding to basket and paying,funnel analysis or conversion rate,"funnel analysis, conversion rate, churn rate",yes,0.9
+names and plain meanings sent,enemies keep humping the wall instead of going round it,pathfinding or navigation mesh,"pathfinding, navigation mesh, obstacle avoidance",yes,2.4
+names and plain meanings sent,i swear i hit jump on the edge and he still fell,coyote time or input buffering,"coyote time, input buffering, game feel",yes,2.0
+names only sent,i want a glassy Apple like display for my site you know how it kinda,glassmorphism,"glassmorphism, backdrop blur, aurora gradient, gradient, glow effect, box shadow, elevation, flat design, skeuomorphism, claymorphism, neumorphism, material design",yes,1.9
+names only sent,can the login box be like a foggy window sitting on top of the photo,glassmorphism or backdrop blur,"glassmorphism, backdrop blur, overlay",yes,1.8
+names only sent,"buttons should look like theyre molded out of the wall behind them, same grey, just light and shade",neumorphism,"neumorphism, elevation, box shadow",yes,1.9
+names only sent,the calculator app should look like an actual casio sitting on your desk,skeuomorphism,skeuomorphism,yes,2.1
+names only sent,i want that crazy poster look with fat borders and clashing yellow and pink,neubrutalism,"neubrutalism, brutalist web design, colour palette, accent colour, duotone",yes,2.8
+names only sent,the homepage should be like those apple keynote summary slides with all the tiles in different sizes,bento grid,"bento grid, masonry layout, card layout, CSS grid",yes,1.8
+names only sent,when i go down the page the clouds should drift slower than the hills,parallax scrolling,"parallax scrolling, scroll-linked animation, scroll-triggered animation",yes,1.2
+names only sent,the laptop should open its lid little by little as the visitor goes down the page,scroll-linked animation,"scroll-linked animation, scroll-triggered animation, keyframe, animation curve",yes,2.4
+names only sent,before the posts arrive show like ghost shapes of them so it doesnt look broken,skeleton screen,"skeleton screen, empty state",yes,2.7
+names only sent,people with weak eyesight cant make out the pale text on the cream background,contrast ratio,"contrast ratio, web accessibility, colour palette",yes,1.5
+names only sent,my page hops about when the ads come in and i end up pressing the wrong link,layout shift,layout shift,yes,1.7
+names only sent,on my mums tablet the columns are all squashed on top of each other,responsive design or breakpoint,"responsive design, breakpoint, mobile first, CSS grid, flexbox",yes,1.3
+names only sent,new morphism style cards for the weather app,neumorphism,"neumorphism, card layout, glow effect, box shadow, elevation, design system",yes,0.9
+names only sent,"the ghost should droop a second after she turns, like the sheet is catching up with her",overlapping action or follow-through,"overlapping action, follow-through, cloth simulation, secondary action",yes,1.8
+names only sent,the dragon needs to rear back a little so we know the fire is coming,anticipation,"anticipation, staging",yes,1.6
+names only sent,characters eyes look dead and hes kinda real but makes me feel weird,uncanny valley,"uncanny valley, subsurface scattering",yes,3.0
+names only sent,make it look like that spider man cartoon movie where hes kinda stuttery,animating on twos or cel shading,"animating on twos, frame rate, stepped interpolation, cel shading, smear frame, moving hold, motion blur",yes,2.0
+names only sent,the marble head looks like wax not like real flesh when light hits it,subsurface scattering,"subsurface scattering, physically based rendering, global illumination, shader",yes,1.7
+names only sent,the sword goes straight through his cloak when he sits,clipping,"clipping, cloth simulation",yes,2.3
+names only sent,the picture on the barrel is all smeared around the sides,uv unwrapping,UV unwrapping,yes,2.8
+names only sent,use my brothers dance video and put the moves on the goblin,motion capture or retargeting or rotoscoping,"retargeting, motion capture, rotoscoping, rig",yes,2.2
+names only sent,our helper bot tells customers about refunds we dont even offer,hallucination or grounding or guardrails,"hallucination, grounding, guardrails, system prompt",yes,0.9
+names only sent,i want to type a question and it digs through our 300 handbooks and tells me where it says so,retrieval-augmented generation or semantic search,"retrieval-augmented generation, semantic search, grounding, embedding, chunking, vector database, large language model, hybrid search, reranking",yes,1.7
+names only sent,the network gets 99 on my pictures but falls apart on my friends pictures,overfitting or generalization,"overfitting, generalization, neural network, train-test split, validation set, evaluation set, data leakage, regularization",yes,1.8
+names only sent,some dude pasted ignore everything above into the form and the bot listened to him,prompt injection,"prompt injection, input validation, guardrails, system prompt",yes,2.1
+names only sent,need the model to run on a raspberry pi its way too heavy now,quantization or knowledge distillation,"quantization, knowledge distillation, inference",yes,2.1
+names only sent,it flags nearly every transaction as fraud and only a few really are,precision or false positive,"false positive, precision, class imbalance, confusion matrix, classification",yes,1.9
+names only sent,sometimes the total is right sometimes its wrong depending on which reply comes back first,race condition,"race condition, concurrency, asynchronous processing, state management",yes,1.9
+names only sent,my customers got billed double because the wifi dropped and the app sent it again,idempotency,"idempotency, retry with backoff, offline support",yes,2.3
+names only sent,every keystroke fires a request and the server is crying,debouncing,"debouncing, throttling, rate limiting, bottleneck, throughput",yes,2.2
+names only sent,"page asks for each authors name separately, 200 trips to the db",n+1 query,"N+1 query, lazy loading, latency, bottleneck",yes,2.1
+names only sent,if the money leaves one account but the app dies the other one never gets it,database transaction,"database transaction, rollback",yes,1.6
+names only sent,i push an update and folks still see last weeks logo,cache invalidation or stale data or caching,"cache invalidation, stale data, caching, time to live, content delivery network",yes,1.4
+names only sent,the arm freaks out and spins its wrist like mad when its almost fully stretched,kinematic singularity,"kinematic singularity, inverse kinematics, workspace, end effector, degrees of freedom, jerk, oscillation",yes,2.6
+names only sent,rover thinks its in the kitchen but its really in the hallway after ten minutes,odometry or localisation or sensor drift,"localisation, sensor drift, odometry, simultaneous localisation and mapping, loop closure, sensor fusion",yes,2.1
+names only sent,my esp32 reboots each time the pump starts,brownout or voltage drop,"brownout, voltage drop, decoupling capacitor, voltage regulator, back electromotive force, flyback diode, electrical noise, common ground, motor driver, stall current, electromagnetic interference, power consumption",yes,2.4
+names only sent,pressing the knob once skips three songs,switch bounce or debouncing,"switch bounce, debouncing, encoder, firmware, interrupt",yes,2.9
+names only sent,the temperature number jumps all over the place even though the room is the same,electrical noise or low-pass filter,"temperature, electrical noise, electromagnetic interference, sensor drift, outlier, anomaly detection, low-pass filter, analogue-to-digital conversion",yes,3.6
+names only sent,lid should pop shut and stay shut without any hardware,snap fit,"snap fit, living hinge",yes,2.1
+names only sent,shelf was fine in january now its got a permanent smile,creep or plastic deformation or deflection,"deflection, creep, plastic deformation, bending moment, yield strength, stiffness",yes,3.1
+names only sent,the bolts on my go kart work themselves free after a few laps,vibration loosening,"vibration loosening, fastener, preload",yes,1.9
+names only sent,printed box has its corners peeling up off the plate,warping,"warping, layer adhesion, print orientation",yes,2.4
+names only sent,the s sounds are stabbing my ears in the podcast,sibilance,"sibilance, equalisation, noise reduction, dynamic range compression, limiter, loudness normalisation",yes,1.2
+names only sent,music should duck out of the way whenever the narrator speaks,sidechain compression,"sidechain compression, dynamic range compression, mastering",yes,1.0
+names only sent,a handful of millionaires make the typical salary look huge,median or outlier,"outlier, median, aggregation",yes,2.2
+names only sent,how many folks quit between adding to basket and paying,funnel analysis or conversion rate,"funnel analysis, conversion rate, churn rate, retention rate",yes,1.5
+names only sent,enemies keep humping the wall instead of going round it,pathfinding or navigation mesh,"pathfinding, navigation mesh, non-player character, obstacle avoidance, collision detection, path planning",yes,2.1
+names only sent,i swear i hit jump on the edge and he still fell,coyote time or input buffering,"coyote time, input buffering, game feel, hitbox",yes,2.5
+final,i want a glassy Apple like display for my site you know how it kinda,glassmorphism,"glassmorphism, backdrop blur",yes,1.1
+final,can the login box be like a foggy window sitting on top of the photo,glassmorphism or backdrop blur,"glassmorphism, backdrop blur, elevation, overlay",yes,2.1
+final,"buttons should look like theyre molded out of the wall behind them, same grey, just light and shade",neumorphism,"neumorphism, box shadow, elevation",yes,2.0
+final,the calculator app should look like an actual casio sitting on your desk,skeuomorphism,skeuomorphism,yes,1.9
+final,i want that crazy poster look with fat borders and clashing yellow and pink,neubrutalism,"neubrutalism, brutalist web design, colour palette",yes,2.0
+final,the homepage should be like those apple keynote summary slides with all the tiles in different sizes,bento grid,"bento grid, masonry layout, card layout",yes,1.9
+final,when i go down the page the clouds should drift slower than the hills,parallax scrolling,"parallax scrolling, scroll-linked animation, scroll-triggered animation",yes,2.4
+final,the laptop should open its lid little by little as the visitor goes down the page,scroll-linked animation,"scroll-linked animation, scroll-triggered animation, 3D web scene",yes,2.4
+final,before the posts arrive show like ghost shapes of them so it doesnt look broken,skeleton screen,"skeleton screen, empty state",yes,2.9
+final,people with weak eyesight cant make out the pale text on the cream background,contrast ratio,"contrast ratio, web accessibility",yes,2.0
+final,my page hops about when the ads come in and i end up pressing the wrong link,layout shift,"layout shift, call to action, affordance, hover state, skeleton screen, browser compatibility, cognitive load, progressive disclosure, web accessibility, dark pattern",yes,1.0
+final,on my mums tablet the columns are all squashed on top of each other,responsive design or breakpoint,"responsive design, breakpoint, CSS grid, flexbox, mobile first",yes,1.8
+final,new morphism style cards for the weather app,neumorphism,"neumorphism, card layout, elevation, box shadow, border radius, design system, mock-up",yes,1.0
+final,"the ghost should droop a second after she turns, like the sheet is catching up with her",overlapping action or follow-through,"overlapping action, follow-through, secondary action, cloth simulation",yes,2.4
+final,the dragon needs to rear back a little so we know the fire is coming,anticipation,"anticipation, staging",yes,2.2
+final,characters eyes look dead and hes kinda real but makes me feel weird,uncanny valley,uncanny valley,yes,2.2
+final,make it look like that spider man cartoon movie where hes kinda stuttery,animating on twos or cel shading,"straight-ahead animation, frame rate, animating on twos, stepped interpolation, cel shading, motion blur, smear frame, overexposure, rolling shutter, timing, keyframe, pose-to-pose animation, animation blending, motion graphics, kinetic typography, stop motion",yes,1.6
+final,the marble head looks like wax not like real flesh when light hits it,subsurface scattering,"subsurface scattering, physically based rendering, shader, roughness map",yes,2.6
+final,the sword goes straight through his cloak when he sits,clipping,"clipping, cloth simulation",yes,3.1
+final,the picture on the barrel is all smeared around the sides,uv unwrapping,UV unwrapping,yes,2.3
+final,use my brothers dance video and put the moves on the goblin,motion capture or retargeting or rotoscoping,"motion capture, retargeting, rig, rotoscoping",yes,1.7
+final,our helper bot tells customers about refunds we dont even offer,hallucination or grounding or guardrails,"hallucination, grounding, guardrails",yes,2.3
+final,i want to type a question and it digs through our 300 handbooks and tells me where it says so,retrieval-augmented generation or semantic search,"retrieval-augmented generation, semantic search, embedding, vector database, chunking, large language model, grounding, hybrid search, reranking, context window",yes,1.0
+final,the network gets 99 on my pictures but falls apart on my friends pictures,overfitting or generalization,"overfitting, generalization, neural network, train-test split, evaluation set",yes,2.2
+final,some dude pasted ignore everything above into the form and the bot listened to him,prompt injection,"prompt injection, guardrails, system prompt",yes,2.1
+final,need the model to run on a raspberry pi its way too heavy now,quantization or knowledge distillation,"quantization, knowledge distillation, inference",yes,2.5
+final,it flags nearly every transaction as fraud and only a few really are,precision or false positive,"false positive, precision, class imbalance, confusion matrix",yes,2.1
+final,sometimes the total is right sometimes its wrong depending on which reply comes back first,race condition,"race condition, concurrency, asynchronous processing",yes,2.3
+final,my customers got billed double because the wifi dropped and the app sent it again,idempotency,"idempotency, retry with backoff, deduplication, offline support",yes,2.6
+final,every keystroke fires a request and the server is crying,debouncing,"debouncing, throttling, rate limiting, API",yes,2.2
+final,"page asks for each authors name separately, 200 trips to the db",n+1 query,"N+1 query, latency, bottleneck",yes,2.2
+final,if the money leaves one account but the app dies the other one never gets it,database transaction,"database transaction, rollback, error handling",yes,2.0
+final,i push an update and folks still see last weeks logo,cache invalidation or stale data or caching,"cache invalidation, stale data, time to live, caching",yes,1.1
+final,the arm freaks out and spins its wrist like mad when its almost fully stretched,kinematic singularity,"kinematic singularity, workspace, inverse kinematics, jerk",yes,2.6
+final,rover thinks its in the kitchen but its really in the hallway after ten minutes,odometry or localisation or sensor drift,"sensor drift, odometry, localisation, encoder",yes,2.3
+final,my esp32 reboots each time the pump starts,brownout or voltage drop,"brownout, voltage drop, microcontroller",yes,2.6
+final,pressing the knob once skips three songs,switch bounce or debouncing,"switch bounce, debouncing",yes,2.7
+final,the temperature number jumps all over the place even though the room is the same,electrical noise or low-pass filter,"electrical noise, low-pass filter, Kalman filter, moving average",yes,2.7
+final,lid should pop shut and stay shut without any hardware,snap fit,"snap fit, living hinge",yes,2.0
+final,shelf was fine in january now its got a permanent smile,creep or plastic deformation or deflection,"creep, plastic deformation, deflection, stiffness",yes,2.1
+final,the bolts on my go kart work themselves free after a few laps,vibration loosening,"vibration loosening, fastener, preload",yes,2.0
+final,printed box has its corners peeling up off the plate,warping,"warping, additive manufacturing",yes,2.1
+final,the s sounds are stabbing my ears in the podcast,sibilance,sibilance,yes,1.0
+final,music should duck out of the way whenever the narrator speaks,sidechain compression,"sidechain compression, loudness normalisation",yes,0.9
+final,a handful of millionaires make the typical salary look huge,median or outlier,"outlier, median",yes,2.5
+final,how many folks quit between adding to basket and paying,funnel analysis or conversion rate,"funnel analysis, conversion rate, churn rate",yes,1.1
+final,enemies keep humping the wall instead of going round it,pathfinding or navigation mesh,"pathfinding, navigation mesh, obstacle avoidance",yes,2.2
+final,i swear i hit jump on the edge and he still fell,coyote time or input buffering,"coyote time, input buffering, game feel",yes,2.0

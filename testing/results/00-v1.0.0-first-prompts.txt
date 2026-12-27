@@ -1,0 +1,781 @@
+==== Five messy prompts, rewritten by Sonnet (the model kept) ====
+
+--- prompt 1
+techspeak: Domains: animation
+
+ORIGINAL
+ok so the character jumps and it just looks kinda dead, like theres no wind up before he goes and when he lands his hair and coat just freeze instantly, also want it more cartoony but not crazy, keep it at 24 fps and dont touch the walk in hero_rig_v3.blend
+
+REWRITE
+Goal:
+Make the character's jump animation feel more alive.
+
+Context:
+The jump currently looks lifeless.
+
+Requirements:
+- Add anticipation before the jump.
+- Add follow-through to the hair and coat on landing, which currently freeze instantly.
+- Add some exaggeration for a more cartoony feel, without going too far.
+
+Constraints:
+- Keep it at 24 fps.
+- Don't touch the walk cycle in hero_rig_v3.blend.
+
+CHANGED
+- "wind up" -> anticipation
+- "hair and coat just freeze instantly" -> follow-through
+- "more cartoony" -> exaggeration
+- "the walk" -> walk cycle
+[exit 0 in 8s]
+--- prompt 2
+techspeak: Domains: engineering
+
+ORIGINAL
+my bracket thingy keeps cracking at the inside corner every time after like a few hundred uses, its 3mm pla, i want it to stop doing that and also it bends too much at the end, but i cant make it any bigger than 40 x 25 mm cause it has to fit in the slot. the pin should just slide in easy
+
+REWRITE
+Goal:
+Modify my bracket to stop it cracking and reduce how much it bends.
+
+Context:
+- The bracket is 3mm PLA.
+- It suffers fatigue cracking at the inside corner every time, after a few hundred uses.
+- It deflects too much at the end.
+
+Requirements:
+- Stop the fatigue cracking at the inside corner.
+- Reduce the deflection at the end.
+- The pin should have a clearance fit so it slides in easily.
+
+Constraints:
+The bracket cannot be any bigger than 40 x 25 mm, because it has to fit in the slot.
+
+CHANGED
+- "keeps cracking" -> fatigue cracking
+- "bends too much" -> deflects too much (not in your glossary)
+- "slide in easy" -> clearance fit
+[exit 0 in 10s]
+--- prompt 3
+techspeak: Domains: engineering
+
+ORIGINAL
+the arm goes to the cup but then it kinda wobbles back and forth around it before stopping and sometimes stops just short, motors are the "MG996R" ones and the code is in arm_ctrl.py, i want the gripper bit to get there smooth. dont wanna buy new motors
+
+REWRITE
+Goal:
+Make the end effector reach the cup smoothly.
+
+Context:
+- The arm moves to the cup, then oscillates about the target before stopping.
+- It sometimes stops with a small steady-state error, just short of the cup.
+- The motors are "MG996R" ones.
+- The code is in arm_ctrl.py.
+
+Constraints:
+I don't want to buy new motors.
+
+CHANGED
+- "wobbles back and forth around it" -> oscillates (not in your glossary)
+- "stops just short" -> steady-state error
+- "gripper bit" -> end effector
+[exit 0 in 8s]
+--- prompt 4
+techspeak: Domains: web performance, databases, backend
+
+ORIGINAL
+so the page is super slow when theres lots of people, i think its asking the database the same thing over and over, maybe remember the answers for a bit? but the prices cant be old. its in src/api/products.ts, function getProductList(). oh and if someone hits the button twice it shouldnt make two orders
+
+REWRITE
+Goal:
+Improve the page's performance under high traffic and prevent duplicate orders.
+
+Context:
+- The page is very slow when there are many concurrent users.
+- I think it is running the same database query repeatedly.
+- The relevant code is the function getProductList() in src/api/products.ts.
+
+Requirements:
+- Maybe cache the query results for a short time.
+- Make order submission idempotent, so that pressing the button twice does not create two orders.
+
+Constraints:
+Never serve stale prices.
+
+CHANGED
+- "lots of people" -> many concurrent users (not in your glossary)
+- "asking the database the same thing over and over" -> running the same database query repeatedly (not in your glossary)
+- "remember the answers" -> cache the query results (not in your glossary)
+- "prices cant be old" -> stale prices (not in your glossary)
+- "if someone hits the button twice it shouldnt make two orders" -> idempotent (not in your glossary)
+[exit 0 in 9s]
+--- prompt 5
+techspeak: Domains: animation, engineering
+
+ORIGINAL
+making a robot dog video in blender for the club, the feet kinda skate on the floor when it walks and all the legs start at the same time so it looks fake, and the real one has 12 motors so dont let the knees bend in ways the real one cant, need like a 10 sec clip that repeats without a jump, mp4
+
+REWRITE
+Goal:
+Create a believable walking video of a robot dog in Blender for the club.
+
+Context:
+- The current walk has foot sliding on the floor.
+- All the legs start moving at the same time, which makes the walk look fake.
+- The real robot dog has 12 motors.
+
+Requirements:
+- Eliminate the foot sliding.
+- Stagger the start times of the legs.
+- The clip must loop seamlessly.
+
+Constraints:
+Keep the knees within the joint limits of the real robot; they must not bend in ways it can't.
+
+Expected output:
+An MP4 clip of about 10 seconds.
+
+Open questions:
+- What are the knee joint limits on the real robot?
+
+CHANGED
+- "skate on the floor" -> foot sliding
+- "all the legs start at the same time" -> Stagger
+- "ways the real one cant" -> joint limits (not in your glossary)
+- "repeats without a jump" -> loop seamlessly (not in your glossary)
+[exit 0 in 10s]
+
+
+==== The same five prompts, rewritten by Haiku (compared, not kept) ====
+
+--- prompt 1
+techspeak: Domains: animation
+
+ok so the character jumps and it just looks kinda dead, like theres no wind up before he goes and when he lands his hair and coat just freeze instantly, also want it more cartoony but not crazy, keep it at 24 fps and dont touch the walk in hero_rig_v3.blend
+
+REWRITE
+Goal:
+Improve the character's jump animation so it reads as lively rather than dead.
+
+Context:
+- The character's jump looks dead.
+- There is no wind-up before the character jumps.
+- When the character lands, his hair and coat stop instantly instead of settling.
+
+Requirements:
+- Add anticipation before the jump.
+- Add follow-through to the hair and coat after landing.
+- Make the motion more cartoony, but not exaggerated to the point of being crazy.
+
+Constraints:
+- Keep the animation at 24 fps.
+- Do not modify the walk in hero_rig_v3.blend.
+
+CHANGED
+- "no wind up before he goes" -> anticipation
+- "hair and coat just freeze instantly" -> follow-through
+- "dont touch the walk in hero_rig_v3.blend" -> Do not modify the walk in hero_rig_v3.blend
+[exit 0 in 7s]
+--- prompt 2
+techspeak: Domains: engineering
+
+my bracket thingy keeps cracking at the inside corner every time after like a few hundred uses, its 3mm pla, i want it to stop doing that and also it bends too much at the end, but i cant make it any bigger than 40 x 25 mm cause it has to fit in the slot. the pin should just slide in easy
+
+REWRITE
+Goal:
+Prevent the 3 mm PLA bracket from cracking at its inside corner after repeated use while reducing its end deflection.
+
+Context:
+- The bracket is made of 3 mm PLA.
+- It cracks at the inside corner after a few hundred uses.
+- It bends too much at the end.
+- It has to fit in the slot, so it cannot be larger than 40 x 25 mm.
+- The pin should slide in easily.
+
+Requirements:
+- Stop the cracking at the inside corner, which is a stress concentration failing by fatigue.
+- Reduce the deflection at the end so it bends less, i.e. increase stiffness.
+- The pin must slide in easily, i.e. a clearance fit.
+
+Constraints:
+- Maximum footprint of 40 x 25 mm.
+- The bracket must fit in the slot.
+
+CHANGED
+- "bracket thingy" -> bracket (not in your glossary)
+- "bends too much at the end" -> deflection at the end
+- "slide in easy" -> clearance fit
+[exit 0 in 8s]
+--- prompt 3
+techspeak: Domains: engineering, robotics
+
+the arm goes to the cup but then it kinda wobbles back and forth around it before stopping and sometimes stops just short, motors are the "MG996R" ones and the code is in arm_ctrl.py, i want the gripper bit to get there smooth. dont wanna buy new motors
+
+REWRITE
+Goal:
+Make the end effector reach the cup smoothly without oscillating or stopping short.
+
+Context:
+- The arm moves to the cup, then oscillates back and forth around it before stopping.
+- Sometimes it stops just short of the cup.
+- The motors are MG996R servos.
+- The control code is in arm_ctrl.py.
+
+Requirements:
+The end effector should reach the cup smoothly.
+
+Constraints:
+Do not buy new motors.
+
+CHANGED
+- "the gripper bit" -> end effector
+[exit 0 in 7s]
+--- prompt 4
+techspeak: Domains: web backend, caching, API idempotency
+
+so the page is super slow when theres lots of people, i think its asking the database the same thing over and over, maybe remember the answers for a bit? but the prices cant be old. its in src/api/products.ts, function getProductList(). oh and if someone hits the button twice it shouldnt make two orders
+
+REWRITE
+Goal:
+Improve the response time of getProductList() under heavy load and make order submission idempotent.
+
+Context:
+- The page is very slow when many users are present.
+- I think it repeatedly queries the database for the same data.
+- The function is getProductList() in src/api/products.ts.
+
+Requirements:
+- Reduce repeated database queries, possibly by caching the results for a short time.
+- Product prices must not be served stale.
+- A second click on the order button must not create a second order.
+
+Constraints:
+Cached prices must never be out of date.
+[exit 0 in 7s]
+--- prompt 5
+techspeak: Domains: animation
+
+making a robot dog video in blender for the club, the feet kinda skate on the floor when it walks and all the legs start at the same time so it looks fake, and the real one has 12 motors so dont let the knees bend in ways the real one cant, need like a 10 sec clip that repeats without a jump, mp4
+
+REWRITE
+Goal:
+Create a 10-second looping Blender walk clip of a robot dog, delivered as an MP4, for the club video.
+
+Context:
+- The robot dog walk is being made in Blender for the club.
+- The feet skate on the floor when it walks.
+- All the legs start moving at the same time, which looks fake.
+- The real robot has 12 motors.
+
+Requirements:
+- Eliminate foot sliding so the planted feet stay fixed on the floor while walking.
+- Offset the timing of the legs so they do not all start at the same time.
+- The clip is about 10 seconds long and loops seamlessly with no visible jump.
+
+Constraints:
+Do not let the knees bend in ways the real robot cannot.
+
+Expected output:
+An MP4 video file.
+
+CHANGED
+- "feet kinda skate on the floor" -> foot sliding
+[exit 0 in 7s]
+
+
+==== The five prompts again on finished 1.0.0 ====
+
+--- prompt 1
+techspeak: Domains: animation
+
+ORIGINAL
+ok so the character jumps and it just looks kinda dead, like theres no wind up before he goes and when he lands his hair and coat just freeze instantly, also want it more cartoony but not crazy, keep it at 24 fps and dont touch the walk in hero_rig_v3.blend
+
+REWRITE
+Goal:
+Make the character's jump feel less lifeless.
+
+Context:
+- The jump has no anticipation before take-off.
+- On landing, the character's hair and coat freeze instantly.
+- The file is hero_rig_v3.blend.
+
+Requirements:
+- Add anticipation before the jump.
+- Add follow-through to the hair and coat on landing.
+- Make the animation more cartoony through exaggeration, but not to an extreme.
+
+Constraints:
+- Keep the frame rate at 24 fps.
+- Do not change the walk animation.
+
+CHANGED
+- "wind up" -> anticipation
+- "just freeze instantly" -> follow-through
+- "more cartoony" -> exaggeration
+[exit 0 in 12s]
+--- prompt 2
+techspeak: Domains: engineering
+
+ORIGINAL
+my bracket thingy keeps cracking at the inside corner every time after like a few hundred uses, its 3mm pla, i want it to stop doing that and also it bends too much at the end, but i cant make it any bigger than 40 x 25 mm cause it has to fit in the slot. the pin should just slide in easy
+
+REWRITE
+Goal:
+Redesign my bracket so it stops failing and is stiffer.
+
+Context:
+- The bracket is 3mm PLA.
+- It suffers a fatigue crack at the inside corner every time, after a few hundred uses.
+- It has too much deflection at the end.
+- It has to fit in a slot and takes a pin.
+
+Requirements:
+- Stop the cracking at the inside corner.
+- Reduce the deflection at the end.
+- The pin should have a clearance fit so it slides in easily.
+
+Constraints:
+The bracket cannot be any bigger than 40 x 25 mm.
+
+Open questions:
+- What is the diameter of the pin?
+- What load does the bracket carry, and where and in which direction is it applied?
+
+CHANGED
+- "keeps cracking" -> fatigue crack
+- "bends too much" -> deflection
+- "slide in easy" -> clearance fit
+[exit 0 in 14s]
+--- prompt 3
+techspeak: Domains: robotics, engineering
+
+ORIGINAL
+the arm goes to the cup but then it kinda wobbles back and forth around it before stopping and sometimes stops just short, motors are the "MG996R" ones and the code is in arm_ctrl.py, i want the gripper bit to get there smooth. dont wanna buy new motors
+
+REWRITE
+Goal:
+Make the arm's end effector reach the cup smoothly.
+
+Context:
+- When approaching the cup, the arm oscillates around it before stopping.
+- It sometimes stops with a steady-state error, just short of the cup.
+- The motors are "MG996R" ones.
+- The code is in arm_ctrl.py.
+
+Constraints:
+I don't want to buy new motors.
+
+CHANGED
+- "gripper bit" -> end effector
+- "wobbles back and forth" -> oscillates
+- "stops just short" -> steady-state error
+[exit 0 in 13s]
+--- prompt 4
+techspeak: Domains: software
+
+ORIGINAL
+so the page is super slow when theres lots of people, i think its asking the database the same thing over and over, maybe remember the answers for a bit? but the prices cant be old. its in src/api/products.ts, function getProductList(). oh and if someone hits the button twice it shouldnt make two orders
+
+REWRITE
+Goal:
+Fix the page's slowness under high concurrency and prevent duplicate orders.
+
+Context:
+- The page is very slow when many people are using it.
+- I think it is running the same database query repeatedly.
+- The relevant code is the function getProductList() in src/api/products.ts.
+
+Requirements:
+- Consider caching the query results for a short period.
+- Make order submission idempotent, so that clicking the button twice does not create two orders.
+
+Constraints:
+Prices must not be stale.
+
+CHANGED
+- "when theres lots of people" -> under high concurrency
+- "remember the answers for a bit" -> caching
+- "cant be old" -> must not be stale (not in your glossary)
+- "if someone hits the button twice it shouldnt make two orders" -> idempotent
+[exit 0 in 13s]
+--- prompt 5
+techspeak: Domains: animation, robotics
+
+ORIGINAL
+making a robot dog video in blender for the club, the feet kinda skate on the floor when it walks and all the legs start at the same time so it looks fake, and the real one has 12 motors so dont let the knees bend in ways the real one cant, need like a 10 sec clip that repeats without a jump, mp4
+
+REWRITE
+Goal:
+Create a robot dog walking video in Blender for the club.
+
+Context:
+- The walk currently has foot sliding on the floor.
+- All the legs currently start moving at the same time, which makes the walk look fake.
+- The real robot dog has 12 motors.
+
+Requirements:
+- Eliminate the foot sliding.
+- Stagger the leg timing in the walking gait so the legs don't all start at once.
+- Make the clip a seamless loop.
+
+Constraints:
+Keep the knees within the real robot's joint limits, with no bending in ways it can't.
+
+Expected output:
+An MP4 clip of about 10 sec.
+
+Open questions:
+- What are the knee joint limits of the real robot, or which model is it?
+
+CHANGED
+- "feet kinda skate on the floor" -> foot sliding
+- "all the legs start at the same time" -> Stagger
+- "walks" -> walking gait
+- "repeats without a jump" -> seamless loop
+- "bend in ways the real one cant" -> joint limits (not in your glossary)
+[exit 0 in 14s]
+
+
+==== Eight longer prompts ====
+
+--- prompt 1
+techspeak: Domains: web-design
+
+ORIGINAL
+okay so um I want a glassy Apple like display for my portfolio site like you know when you can kinda see the stuff behind it but its blurry and theres like a soft colourful northern lights thing in the background and the boxes should be all different sizes fitted together like that Apple page and when you go over them with the mouse they lift up a tiny bit and I dont know how any of that is done but it has to work on my phone too and the text needs to still be readable for people with bad eyes
+
+REWRITE
+Goal:
+Create the display for my portfolio site in an Apple-like glassmorphism style.
+
+Context:
+I don't know how any of these effects are done.
+
+Requirements:
+- Make the panels translucent with a backdrop blur, so the background is visible but blurred through them.
+- Put a soft, colourful aurora gradient in the background.
+- Arrange the boxes in a bento grid of different-sized tiles, like that Apple page.
+- On hover, raise each box's elevation very slightly.
+- Make the design responsive so that it also works on my phone.
+- Keep the text contrast high enough for people with low vision to read it.
+
+CHANGED
+- "glassy Apple like" -> glassmorphism
+- "its blurry" -> backdrop blur
+- "soft colourful northern lights thing" -> aurora gradient
+- "boxes should be all different sizes fitted together" -> bento grid
+- "go over them with the mouse" -> hover (not in your glossary)
+- "lift up" -> elevation
+- "work on my phone too" -> responsive (not in your glossary)
+- "readable for people with bad eyes" -> low vision (not in your glossary)
+[exit 0 in 12s]
+--- prompt 2
+techspeak: Domains: animation
+
+ORIGINAL
+so basically the dragon in my shot lands on the castle and it feels like it weighs nothing and the tail stops at the same time as the body which looks wrong and the wings go through the tower and I want the skin to look like light goes into it a bit you know not plasticky and the camera should kind of shake when he lands and maybe make the whole thing feel like that spider verse look but only on the character not the background its shot_042.blend and 120 frames
+
+REWRITE
+Goal:
+Improve the shot of the dragon landing on the castle in shot_042.blend.
+
+Context:
+- The shot is 120 frames.
+- The landing lacks any sense of weight.
+- The tail stops at the same time as the body, which looks wrong.
+- The wings are clipping through the tower.
+
+Requirements:
+- Give the dragon's landing a convincing sense of weight.
+- Add follow-through to the tail so it keeps moving after the body stops.
+- Fix the wing clipping with the tower.
+- Add some subsurface scattering to the skin so it doesn't look plasticky.
+- Add camera shake when the dragon lands.
+- Optionally, give the shot a Spider-Verse look by animating on twos.
+
+Constraints:
+Apply the Spider-Verse look only to the dragon, not the background.
+
+CHANGED
+- "tail stops at the same time as the body" -> follow-through
+- "go through the tower" -> clipping
+- "light goes into it a bit" -> subsurface scattering
+- "camera should kind of shake" -> camera shake
+- "spider verse look" -> animating on twos
+[exit 0 in 13s]
+--- prompt 3
+techspeak: Domains: robotics, electronics
+
+ORIGINAL
+the robot drives to the shelf but after a while it thinks its somewhere else and then when it goes to grab the box the arm does this crazy wrist spin near the end of its reach and the board restarts whenever both motors kick in and I want it to push the box in gently not smash it its an ESP32 with 2 cells and the code is in nav/drive.cpp dont change the wheel sizes
+
+REWRITE
+Goal:
+Fix the faults in my robot's driving, arm motion and board stability, and make it handle the box gently.
+
+Context:
+- The robot drives to the shelf, but after a while its localisation drifts: it thinks it is somewhere else.
+- When the arm then goes to grab the box, the wrist spins suddenly and wildly near the edge of the arm's workspace.
+- The board resets whenever both motors start.
+- The robot uses an ESP32 with 2 cells.
+- The code is in nav/drive.cpp.
+
+Requirements:
+- Fix the localisation drift, the wrist spin and the board resets.
+- I want the arm to push the box in with compliance, gently, without smashing it.
+
+Constraints:
+Don't change the wheel sizes.
+
+CHANGED
+- "thinks its somewhere else" -> localisation drifts
+- "end of its reach" -> edge of the arm's workspace
+- "restarts" -> resets (not in your glossary)
+- "gently" -> compliance
+[exit 0 in 18s]
+--- prompt 4
+techspeak: Domains: ai-ml
+
+ORIGINAL
+um I have like 300 pdf manuals and I want a chat thing where you ask a question and it finds the right bit even if I word it differently and tells me which page and it shouldnt make stuff up and people shouldnt be able to trick it into saying weird things and also it should be cheap to run so maybe a small model on my own machine and I need some way to know if its actually getting better when I change stuff
+
+REWRITE
+Goal:
+Build a retrieval-augmented generation (RAG) chat application that answers questions about my PDF manuals.
+
+Context:
+I have about 300 PDF manuals.
+
+Requirements:
+- Use semantic search to find the relevant passage even when a question is worded differently from the manual.
+- Cite the page each answer comes from.
+- Ground answers in the manuals to avoid hallucinations.
+- Add guardrails so that users can't trick it into saying weird things.
+- Provide an evaluation set so I can tell whether my changes actually improve it.
+
+Constraints:
+It should be cheap to run, perhaps by using a small model running locally on my own machine.
+
+Open questions:
+- What hardware does your machine have (processor, memory and GPU)?
+
+CHANGED
+- "chat thing where you ask a question" -> retrieval-augmented generation
+- "even if I word it differently" -> semantic search
+- "shouldnt make stuff up" -> hallucinations
+- "shouldnt be able to trick it" -> guardrails
+- "some way to know if its actually getting better" -> evaluation set
+[exit 0 in 14s]
+--- prompt 5
+techspeak: Domains: software
+
+ORIGINAL
+the shop app is a mess every time i change one thing something else breaks and the orders page takes 9 seconds i think it asks the db for every single customer one at a time and two people bought the last item at the same time yesterday which shouldnt happen and if the payment thing is down it should wait and try again but not charge twice and i want to turn the new checkout on for just some people first
+
+REWRITE
+Goal:
+Fix the shop app's code, performance and reliability problems and introduce the new checkout gradually.
+
+Context:
+- The code is a mess with tight coupling: every time I change one thing, something else breaks.
+- The orders page takes 9 seconds to load. I think the cause is an N+1 query, with the database queried for each customer one at a time.
+- Yesterday a race condition let two people buy the last item at the same time.
+
+Requirements:
+- Fix the slow loading of the orders page.
+- Prevent two people from buying the same last item.
+- If the payment service is down, retry with backoff.
+- Make payments idempotent so that retries never charge twice.
+- Put the new checkout behind a feature flag so it can be turned on for just some people first.
+
+CHANGED
+- "every time i change one thing something else breaks" -> tight coupling
+- "asks the db for every single customer one at a time" -> N+1 query
+- "two people bought the last item at the same time" -> race condition
+- "wait and try again" -> retry with backoff
+- "not charge twice" -> idempotent (not in your glossary)
+- "turn the new checkout on for just some people first" -> feature flag
+[exit 0 in 14s]
+--- prompt 6
+techspeak: Domains: audio-video
+
+ORIGINAL
+for the podcast video my voice is way louder than hers and theres a fridge humming and the s sounds hurt and the camera wobbles when I walk and I want the bits of me talking covered with the workshop footage and her voice should start before we see her and then a tall version for tiktok with words at the bottom, files are ep7_a.mov and ep7_b.mov
+
+REWRITE
+Goal:
+Edit the podcast video from ep7_a.mov and ep7_b.mov, including a version for TikTok.
+
+Context:
+- My voice is much louder than hers.
+- A fridge hum is audible.
+- The sibilance is painful to listen to.
+- The camera shakes when I walk.
+
+Requirements:
+- Balance the levels of our two voices.
+- Apply noise reduction to remove the fridge hum.
+- Reduce the sibilance.
+- Apply image stabilisation to the walking shots.
+- Cover the parts where I'm talking with the workshop footage as b-roll.
+- Use a J-cut so that her voice starts before we see her.
+
+Expected output:
+A vertical version for TikTok with captions at the bottom.
+
+CHANGED
+- "way louder than" -> Balance the levels (not in your glossary)
+- "fridge humming" -> fridge hum (not in your glossary)
+- "the s sounds hurt" -> sibilance
+- "camera wobbles" -> image stabilisation
+- "covered with the workshop footage" -> b-roll
+- "her voice should start before we see her" -> J-cut
+- "tall version" -> vertical version (not in your glossary)
+- "words at the bottom" -> captions (not in your glossary)
+[exit 0 in 12s]
+--- prompt 7
+techspeak: Domains: web-design, software
+
+ORIGINAL
+make the header blue no wait green and the logo 40 no wait make that 48 pixels and use a new morphism style for the buttons and um the numbers from the sequel database should show up live without refreshing like google docs does and keep the font as Inter
+
+REWRITE
+Goal:
+Update the interface styling and make the displayed numbers update live.
+
+Requirements:
+- Make the header green.
+- Make the logo 48 pixels.
+- Use a neumorphism style for the buttons.
+- Show the numbers from the SQL database using real-time synchronisation, so they update without refreshing, as in Google Docs.
+
+Constraints:
+Keep the font as Inter.
+
+CHANGED
+- "new morphism" -> neumorphism
+- "sequel database" -> SQL database (not in your glossary)
+- "show up live without refreshing" -> real-time synchronisation
+[exit 0 in 12s]
+--- prompt 8
+techspeak: Domains: game-dev
+
+ORIGINAL
+its a little platform game and jumping feels floaty and sometimes I press jump right at the edge and it just drops me and enemies get stuck on corners and I want levels to be different every time but if my friend types the same code he gets the same level and it stutters when loads of bullets are out dont touch PlayerSave.cs
+
+REWRITE
+Goal:
+Improve the jumping, enemy movement, level generation and performance of my small platform game.
+
+Context:
+- Jumping feels floaty.
+- Sometimes when I press jump right at the edge of a platform, I just drop.
+- Enemies get stuck on corners.
+- The game stutters when lots of bullets are out.
+
+Requirements:
+- Make the jump feel less floaty.
+- Add coyote time so that jumping still works just after leaving a ledge.
+- Fix enemy pathfinding so enemies don't get stuck on corners.
+- Use procedural generation so that levels are different every time.
+- Use a shareable random seed so that when my friend types the same code, he gets the same level.
+- Fix the stuttering with lots of bullets.
+
+Constraints:
+Don't touch PlayerSave.cs.
+
+CHANGED
+- "press jump right at the edge" -> coyote time
+- "enemies get stuck on corners" -> pathfinding
+- "levels to be different every time" -> procedural generation
+- "same code" -> random seed
+[exit 0 in 13s]
+
+
+==== Clear prompts, and one that needed a rewrite ====
+
+--- prompt 1
+techspeak: This prompt is already clear. TechSpeak left it alone.
+[exit 0 in 9s]
+--- prompt 2
+techspeak: This prompt is already clear. TechSpeak left it alone.
+[exit 0 in 8s]
+--- prompt 3
+techspeak: This prompt is already clear. TechSpeak left it alone.
+[exit 0 in 9s]
+--- prompt 4
+techspeak: Domains: engineering
+
+ORIGINAL
+my thing is loose when it turns the other way round and theres a bit of dead movement before the gear bites, "do not swap the gearbox"
+
+REWRITE
+Goal:
+Reduce the slight backlash that occurs when my mechanism reverses direction.
+
+Constraints:
+"do not swap the gearbox"
+
+CHANGED
+- "a bit of dead movement before the gear bites" -> backlash
+[exit 0 in 10s]
+
+
+==== Two retests ====
+
+--- prompt 1
+techspeak: Domains: animation
+
+ORIGINAL
+so basically the dragon in my shot lands on the castle and it feels like it weighs nothing and the tail stops at the same time as the body which looks wrong and the wings go through the tower and I want the skin to look like light goes into it a bit you know not plasticky and the camera should kind of shake when he lands and maybe make the whole thing feel like that spider verse look but only on the character not the background its shot_042.blend and 120 frames
+
+REWRITE
+Goal:
+Improve the shot of the dragon landing on the castle.
+
+Context:
+The shot is in shot_042.blend and is 120 frames.
+
+Requirements:
+- Give the dragon's landing a convincing sense of weight; it currently feels weightless.
+- Add overlapping action and follow-through to the tail, which currently stops at the same time as the body.
+- Fix the wings clipping through the tower.
+- Add some subsurface scattering to the dragon's skin so it doesn't look plasticky.
+- Add camera shake when the dragon lands.
+- Maybe give the dragon a Spider-Verse look.
+
+Constraints:
+Apply any Spider-Verse look only to the character, not the background.
+
+Open questions:
+- By "Spider-Verse look", do you mean the stuttery motion (animating on twos), the drawn visual style, or both?
+
+CHANGED
+- "tail stops at the same time as the body" -> overlapping action and follow-through
+- "go through the tower" -> clipping through the tower
+- "light goes into it a bit" -> subsurface scattering
+- "camera should kind of shake" -> camera shake
+[exit 0 in 16s]
+--- prompt 2
+techspeak: Domains: web-design
+
+ORIGINAL
+make it more morphism but not the glass one the one thats soft and pushed out and also the dark version should be automatic at night
+
+REWRITE
+Goal:
+Restyle the design with more neumorphism and automatic dark mode.
+
+Requirements:
+- Give the design a stronger neumorphism style, with soft elements that look pushed out.
+- Switch to dark mode automatically at night.
+
+Constraints:
+Do not use glassmorphism.
+
+CHANGED
+- "morphism but not the glass one the one thats soft and pushed out" -> neumorphism
+- "the glass one" -> glassmorphism
+- "dark version" -> dark mode
+[exit 0 in 11s]

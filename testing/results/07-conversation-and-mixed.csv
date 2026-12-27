@@ -1,0 +1,42 @@
+test,conversation before it,prompt,result,rewrite,choices offered,open questions,seconds
+follow-up to a conversation,"Person: build me a landing page for my bakery
+Assistant: Done. index.html has a hero, a menu section and a contact form.",make it nicer,asked what was meant,Make the landing page nicer.,"nicer: Layout = visual hierarchy, white space, CSS grid; Typography = typeface, type scale, line length; Colour = colour palette, accent colour, contrast ratio; Food imagery = hero image, image grid, art direction; Depth and movement = box shadow, border radius, hover state",,4.9
+follow-up to a conversation,"Person: the mixamo guy needs to walk to the door in blender
+Assistant: I added the walk cycle and parented the rig.",make it look more natural,asked what was meant,Make the walk look more natural.,"more natural: Planted feet = foot locking, inverse kinematics, root motion; Body weight = weight shift, hip motion; Start and stop = easing, transition blending, settle; Curved motion = arcs, follow-through, overlapping action; Liveliness = secondary action",,5.8
+follow-up to a conversation,"Person: my esp32 line follower keeps losing the line
+Assistant: I set Kp to 0.8 and Kd to 0.1.",can you make it smoother,asked what was meant,Make it smoother.,"smoother: Steering = PID tuning, overshoot; Sensor readings = weighted average position, low-pass filter; Loop timing = fixed loop rate; Speed changes = acceleration limiting, curve speed reduction",,6.1
+follow-up to a conversation,"Person: the query for the orders page
+Assistant: It joins four tables and takes 3 seconds.",make it faster,asked what was meant,Make the orders page query faster.,"make it faster: Find bottleneck = query execution plan, profiling; Add indexes = database index, composite index; Rewrite query = query refactoring, join optimisation; Load less = pagination, column selection; Reuse results = caching, materialised view",,6.3
+follow-up to a conversation,"Person: rename the button to Save
+Assistant: Done, the button now says Save.",ok make it blue,left alone,,,,3.0
+follow-up to a conversation,"Person: plot sales by month
+Assistant: Here is a bar chart of sales by month.",jazz it up a bit,asked what was meant,Jazz up the chart a bit.,"jazz it up: Colour = accent colour, contrast ratio; Labels = data labels, type scale; Less clutter = visual hierarchy, white space; Clear message = descriptive title, annotation; Chart type = line chart, area chart",,4.5
+follow-up to a conversation,"Person: the spaceship explosion in unity
+Assistant: I added a particle burst on destroy.",it feels weak,asked what was meant,Make the spaceship explosion feel more powerful.,"feels weak: Impact moment = hit stop, screen shake; Bigger burst = layered particle systems, shockwave; Flash = dynamic light, bloom; Sound = sound design, audio synchronisation; Debris = mesh fracturing, rigidbody physics",,5.1
+follow-up to a conversation,"Person: write the unit tests
+Assistant: Added 12 tests, all passing.",great now push it,left alone,,,,2.7
+described point plus a broad wish,,um the guys hair is just stuck there when he run also can u make it look more realisitc,asked what was meant,"Goal:
+Get the character's hair moving naturally with his run.
+
+Context:
+The hair currently stays rigid while he runs.
+
+Requirements:
+Add follow-through and overlapping action to the hair.","look more realistic: Body weight = anticipation, squash and stretch, settle; Run timing = easing curve, spacing, timing; Surfaces = physically based rendering, normal map, subsurface scattering; Lighting = HDRI lighting, soft shadows, ambient occlusion; Camera feel = motion blur, depth of field, colour grading",,8.1
+described point plus a broad wish,,make the whole site look profesional and the menu should stick at the top wen u scroll,asked what was meant,"Goal:
+Make the whole site look professional.
+
+Requirements:
+Use sticky positioning to keep the menu at the top of the page during scrolling.","look professional: Clear layout = visual hierarchy, white space; Consistency = design system, type scale; Colour = colour palette, accent colour, contrast ratio; Polish = micro-interaction, hover state, easing curve",,5.3
+described point plus a broad wish,,its slow and ugly fix pls,asked what was meant,Make it faster and better-looking.,"it's slow: First load = code splitting, lazy loading; Each response = caching, database index; Heavy work = asynchronous processing, background job; Slows over time = memory leak | ugly: Layout = visual hierarchy, white space; Text = type scale, typeface; Colour = colour palette, accent colour, contrast ratio; Depth = elevation, box shadow, border radius",,6.5
+described point plus a broad wish,,"make it realistic, the skin needs pores and light should glow through his ears",rewritten,"Goal:
+Make the character look realistic.
+
+Requirements:
+- Add pore detail to the skin with a normal map.
+- Use subsurface scattering on the skin so that light glows through his ears.",,,5.5
+described point plus a broad wish,,the arm is jerky and also make the claw better,asked what was meant,"Goal:
+Improve the robot arm's motion and its gripper.
+
+Context:
+The arm's motion is jerky (high jerk).","make the claw better: Gentler grip = force control; Softer contact = compliance; Accurate grabbing = camera calibration, coordinate frame; Finer handling = dexterous manipulation | the arm is jerky: Gentle starts = trajectory planning, jerk; Steadier control = controller gains, loop rate, overshoot; Cleaner signals = low-pass filter, sensor fusion; Tighter joints = backlash, stiffness",,12.2
