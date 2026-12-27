@@ -506,3 +506,41 @@ Plain meanings matter most. They are the everyday words you would use before you
 - Definition: Real-time three-dimensional graphics rendered in a web page, usually through WebGL or WebGPU.
 - Example: Show the shoe as a 3D web scene.
 - Related: shader; scroll-linked animation
+
+## user interface
+- Plain: the screens and buttons people see; the look of the app; u i
+- Definition: What people see and touch when they use a product.
+- Example: Tidy the user interface of the settings page.
+- Related: user experience; visual hierarchy
+
+## user experience
+- Plain: how it feels to use; people get lost or annoyed; u x
+- Definition: How a product feels to use, from start to finish.
+- Example: Improve the user experience of the sign-up.
+- Related: user flow; cognitive load; user interface
+
+## Three.js
+- Plain: 3D in the browser library; three jay ess; spin a model on the page
+- Definition: A JavaScript library that draws 3D scenes in the browser.
+- Example: Show the shoe with Three.js.
+- Related: 3D web scene; shader
+
+## better-looking website
+- Plain: make it look better; make it pretty; beautify it; make it nicer; it's ugly; looks boring; make it pop; jazz it up; looks amateur
+- Definition: Broad goal. How good a page looks depends on its layout, type, colour, depth and movement.
+- Could mean: layout = visual hierarchy, white space, CSS grid (clear order, room to breathe); type = type scale, typeface, line length (consistent, readable text); colour = colour palette, accent colour, contrast ratio (few colours, used on purpose); depth = elevation, box shadow, border radius (cards stand out); movement = micro-interaction, hover state, scroll-triggered animation (it responds)
+
+## modern look
+- Plain: make it modern; looks old; modernise the site; looks like it's from 2005; make it sleek; update the look
+- Definition: Broad goal. "Modern" can mean several different visual styles, and they do not mix well.
+- Could mean: calm and simple = minimalism, white space, flat design (little on screen); glassy = glassmorphism, backdrop blur, aurora gradient (see-through layers); tiled = bento grid, card layout, border radius (boxes of mixed sizes); bold = neubrutalism, kinetic typography (thick lines, loud colours); behaviour = responsive design, dark mode, view transition (works and moves like a current app)
+
+## premium look
+- Plain: make it feel premium; make it look expensive; look more professional; classy; high end; more polished
+- Definition: Broad goal. A premium or professional look comes from restraint, consistency, imagery and finish.
+- Could mean: restraint = white space, minimalism, visual hierarchy (fewer things, clearly ordered); consistency = design system, design token, type scale (same spacing and type everywhere); type and colour = serif, tracking, colour palette (quiet, deliberate choices); finish = micro-interaction, easing curve, skeleton screen (nothing jumps or snaps)
+
+## easier to use
+- Plain: make it user friendly; make it simpler; it's confusing; people get lost; cleaner layout; it's too busy; too much going on
+- Definition: Broad goal. Ease of use depends on finding things, amount on screen, feedback and access.
+- Could mean: finding things = information architecture, user flow, breadcrumb navigation (people know where to go); less at once = progressive disclosure, cognitive load, white space (fewer choices per screen); feedback = empty state, toast notification, hover state (it shows what happened); access = web accessibility, contrast ratio, focus state (works for everyone, with a keyboard too)

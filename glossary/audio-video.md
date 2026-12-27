@@ -218,3 +218,37 @@ Plain meanings matter most. They are the everyday words you would use before you
 - Definition: Timed text of speech and relevant sounds that viewers can switch on or off.
 - Example: Add closed captions to the tutorial.
 - Related: transcription; web accessibility
+
+## sound design
+- Plain: swooshes and clicks that match the moves; every action should have a noise
+- Definition: Creating sounds and timing them to the action.
+- Example: Add sound design to the logo animation.
+- Related: foley; audio synchronisation; ambience
+
+## AI video generation
+- Plain: type a sentence and get a clip; ai makes the video
+- Definition: Making video clips from text or images with an AI model, such as Higgsfield or Seedance.
+- Example: Create the background clips with AI video generation.
+- Related: diffusion model
+
+## programmatic video
+- Plain: make a video out of code; render the web page as a clip
+- Definition: Making video from code instead of by hand in an editor, for example with HyperFrames.
+- Example: Build the weekly recap as a programmatic video.
+- Related: motion graphics
+
+## video transcoding
+- Plain: change the video file type; stitch clips with a command; f f m peg
+- Definition: Converting video from one format to another, often with ffmpeg.
+- Example: Add video transcoding for uploaded clips.
+- Related: video codec; bitrate
+
+## better-sounding audio
+- Plain: make the audio sound nicer; voice sounds weird; sounds bad; make it sound professional; muddy; sounds like a tin can
+- Definition: Broad goal. Sound quality depends on noise, tone, level, room and mouth sounds.
+- Could mean: noise = noise reduction, noise gate (hiss and hum gone); tone = equalisation (less boomy, thin or muffled); level = dynamic range compression, loudness normalisation, limiter (even and loud enough); room = reverberation (less echo); mouth sounds = sibilance, plosive (softer s and p)
+
+## more engaging video
+- Plain: make the video better; edit it so it's more engaging; intro is boring; people stop watching; more professional video
+- Definition: Broad goal. A video holds attention through its pace, pictures, graphics, sound and finish.
+- Could mean: pace = pacing, jump cut, J-cut (no dead air); pictures = b-roll, speed ramping (something new to look at); graphics = motion graphics, kinetic typography, closed captions (key points on screen); sound = sound design, ambience, loudness normalisation (feels finished); finish = colour grading, white balance, image stabilisation (consistent look)

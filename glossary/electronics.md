@@ -208,13 +208,13 @@ Plain meanings matter most. They are the everyday words you would use before you
 - Related: buck converter; brownout
 
 ## buck converter
-- Plain: bring the battery voltage down without wasting heat
+- Plain: bring the battery voltage down without wasting heat; step the voltage down
 - Definition: A switching converter that steps voltage down efficiently.
 - Example: Replace the hot linear regulator with a buck converter.
 - Related: voltage regulator; boost converter
 
 ## boost converter
-- Plain: get more volts out of a small battery
+- Plain: get more volts out of a small battery; step the voltage up
 - Definition: A switching converter that steps voltage up.
 - Example: Supply the display from a boost converter.
 - Related: buck converter
@@ -260,3 +260,62 @@ Plain meanings matter most. They are the everyday words you would use before you
 - Definition: Making source and load impedance suit each other to transfer power or avoid reflection.
 - Example: Check the impedance matching of the antenna feed.
 - Related: impedance; signal reflection
+
+## operational amplifier
+- Plain: make the tiny sensor signal bigger; op amp chip; boost a weak signal
+- Definition: An amplifier chip used to strengthen and shape signals.
+- Example: Add an operational amplifier after the microphone.
+- Related: low-pass filter; analogue-to-digital conversion
+
+## CAN bus
+- Plain: two wires that link all the motors; what cars use to talk to their parts
+- Definition: A robust two-wire network that links motors and sensors to a computer many times a second.
+- Example: Move the motor commands to the CAN bus.
+- Related: serial communication; I2C bus
+
+## LoRa radio
+- Plain: send a little data really far; long range low battery radio; laura radio
+- Definition: A long-range, low-power radio for small amounts of data.
+- Example: Send the soil readings over LoRa radio.
+- Related: telemetry; power consumption
+
+## PCB trace
+- Plain: copper line on the board; draw the connection between two parts; track too thin
+- Definition: A copper connection on a printed circuit board; drawing one is called routing.
+- Example: Widen the PCB trace to the motor.
+- Related: printed circuit board; component footprint
+
+## component footprint
+- Plain: the pads the part gets soldered on; part doesn't fit the holes
+- Definition: The pattern of solder pads for a part on a printed circuit board.
+- Example: Fix the component footprint of the connector.
+- Related: PCB trace; printed circuit board
+
+## KiCad
+- Plain: free program for drawing circuit boards; key cad
+- Definition: Free software for designing circuit schematics and boards.
+- Example: Open the board in KiCad.
+- Related: circuit schematic; printed circuit board
+
+## Raspberry Pi
+- Plain: tiny linux computer; credit card sized pc; the pi
+- Definition: A small, low-cost Linux computer.
+- Example: Run the camera server on the Raspberry Pi.
+- Related: microcontroller; NVIDIA Jetson
+
+## NVIDIA Jetson
+- Plain: little computer with a graphics chip for the robot; run the ai on board
+- Definition: A small computer with a GPU, for running AI on a robot.
+- Example: Run the detector on the NVIDIA Jetson.
+- Related: edge AI; graphics processing unit
+
+## graphics processing unit
+- Plain: the graphics card; chip that does loads of maths at once; g p u
+- Definition: A processor for massively parallel maths, used for graphics and for training and running models.
+- Example: Move the training to the graphics processing unit.
+- Related: NVIDIA Jetson; inference
+
+## reliable circuit
+- Plain: circuit is flaky; make it stable; it resets randomly; works sometimes; make the wiring better
+- Definition: Broad goal. A flaky circuit can have a problem with power, noise, signals or connections.
+- Could mean: power = voltage drop, brownout, decoupling capacitor (steady supply); noise = electrical noise, common ground, ground loop (motors don't upset the sensors); signals = pull-up resistor, floating input, switch bounce (clean on and off); protection = flyback diode, overcurrent protection (nothing burns out); connections = printed circuit board, PCB trace (no loose wires)

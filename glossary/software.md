@@ -502,7 +502,7 @@ Plain meanings matter most. They are the everyday words you would use before you
 - Related: unit test; dependency injection
 
 ## continuous integration
-- Plain: run the tests automatically on every push
+- Plain: run the tests automatically on every push; run the tests by itself on every change; c i
 - Definition: Automatically building and testing each change as it is merged.
 - Example: Add the linter to continuous integration.
 - Related: continuous deployment; pipeline
@@ -650,3 +650,78 @@ Plain meanings matter most. They are the everyday words you would use before you
 - Definition: Data that no longer matches its source.
 - Example: Prevent stale data on the order page.
 - Related: cache invalidation; time to live
+
+## software development kit
+- Plain: SDK; ready made toolkit for using their service; library from the company; s d k
+- Definition: A set of tools and libraries for building on a platform or service.
+- Example: Use the payment provider's software development kit.
+- Related: API
+
+## API key
+- Plain: secret code to use their service; the password for the api; leaked my key
+- Definition: A secret code that identifies and authorises a program using an API.
+- Example: Move the API key out of the source code.
+- Related: environment variable; authentication
+
+## command-line interface
+- Plain: typing commands instead of clicking; run it from the terminal; black window
+- Definition: Controlling software with typed commands.
+- Example: Add a command-line interface to the script.
+- Related: API
+
+## sandbox
+- Plain: safe place to run stuff so it can't wreck my computer; try it without breaking anything
+- Definition: An isolated space where code cannot harm the rest of the system.
+- Example: Run the uploaded scripts in a sandbox.
+- Related: containerisation
+
+## repository
+- Plain: project folder with all its history; the github folder; repo
+- Definition: A project folder with its full version history.
+- Example: Create a repository for the firmware.
+- Related: version control; pull request
+
+## pull request
+- Plain: ask to add my changes; let someone check it before it goes in; p r
+- Definition: A proposed change to a repository, open for review before merging.
+- Example: Open a pull request for the login fix.
+- Related: repository; merge conflict; continuous integration
+
+## linter
+- Plain: nags me about messy code; checks style automatically; red squiggles for style
+- Definition: A tool that checks code for style problems and likely mistakes.
+- Example: Fix the warnings from the linter.
+- Related: refactoring; continuous integration
+
+## ignore file
+- Plain: stop git uploading my secrets; keep junk out of the repo; git ignore
+- Definition: A file (.gitignore) listing what version control should leave out.
+- Example: Add the build folder to the ignore file.
+- Related: version control; environment variable
+
+## headless browser
+- Plain: browser with no window that clicks for me; robot browsing in the background; playwright thing
+- Definition: A browser that runs without a window, controlled by code.
+- Example: Take the screenshots with a headless browser.
+- Related: end-to-end test; web scraping
+
+## plugin
+- Plain: add on that gives the tool new tricks; extension; mod
+- Definition: An add-on that extends or changes a program.
+- Example: Package the feature as a plugin.
+- Related: modularity
+
+## cleaner code
+- Plain: clean up the code; make the code nicer; it's hacky; it's a mess; do it properly; tidy it up; make it readable
+- Definition: Broad goal. Clean can mean structure, repetition, naming and style, or safety nets.
+- Could mean: structure = refactoring, separation of concerns, modularity (each part has one job); repetition = code duplication, design pattern (written once); style = linter, technical debt (names and layout consistent); safety = unit test, error handling (safe to change later)
+
+## more robust system
+- Plain: make it robust; make it work properly; it keeps breaking; stop it crashing; make it reliable; make it solid; make it production ready
+- Definition: Broad goal. Reliability depends on bad input, failing services, heavy load, tests and visibility.
+- Could mean: bad input = input validation, edge case, error handling (odd data doesn't crash it); failing services = retry with backoff, circuit breaker, graceful degradation (copes when something is down); load = rate limiting, load balancing, message queue (copes when it is busy); proof = unit test, integration test, continuous integration (breakage is caught early); visibility = logging, observability (you can see why)
+
+## faster program
+- Plain: make it faster; it's slow; optimise it; speed it up; laggy; takes forever
+- Definition: Broad goal. Speed can mean the first load, each response, heavy work or memory, and the fix depends on which.
+- Could mean: find it first = profiling, bottleneck (measure before changing); first load = code splitting, lazy loading, content delivery network (the page appears sooner); each response = caching, database index, N+1 query (the data comes back sooner); heavy work = asynchronous processing, background job, algorithmic complexity (nothing waits on it); memory = memory leak, garbage collection (doesn't slow down over time)

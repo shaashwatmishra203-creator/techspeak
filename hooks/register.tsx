@@ -2,24 +2,28 @@ import { atom, read, update } from 'claude-code'
 import type { EngineInterface, Register } from 'claude-code'
 
 import type { TechspeakCard, TechspeakMode } from '../types'
-import { domainName, mergeInto, parseGlossary, parseImport, renderIndex } from './glossary'
+import { domainName, mergeInto, parseGlossary, parseImport, renderBroad, renderIndex, termKey } from './glossary'
 import type { Glossary } from './glossary'
-import { PICK_RULES, PICK_SCHEMA, renderNames, select } from './match'
+import { PICK_RULES, PICK_SCHEMA, inTurn, nameTerms, parseMatches, renderNames, select, soundsRough } from './match'
+import type { Match } from './match'
 import {
-  MAX_DRAFT, RULES, SCHEMA, assemble, honestChanges, isWorthALook, keepsMostOf, parseAnswer, parseJson,
-  problemsOf, sameDraft, strings, withQuestions,
+  MAX_DRAFT, RULES, SCHEMA, assemble, honestAsks, honestChanges, isWorthALook, keepsMostOf, parseAnswer, parseJson,
+  problemsOf, promptOf, recentTalk, sameDraft, strings,
 } from './rewrite'
 
-const cardAtom = atom({ plugin: 'techspeak', key: 'card' } as const, null, { shape: 'card-1' })
+const cardAtom = atom({ plugin: 'techspeak', key: 'card' } as const, null, { shape: 'card-2' })
 
 const PAUSE_MS = 1500
-const LIVE_MIN_WORDS = 6
+// Drafts this long are always looked at; shorter ones only if they sound rough.
+const LONG_WORDS = 6
 const TIMEOUT_MS = 30_000
 // How often the box is read for text no edit event announced.
 const WATCH_MS = 1000
 // About 10k tokens. Past this the relevant entries are picked before the rewrite call.
 const INDEX_LIMIT = 40_000
 const SHORTLIST = 100
+// Read from the end of the conversation, to tell what "it" is.
+const TALK_ROWS = 16
 const DEFAULT_MODEL = 'sonnet'
 const PICK_MODEL = 'haiku'
 const MODES: readonly TechspeakMode[] = ['live', 'enter', 'manual', 'off']
@@ -30,6 +34,7 @@ const HELP = `/techspeak <rough prompt>     rewrite this text now
 /techspeak enter              suggest when you press Enter
 /techspeak manual             only when you run /techspeak
 /techspeak import <file> [as <domain>]   add a .txt, .csv or .md word list
+/techspeak update             add the terms that came with a newer TechSpeak
 /techspeak model <name>       model that does the rewriting (sonnet by default)
 /techspeak status             settings and glossary files`
 
@@ -79,8 +84,7 @@ const seed = async ($: EngineInterface): Promise<void> => {
   }
 }
 
-const loadGlossaries = async ($: EngineInterface): Promise<Glossary[]> => {
-  const dir = await glossaryDir($)
+const loadFrom = async ($: EngineInterface, dir: string): Promise<Glossary[]> => {
   if (!(await $.fs.exists(dir))) return []
   const files = (await $.fs.list(dir)).filter(f => f.name.endsWith('.md')).sort((a, b) => (a.name < b.name ? -1 : 1))
   return Promise.all(files.map(async f => ({
@@ -89,23 +93,47 @@ const loadGlossaries = async ($: EngineInterface): Promise<Glossary[]> => {
   })))
 }
 
+const loadGlossaries = async ($: EngineInterface): Promise<Glossary[]> => loadFrom($, await glossaryDir($))
+
+/** Whether a draft deserves a model's look. Free, so that short replies cost nothing. */
+const isWorth = async ($: EngineInterface, draft: string): Promise<boolean> =>
+  isWorthALook(draft, LONG_WORDS) || (isWorthALook(draft, 1) && soundsRough(await loadGlossaries($), draft))
+
 // ---- the rewrite ----
 
-/** Big glossaries only: a small model picks the entries the draft is about. */
+/** The end of the conversation, or nothing where it cannot be read. */
+const talk = async ($: EngineInterface): Promise<string> => {
+  try {
+    const rows = await $.session.messages({ last: TALK_ROWS })
+    return Array.isArray(rows) ? recentTalk(rows) : ''
+  } catch {
+    return ''
+  }
+}
+
+/** Big glossaries only: a small model reads the draft and picks the entries it is about. */
 const narrow = async (
-  $: EngineInterface, draft: string, all: Glossary[], signal: AbortSignal,
-): Promise<Glossary[]> => {
+  $: EngineInterface, draft: string, before: string, all: Glossary[], signal: AbortSignal,
+): Promise<{ glossaries: Glossary[]; matches: Match[]; isRead: boolean }> => {
   const reply = await $.model.complete({
     model: PICK_MODEL,
-    maxTokens: 1000,
+    maxTokens: 2000,
     timeoutMs: TIMEOUT_MS,
     schema: PICK_SCHEMA,
     system: [{ text: `${PICK_RULES}\n\nGLOSSARY\n${renderNames(all)}`, cache: true }],
-    prompt: `<draft>\n${draft}\n</draft>\n\nList the terms this draft describes. Reply with JSON only.`,
+    prompt: `${before}<draft>\n${draft}\n</draft>\n\nMatch this draft, phrase by phrase, to the terms. Reply with JSON only.`,
   }, { signal })
   // Without an answer, the entries closest in wording still go through.
   const found = reply.isAnswered ? parseJson(reply.text) : undefined
-  return select(all, draft, strings(found?.terms), strings(found?.concepts), SHORTLIST)
+  const matches = nameTerms(parseMatches(found?.matches), all)
+  const picked = inTurn(matches)
+  // A draft about a few things needs few entries; a long ramble needs many.
+  const limit = found ? Math.min(SHORTLIST, 40 + picked.length * 6) : SHORTLIST
+  return {
+    glossaries: select(all, draft, picked, strings(found?.concepts), limit),
+    matches,
+    isRead: found !== undefined,
+  }
 }
 
 const rewrite = async (
@@ -113,10 +141,20 @@ const rewrite = async (
 ): Promise<Outcome> => {
   const all = await loadGlossaries($)
   const isBig = renderIndex(all).length > INDEX_LIMIT
-  const glossaries = isBig ? await narrow($, draft, all, signal) : all
+  const recent = await talk($)
+  const before = recent === '' ? '' : `<conversation>\n${recent}\n</conversation>\n\n`
+  const { glossaries, matches, isRead } = isBig
+    ? await narrow($, draft, before, all, signal)
+    : { glossaries: all, matches: [], isRead: false }
+  if (signal.aborted) return { kind: 'aborted' }
+  // A few words that mean nothing technical are a reply, not a rough prompt.
+  if (isRead && matches.length === 0 && !isWorthALook(draft, LONG_WORDS)) return { kind: 'clear' }
   const terms = all.flatMap(g => g.entries.map(e => e.term))
+  const broad = renderBroad(glossaries)
   const index = `GLOSSARY (term | what people say when they mean it | definition)\n${renderIndex(glossaries) || '(empty)'}`
-  const ask = `<draft>\n${draft}\n</draft>\n\nEdit the draft above by your rules. Reply with JSON only.`
+    + (broad === '' ? '' : `\n\nBROAD GOALS (goal | what people say | why it is broad | what it could mean)\n${broad}`)
+  const notes = matches.length === 0 ? '' : `<notes>\n${matches.map(m => `- "${m.says}": ${m.terms.join(', ')}`).join('\n')}\n</notes>\n\n`
+  const ask = `${before}<draft>\n${draft}\n</draft>\n\n${notes}Edit the draft above by your rules. Reply with JSON only.`
   let complaint = ''
 
   for (let attempt = 0; attempt < 2; attempt += 1) {
@@ -142,8 +180,9 @@ const rewrite = async (
       continue
     }
     if (answer.verdict === 'clear') return { kind: 'clear' }
-    const text = assemble(answer)
-    if (text === '' || sameDraft(text, draft)) return { kind: 'clear' }
+    const asks = honestAsks(draft, answer.unclear, terms)
+    const text = assemble(answer) || (asks.length > 0 ? draft : '')
+    if (text === '' || (sameDraft(text, draft) && asks.length === 0)) return { kind: 'clear' }
     const problems = problemsOf(draft, text, answer.questions, terms)
     if (problems.length > 0) {
       complaint = `\n\nYour last rewrite was rejected. Fix these:\n${problems.map(p => `- ${p}`).join('\n')}`
@@ -159,6 +198,7 @@ const rewrite = async (
         domains: answer.domains,
         changes: honestChanges(draft, text, answer, all),
         questions: answer.questions,
+        asks,
       },
     }
   }
@@ -220,7 +260,7 @@ const accept = async ($: EngineInterface): Promise<void> => {
     return
   }
   stop($)
-  accepted = withQuestions(card.rewrite, card.questions)
+  accepted = promptOf(card)
   if (!(await fill($, accepted))) {
     accepted = undefined
     $.ui.toast('TechSpeak could not write to the prompt box. The rewrite is still above it.')
@@ -228,6 +268,18 @@ const accept = async ($: EngineInterface): Promise<void> => {
   }
   isBoxTaken = false
   await show($, { ...card, phase: 'accepted' })
+}
+
+/** Ticks one meaning of a broad wish, or `undefined` for "let Claude choose"; ticking it again clears it. */
+const pick = async ($: EngineInterface, which: number, option?: number): Promise<void> => {
+  await update($, cardAtom, card => (card === null ? null : {
+    ...card,
+    asks: card.asks.map((ask, i) => (i !== which ? ask : {
+      ...ask,
+      isOpen: option === undefined ? !ask.isOpen : false,
+      options: ask.options.map((o, k) => ({ ...o, isPicked: option !== undefined && (k === option ? !o.isPicked : o.isPicked) })),
+    })),
+  }))
 }
 
 const reject = async ($: EngineInterface): Promise<void> => {
@@ -262,6 +314,8 @@ const setMode = async ($: EngineInterface, next: TechspeakMode): Promise<void> =
 // ---- while typing ----
 
 const suggest = async ($: EngineInterface, draft: string): Promise<void> => {
+  const mine = generation
+  if (!(await isWorth($, draft)) || mine !== generation) return
   const outcome = await run($, draft, 'live')
   if (outcome.kind === 'aborted') return
   settled = draft
@@ -283,7 +337,7 @@ const onDraft = ($: EngineInterface, text: string, by: typeof lastSeenBy): void 
   if (accepted !== undefined && keepsMostOf(accepted, text)) return
   accepted = undefined
   if (hasCard && !(settled !== undefined && sameDraft(settled, text))) void show($, null)
-  if (mode !== 'live' || !isWorthALook(text, LIVE_MIN_WORDS)) return
+  if (mode !== 'live' || !isWorthALook(text, 1)) return
   if (settled !== undefined && sameDraft(settled, text)) return
   pending = $.clock.after(PAUSE_MS, () => {
     pending = undefined
@@ -346,22 +400,49 @@ const importList = async ($: EngineInterface, rest: string): Promise<string> => 
   ].filter(Boolean).join('\n')
 }
 
+/** Merges the terms this version came with into the person's glossary, whose own words win. */
+const updateGlossary = async ($: EngineInterface): Promise<string> => {
+  const dir = await glossaryDir($)
+  const lines: string[] = []
+  for (const { domain, entries } of await loadFrom($, `${$.plugin.root}/glossary`)) {
+    const target = `${dir}/${domain}.md`
+    const before = (await $.fs.exists(target)) ? await $.fs.read(target) : ''
+    const { text, report } = mergeInto(before, domain, entries)
+    if (text === before) continue
+    if (before !== '') await $.fs.write(`${target}.bak`, before)
+    await $.fs.write(target, text)
+    lines.push(`  ${domain}.md: ${report.added.length} added, ${report.merged.length} with new meanings`)
+  }
+  if (lines.length === 0) return 'Your glossary already has everything this version came with.'
+  return ['Your glossary is up to date. Your own words were kept, and each old file is beside the new one as .bak.', ...lines].join('\n')
+}
+
+/** How many of this version's terms the person's glossary lacks. */
+const countNew = async ($: EngineInterface, mine: readonly Glossary[]): Promise<number> => {
+  const keys = (list: readonly Glossary[]) => list.flatMap(g => g.entries.map(e => `${g.domain}/${termKey(e.term)}`))
+  const held = new Set(keys(mine))
+  return keys(await loadFrom($, `${$.plugin.root}/glossary`)).filter(key => !held.has(key)).length
+}
+
 const statusText = async ($: EngineInterface): Promise<string> => {
   const all = await loadGlossaries($)
+  const missing = await countNew($, all).catch(() => 0)
   return [
     `TechSpeak is ${mode === 'off' ? 'off' : `on (${mode})`}, rewriting with ${model}.`,
     `Glossaries in ${await glossaryDir($)}:`,
     ...all.map(g => `  ${g.domain}.md: ${g.entries.length} terms`),
     `  ${all.reduce((sum, g) => sum + g.entries.length, 0)} terms in all`,
+    missing > 0 && `This version came with ${missing} terms yours does not have. /techspeak update adds them.`,
     lastSeenBy && `Last draft noticed by: ${{ edit: 'your typing', change: 'a change to the box', watch: 'reading the box (dictated or pasted text)' }[lastSeenBy]}.`,
     '', HELP,
-  ].filter(line => line !== undefined).join('\n')
+  ].filter(line => line !== undefined && line !== false).join('\n')
 }
 
 const asText = (card: TechspeakCard): string => [
   `Domains: ${card.domains.join(', ')}`,
   `\nORIGINAL\n${card.original}`,
-  `\nREWRITE\n${withQuestions(card.rewrite, card.questions)}`,
+  ...card.asks.map(ask => `\nTOO BROAD: “${ask.phrase}”\n${ask.why} Which do you mean?\n${ask.options.map(o => `- ${o.label}: ${o.terms}${o.plain === '' ? '' : ` (${o.plain})`}`).join('\n')}`),
+  `\nREWRITE\n${promptOf(card)}`,
   card.changes.length > 0 && `\nCHANGED\n${card.changes.map(c => `- "${c.from}" -> ${c.to}${c.isInGlossary ? '' : ' (not in your glossary)'}`).join('\n')}`,
 ].filter(Boolean).join('\n')
 
@@ -369,8 +450,8 @@ export const register: Register = on => {
   on('session.start', async ($, e, next) => {
     await $.command.register({
       name: 'techspeak',
-      description: 'Rewrite a rough prompt in precise terms; on, off, import, status',
-      argumentHint: '<rough prompt> | on | off | live | enter | manual | import <file> | status',
+      description: 'Rewrite a rough prompt in precise terms; on, off, import, update, status',
+      argumentHint: '<rough prompt> | on | off | live | enter | manual | import <file> | update | status',
     })
     const held = await $.store.get('mode')
     mode = MODES.find(m => m === held) ?? 'live'
@@ -411,7 +492,7 @@ export const register: Register = on => {
 
     // Pictures cannot be put back in the box, so those prompts are never held.
     const isHeld = mode === 'enter' && !wasAccepted && !isSettled && !e.attachments?.length
-      && isWorthALook(e.text, LIVE_MIN_WORDS) && (await $.session.surfaces()).length > 0
+      && (await $.session.surfaces()).length > 0 && await isWorth($, e.text)
     if (!isHeld) return next(e)
 
     const outcome = await run($, e.text.trim(), 'enter')
@@ -438,6 +519,7 @@ export const register: Register = on => {
       await setMode($, MODES.find(m => m === last && m !== 'off') ?? 'live')
       return say(`TechSpeak is on (${mode}).`)
     }
+    if (word === 'update') return say(await updateGlossary($))
     const picked = MODES.find(m => m === word)
     if (picked) {
       await setMode($, picked)
@@ -490,19 +572,38 @@ export const register: Register = on => {
       </Box>
     )
 
+    const about = card.domains.length > 0 ? ` (${card.domains.join(', ')})` : ''
+    // A low terminal shows about ten rows, so the technical terms come first.
+    const isShort = isTerminal && e.props.maxRows < 16
+    // One run of digits over every broad wish on the card.
+    const digits = card.asks.map((_, i) => card.asks.slice(0, i).reduce((sum, ask) => sum + ask.options.length + 1, 0))
+    const digit = (n: number): { hotkey?: string } => (n <= 9 ? { hotkey: String(n) } : {})
+
     return (
       <Box flexDirection="column" gap="sm">
         <Box gap="sm" justifyContent="space-between">
-          <Text bold>TechSpeak suggestion{card.domains.length > 0 ? ` (${card.domains.join(', ')})` : ''}</Text>
+          <Text bold>{card.asks.length > 0 ? 'TechSpeak: what do you mean?' : 'TechSpeak suggestion'}{about}</Text>
           {isTerminal && buttons}
         </Box>
+        {card.asks.map((ask, i) => (
+          <Box flexDirection="column">
+            <Text wrap="wrap"><Text bold>“{ask.phrase}” is too broad to act on.</Text> {ask.why} Pick what you mean, or add a few words to your prompt.</Text>
+            {ask.options.map((o, k) => (
+              <Box gap="sm">
+                <Button key={`pick-${i}-${k}`} label={`${o.isPicked ? '☑' : '☐'} ${o.label}:`} {...digit((digits[i] ?? 0) + k + 1)} plain onPress={() => pick($, i, k)} />
+                <Text wrap="wrap">{o.terms}{o.plain === '' || isShort ? '' : <Text dimColor> ({o.plain})</Text>}</Text>
+              </Box>
+            ))}
+            <Button key={`any-${i}`} label={`${ask.isOpen ? '☑' : '☐'} Not sure, let Claude choose`} {...digit((digits[i] ?? 0) + ask.options.length + 1)} plain onPress={() => pick($, i)} />
+          </Box>
+        ))}
         <Box flexDirection="column">
           <Text dimColor>Original</Text>
           <Text dimColor wrap="wrap">{card.original}</Text>
         </Box>
         <Box flexDirection="column">
           <Text dimColor>Rewrite</Text>
-          <Text wrap="wrap">{withQuestions(card.rewrite, card.questions)}</Text>
+          <Text wrap="wrap">{promptOf(card)}</Text>
         </Box>
         {card.changes.length > 0 && (
           <Box flexDirection="column">

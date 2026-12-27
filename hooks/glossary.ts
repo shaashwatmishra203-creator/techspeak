@@ -7,6 +7,8 @@ export type Entry = {
   definition: string
   example: string
   related: string[]
+  /** Only on a broad goal ("make it realistic"): the separate things it could mean. */
+  choices: string[]
 }
 
 export type Glossary = { domain: string; entries: Entry[] }
@@ -26,13 +28,14 @@ const FIELDS: Record<string, keyof Entry> = {
   definition: 'definition', def: 'definition', description: 'definition',
   example: 'example', usage: 'example', 'usage example': 'example',
   related: 'related', 'related terms': 'related', 'see also': 'related',
+  'could mean': 'choices', choices: 'choices',
 }
 
 const fieldOf = (label: string): keyof Entry | undefined =>
   FIELDS[label.trim().toLowerCase().replace(/[_\s]+/g, ' ')]
 
 const blank = (term: string): Entry => ({
-  term: term.trim(), plain: [], definition: '', example: '', related: [],
+  term: term.trim(), plain: [], definition: '', example: '', related: [], choices: [],
 })
 
 /** Splits on semicolons; a list without any is split on commas instead. */
@@ -43,6 +46,7 @@ const setField = (entry: Entry, field: keyof Entry, value: string): void => {
   const text = value.trim()
   if (text === '') return
   if (field === 'plain' || field === 'related') entry[field] = union(entry[field], splitList(text))
+  else if (field === 'choices') entry.choices = union(entry.choices, text.split(';'))
   else entry[field] = text
 }
 
@@ -91,9 +95,12 @@ export const renderEntry = (entry: Entry): string =>
     `## ${entry.term}`,
     `- Plain: ${entry.plain.join('; ')}`,
     `- Definition: ${entry.definition}`,
-    `- Example: ${entry.example}`,
-    `- Related: ${entry.related.join('; ')}`,
-  ].map(line => line.trimEnd()).join('\n')
+    // Empty lines invite the person to fill them in; a broad goal needs only its choices.
+    ...(entry.choices.length > 0
+      ? [entry.example && `- Example: ${entry.example}`, entry.related.length > 0 && `- Related: ${entry.related.join('; ')}`,
+        `- Could mean: ${entry.choices.join('; ')}`].filter(line => typeof line === 'string' && line !== '')
+      : [`- Example: ${entry.example}`, `- Related: ${entry.related.join('; ')}`]),
+  ].map(line => String(line).trimEnd()).join('\n')
 
 // ---- importing other people's lists ----
 
@@ -171,6 +178,7 @@ export const mergeEntry = (mine: Entry, theirs: Entry): Entry => ({
   definition: mine.definition || theirs.definition,
   example: mine.example || theirs.example,
   related: union(mine.related, theirs.related),
+  choices: mine.choices.length > 0 ? mine.choices : theirs.choices,
 })
 
 /** Merges into a glossary file's text. Entries that do not change keep their exact text. */
@@ -229,9 +237,18 @@ export const mergeInto = (
 export const indexLine = (entry: Entry): string => {
   const plain = entry.plain.length > 0 ? ` | means: ${entry.plain.join('; ')}` : ''
   const definition = entry.definition ? ` | ${entry.definition}` : ''
-  return `- ${entry.term}${plain}${definition}`
+  const choices = entry.choices.length > 0 ? ` | could mean: ${entry.choices.join('; ')}` : ''
+  return `- ${entry.term}${plain}${definition}${choices}`
 }
 
-export const renderIndex = (glossaries: readonly Glossary[]): string =>
-  glossaries.filter(g => g.entries.length > 0)
-    .map(g => `[${g.domain}]\n${g.entries.map(indexLine).join('\n')}`).join('\n\n')
+export const isBroad = (entry: Entry): boolean => entry.choices.length > 0
+
+/** The entries that pass `keep`, one line each, under their domain. */
+export const renderBy = (
+  glossaries: readonly Glossary[], line: (entry: Entry) => string, keep: (entry: Entry) => boolean = () => true,
+): string =>
+  glossaries.map(g => ({ domain: g.domain, entries: g.entries.filter(keep) })).filter(g => g.entries.length > 0)
+    .map(g => `[${g.domain}]\n${g.entries.map(line).join('\n')}`).join('\n\n')
+
+export const renderIndex = (glossaries: readonly Glossary[]): string => renderBy(glossaries, indexLine, e => !isBroad(e))
+export const renderBroad = (glossaries: readonly Glossary[]): string => renderBy(glossaries, indexLine, isBroad)

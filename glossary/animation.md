@@ -94,7 +94,7 @@ Plain meanings matter most. They are the everyday words you would use before you
 - Related: squash and stretch
 
 ## staging
-- Plain: make it clear what to look at; readable pose
+- Plain: make it clear what to look at; readable pose; use light to point the viewer's eye
 - Definition: Arranging pose, camera and setting so that the idea of a shot reads unmistakably.
 - Example: Improve the staging so the prop reads in silhouette.
 - Related: anticipation; silhouette
@@ -142,7 +142,7 @@ Plain meanings matter most. They are the everyday words you would use before you
 - Related: forward kinematics; rig
 
 ## rig
-- Plain: skeleton for the character; controls to pose it
+- Plain: skeleton for the character; controls to pose it; give the model a skeleton so it can move
 - Definition: The joints, controls and constraints used to pose and deform a model.
 - Example: Add a jaw control to the rig.
 - Related: skinning; inverse kinematics
@@ -226,7 +226,7 @@ Plain meanings matter most. They are the everyday words you would use before you
 - Related: squash and stretch; motion blur
 
 ## frame rate
-- Plain: how smooth it plays; choppy; frames per second
+- Plain: how smooth it plays; choppy; frames per second; FPS
 - Definition: The number of frames shown each second.
 - Example: State the frame rate of the export.
 - Related: animating on twos; motion blur
@@ -442,7 +442,7 @@ Plain meanings matter most. They are the everyday words you would use before you
 - Related: shader; translucency
 
 ## physically based rendering
-- Plain: metal looks like metal; realistic materials
+- Plain: metal looks like metal; realistic materials; pbr materials; wood looks wet and oily, not plastic
 - Definition: Shading that models how light interacts with real materials.
 - Example: Convert the props to physically based rendering.
 - Related: roughness map; global illumination
@@ -532,7 +532,7 @@ Plain meanings matter most. They are the everyday words you would use before you
 - Related: particle system
 
 ## cloth simulation
-- Plain: cape moves by itself; fabric that folds
+- Plain: cape moves by itself; fabric that folds; sails and fabric that fill and fold
 - Definition: Computing how fabric moves and collides.
 - Example: Run a cloth simulation on the skirt.
 - Related: rigid body simulation; follow-through
@@ -544,7 +544,7 @@ Plain meanings matter most. They are the everyday words you would use before you
 - Related: cloth simulation; collision detection
 
 ## clipping
-- Plain: hand goes through the leg; clothes poke through the body
+- Plain: hand goes through the leg; clothes poke through the body; intersection; surfaces pass through each other
 - Definition: Visible intersection of meshes that should not overlap.
 - Example: Remove the clipping between the cape and the legs.
 - Related: collision detection; skinning
@@ -574,7 +574,7 @@ Plain meanings matter most. They are the everyday words you would use before you
 - Related: rotoscoping; chroma keying
 
 ## colour grading
-- Plain: cinematic colours; give it a moody look; orange and teal
+- Plain: cinematic colours; give it a moody look; orange and teal; final colour pass that makes it feel like film
 - Definition: Adjusting colour and tone to set a look.
 - Example: Apply cooler colour grading to the flashback.
 - Related: look-up table; contrast
@@ -596,3 +596,165 @@ Plain meanings matter most. They are the everyday words you would use before you
 - Definition: Removing random noise from a rendered or recorded image.
 - Example: Apply denoising to the night shots.
 - Related: render time; ray tracing
+
+## rendering
+- Plain: turn the scene into the final picture; export the image; press go and wait for the picture
+- Definition: Turning a scene into an image or a sequence of images.
+- Example: Speed up the rendering of the intro.
+- Related: render time; ray tracing
+
+## procedural noise
+- Plain: make sand and clouds with maths; random but natural looking pattern; break up the flat look
+- Definition: Mathematical randomness used for natural patterns such as sand, wood and clouds.
+- Example: Break up the ground colour with procedural noise.
+- Related: noise function; normal map; shader
+
+## metalness map
+- Plain: which bits are metal; make it look like real steel; shiny like chrome
+- Definition: A texture that says which parts of a surface behave like metal.
+- Example: Paint a metalness map for the armour.
+- Related: roughness map; physically based rendering
+
+## liquid distortion
+- Plain: picture wobbles like water; ripple when I hover; melty warp effect
+- Definition: A watery warping effect applied to an image or a scene.
+- Example: Add liquid distortion to the title card.
+- Related: displacement map; shader
+
+## Gerstner waves
+- Plain: make a flat plane move like the sea; proper ocean swell; pointy wave tops
+- Definition: A wave formula that shapes a flat surface into a realistic ocean swell.
+- Example: Drive the sea surface with Gerstner waves.
+- Related: Jacobian foam; buoyancy; fluid simulation
+
+## buoyancy
+- Plain: boat should bob up and down; float on the water properly; stuff rides the waves
+- Definition: The upward push of a fluid that makes objects float and ride on water.
+- Example: Add buoyancy to the barrels.
+- Related: Gerstner waves; rigid body simulation
+
+## Jacobian foam
+- Plain: white bits on top of the waves; froth where the waves bunch up; sea foam
+- Definition: White foam placed where wave crests pinch together.
+- Example: Add Jacobian foam to the storm sea.
+- Related: Gerstner waves
+
+## depth absorption
+- Plain: water gets darker the deeper it is; see the sand in the shallow part
+- Definition: Water darkening with depth, so that shallows show the floor.
+- Example: Add depth absorption to the lagoon.
+- Related: volumetric lighting; shader
+
+## ray marching
+- Plain: draw soft clouds and fog; step through the smoke a bit at a time; fluffy sky
+- Definition: Stepping along each view ray to draw clouds, fog and other volumes.
+- Example: Render the clouds with ray marching.
+- Related: ray tracing; volumetric lighting; shader
+
+## volumetric lighting
+- Plain: light beams you can see; sun rays through the dust; headlights in the fog; god rays
+- Definition: Visible beams of light in fog, haze or dust.
+- Example: Add volumetric lighting to the forest.
+- Related: ray marching; rim lighting
+
+## HDRI lighting
+- Plain: light the scene with a sky photo; make it look like it's really outside; wrap a 360 picture round it
+- Definition: Lighting a scene with a wide-range photograph of real surroundings, such as a sky.
+- Example: Use HDRI lighting for the car shot.
+- Related: global illumination; soft shadows; planar reflection
+
+## soft shadows
+- Plain: shadows are too sharp and hard; blurry edge on the shadow; like a cloudy day
+- Definition: Shadows with blurred edges, as cast by large light sources.
+- Example: Use soft shadows under the table.
+- Related: ambient occlusion; three-point lighting
+
+## planar reflection
+- Plain: lake that mirrors the mountains; shiny floor showing the room
+- Definition: A mirror-like reflection on a flat surface.
+- Example: Add a planar reflection to the lake.
+- Related: roughness map; HDRI lighting
+
+## fractal lightning
+- Plain: lightning bolt that splits into smaller ones; zappy branching bolts
+- Definition: Branching bolts made by repeating a pattern at smaller scales.
+- Example: Generate the storm with fractal lightning.
+- Related: procedural noise; glow effect
+
+## Voronoi fracture
+- Plain: smash it into random chunks; break the wall into bits; planks and shards flying
+- Definition: Breaking an object into irregular pieces along a cell pattern.
+- Example: Break the ship's hull with a Voronoi fracture.
+- Related: rigid body simulation; particle system
+
+## GPU instancing
+- Plain: draw thousands of the same tree without lag; copy grass everywhere cheaply
+- Definition: Drawing many copies of one object cheaply in a single pass.
+- Example: Draw the grass with GPU instancing.
+- Related: draw call; level of detail
+
+## exploded view
+- Plain: pull all the parts apart so you see how it fits; pieces floating in the air; teardown
+- Definition: A view with the parts separated to show how they fit together.
+- Example: Animate an exploded view of the gearbox.
+- Related: cutaway view; assembly mate
+
+## cutaway view
+- Plain: slice it open to see inside; half of the case missing
+- Definition: A view with part of the outside removed to show the inside.
+- Example: Show the engine in a cutaway view.
+- Related: exploded view
+
+## showreel
+- Plain: short video of my best stuff; highlight clip for my portfolio
+- Definition: A short highlight video of someone's best work.
+- Example: Cut the clips into a showreel.
+- Related: motion graphics; pacing
+
+## OpenUSD
+- Plain: file type for whole 3D scenes; move the scene between 3D programs; u s d
+- Definition: An open file format for 3D scenes that many programs can share.
+- Example: Export the set as OpenUSD.
+- Related: level of detail; rendering
+
+## Blender
+- Plain: free 3D program; where I model and animate
+- Definition: Free software for 3D modelling, animation and rendering.
+- Example: Set up the scene in Blender.
+- Related: rendering; keyframe
+
+## After Effects
+- Plain: adobe program for moving text and effects; where people make logo animations
+- Definition: Software for motion graphics and compositing.
+- Example: Build the title in After Effects.
+- Related: motion graphics; compositing
+
+## realistic 3D render
+- Plain: make it realistic; make it look real; looks fake; looks cheap; looks like plastic; photorealistic; beautify the render; make the scene look better
+- Definition: Broad goal. A render looks real because of its surfaces, light, small imperfections and camera, and each is separate work.
+- Could mean: surfaces = physically based rendering, normal map, roughness map, subsurface scattering (skin, wood and metal stop looking like plastic); lighting = HDRI lighting, soft shadows, ambient occlusion, global illumination (light behaves as it does outdoors or in a room); imperfections = procedural noise, displacement map (dirt, scratches and uneven ground); camera and finish = depth of field, motion blur, colour grading (looks filmed, not computed)
+
+## natural movement
+- Plain: make it move more naturally; moves like a robot; make the animation realistic; make it more alive; feels stiff; feels lifeless; make it lively
+- Definition: Broad goal. Movement looks natural because of its timing, its weight, what trails behind and its small extras.
+- Could mean: timing = easing curve, spacing, timing (starts and stops gently instead of at one speed); weight = anticipation, squash and stretch, settle (feels heavy or light); trailing parts = follow-through, overlapping action (hair, tails and clothes keep moving); life = secondary action, moving hold, idle animation (never fully frozen); source = motion capture (copied from a real performance)
+
+## convincing weight
+- Plain: it needs more weight; feels floaty; looks like it weighs nothing; make it heavier; no impact
+- Definition: Broad goal. Weight is shown by how a thing starts, lands and affects what is around it.
+- Could mean: build-up = anticipation, timing (it takes effort to start moving); landing = squash and stretch, settle, overshoot (it gives and recovers); surroundings = camera shake, particle system (dust and shake sell the hit)
+
+## cinematic shot
+- Plain: make it cinematic; make it look like a movie; film look; epic camera
+- Definition: Broad goal. A cinematic look comes from camera movement, framing, lens, light and colour.
+- Could mean: camera movement = dolly shot, tracking shot, ease in, ease out (glides instead of snapping); framing = shot composition, rule of thirds (what the eye goes to first); lens = focal length, depth of field, motion blur (soft background, film-like movement); light and colour = three-point lighting, volumetric lighting, colour grading (mood)
+
+## realistic water
+- Plain: make the water look real; ocean looks like jelly; better sea; water looks fake
+- Definition: Broad goal. Water is convincing because of its shape, foam, depth and what floats on it.
+- Could mean: shape = Gerstner waves, fluid simulation (real swell or splashes); foam = Jacobian foam (white crests); depth = depth absorption, planar reflection (darker when deep, mirrors the sky); objects = buoyancy (boats ride the waves)
+
+## realistic outdoor scene
+- Plain: make the road look real; snow looks fake; make the landscape better; ground looks flat
+- Definition: Broad goal. An outdoor scene is convincing because of its ground detail, sky light, air and camera.
+- Could mean: ground = procedural noise, normal map, roughness map, displacement map (uneven, wet or dusty ground); sky light = HDRI lighting, soft shadows, ambient occlusion (lit by a real sky); air = volumetric lighting, ray marching (haze, fog and clouds); camera and finish = motion blur, colour grading (looks filmed)

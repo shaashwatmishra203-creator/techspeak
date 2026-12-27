@@ -22,7 +22,7 @@ Plain meanings matter most. They are the everyday words you would use before you
 - Related: clearance fit; press fit
 
 ## backlash
-- Plain: gears have slop; play when it changes direction; a bit of dead movement
+- Plain: gears have slop; play when it changes direction; a bit of dead movement; motor moves before the output does; play between the gear teeth
 - Definition: Lost motion in a drivetrain when direction reverses, caused by gaps between mating teeth or threads.
 - Example: Reduce the backlash in the elbow gearbox.
 - Related: gear mesh; hysteresis
@@ -34,7 +34,7 @@ Plain meanings matter most. They are the everyday words you would use before you
 - Related: gear ratio; moment arm
 
 ## gear ratio
-- Plain: trade speed for strength; make the motor slower but stronger
+- Plain: trade speed for strength; make the motor slower but stronger; reduction ratio; how much the gearbox trades speed for torque
 - Definition: The ratio of input speed to output speed in a gear train, which sets the torque multiplication.
 - Example: Raise the gear ratio to increase output torque.
 - Related: torque; backlash
@@ -316,7 +316,7 @@ Plain meanings matter most. They are the everyday words you would use before you
 - Related: runout; geometric dimensioning and tolerancing
 
 ## geometric dimensioning and tolerancing
-- Plain: the symbols on the drawing; how flat or straight it must be
+- Plain: the symbols on the drawing; how flat or straight it must be; rules for how much a part may vary; g d and t; GD&T
 - Definition: A symbolic language that defines allowable variation in form, orientation and location.
 - Example: Apply geometric dimensioning and tolerancing to the mating face.
 - Related: tolerance; datum
@@ -532,7 +532,7 @@ Plain meanings matter most. They are the everyday words you would use before you
 - Related: degrees of freedom; parametric modelling
 
 ## parametric modelling
-- Plain: change one number and it all updates
+- Plain: change one number and it all updates; change one number and the whole model rebuilds
 - Definition: Building geometry from dimensions and relations that can be edited.
 - Example: Use parametric modelling for the box family.
 - Related: constraint; computer-aided design
@@ -544,13 +544,13 @@ Plain meanings matter most. They are the everyday words you would use before you
 - Related: parametric modelling
 
 ## finite element analysis
-- Plain: see where it will break on the computer; coloured stress picture
+- Plain: see where it will break on the computer; coloured stress picture; FEA; CAE
 - Definition: A numerical method that divides a body into small elements to predict its response.
 - Example: Run a finite element analysis of the hook.
 - Related: stress concentration; boundary condition
 
 ## computational fluid dynamics
-- Plain: see how the air flows on the computer
+- Plain: see how the air flows on the computer; simulate the air going over the wing; c f d; CFD
 - Definition: Numerical simulation of fluid flow.
 - Example: Check the vents with computational fluid dynamics.
 - Related: drag; turbulence
@@ -590,3 +590,120 @@ Plain meanings matter most. They are the everyday words you would use before you
 - Definition: Computing where material is needed in a part for given loads.
 - Example: Lighten the arm with topology optimisation.
 - Related: generative design; load path
+
+## fully defined sketch
+- Plain: lines keep moving when I drag them; lock the drawing so nothing shifts; blue lines not black
+- Definition: A CAD sketch with enough constraints and dimensions that nothing in it can move by accident.
+- Example: Make this a fully defined sketch before extruding.
+- Related: constraint; parametric modelling
+
+## extrude
+- Plain: pull the flat shape up into a solid; give the outline some thickness
+- Definition: Pulling a 2D sketch into a 3D solid.
+- Example: Extrude the outline to make the plate.
+- Related: revolve; fully defined sketch
+
+## revolve
+- Plain: spin the outline round to make a vase; lathe shape
+- Definition: Spinning a sketch around an axis to make a solid.
+- Example: Revolve the profile to make the knob.
+- Related: extrude
+
+## assembly mate
+- Plain: tell it how two parts fit together; line the hole up with the bolt; make the hinge actually turn
+- Definition: A rule that sets how two parts of a CAD assembly fit and move together.
+- Example: Add an assembly mate for the hinge.
+- Related: linkage; constraint; exploded view
+
+## reverse engineering
+- Plain: measure the old part and make a copy; work out how it was designed
+- Definition: Recreating an object to learn or copy its design.
+- Example: Reverse engineer the broken clip.
+- Related: parametric modelling; photogrammetry
+
+## STL file
+- Plain: the file you send to print; triangle shape file
+- Definition: A mesh file of a part's surface, used for 3D printing.
+- Example: Export the bracket as an STL file.
+- Related: STEP file; slicer
+
+## STEP file
+- Plain: exact model other cad programs can open; proper solid file not the triangle one
+- Definition: An exact solid model file for exchange between CAD programs.
+- Example: Send the machinist a STEP file.
+- Related: STL file; computer-aided design
+
+## slicer
+- Plain: program that turns the model into printer steps; cuts it into layers
+- Definition: Software that turns a 3D model into instructions for a printer.
+- Example: Set the wall count in the slicer.
+- Related: infill; layer adhesion; STL file
+
+## printing filament
+- Plain: the plastic spool; which plastic should I use; the one that dissolves in water
+- Definition: The material fed to a 3D printer, such as PETG, carbon fibre blends, or PVA, which dissolves in water.
+- Example: Choose a printing filament for outdoor use.
+- Related: glass transition temperature; support structure
+
+## airfoil
+- Plain: shape of the wing if you slice it; curve that makes lift
+- Definition: The cross-section shape of a wing.
+- Example: Compare two airfoils for the glider.
+- Related: drag; aerodynamic stability
+
+## aerodynamic stability
+- Plain: plane levels itself out after a gust; keeps nosing up and down
+- Definition: A craft's tendency to return to level flight after a disturbance.
+- Example: Check the aerodynamic stability of the glider.
+- Related: airfoil; centre of mass
+
+## scaling law
+- Plain: what happens when I make it twice as big; small one works but the big one doesn't
+- Definition: How performance changes with size.
+- Example: Use a scaling law to size the larger rotor.
+- Related: stiffness; moment of inertia
+
+## statics
+- Plain: forces when nothing is moving; will the shelf hold just sitting there
+- Definition: The study of forces on objects at rest.
+- Example: Solve the statics of the bracket.
+- Related: load path; bending moment
+
+## dynamics
+- Plain: forces while it's moving; what happens when it swings
+- Definition: The study of forces and the motion they cause.
+- Example: Include the dynamics of the swinging arm.
+- Related: statics; moment of inertia
+
+## multibody simulation
+- Plain: see how all the linked parts move together; simulate the whole mechanism
+- Definition: Simulating several connected moving parts together.
+- Example: Run a multibody simulation of the suspension.
+- Related: linkage; dynamics; physics engine
+
+## mechanics of materials
+- Plain: how parts stretch and bend under load; will it bend or break
+- Definition: The study of how parts deform and fail under load.
+- Example: Check the shelf with mechanics of materials.
+- Related: shear stress; bending moment; statics
+
+## CAD program
+- Plain: fusion or solidworks; on shape; the program I draw parts in
+- Definition: Software for designing parts precisely, such as Fusion 360, SolidWorks, Onshape or FreeCAD.
+- Example: Redraw the bracket in a CAD program.
+- Related: computer-aided design; parametric modelling
+
+## stronger part
+- Plain: make it stronger; it keeps snapping; make it sturdier; it's flimsy; it bends too much
+- Definition: Broad goal. A stronger part can need a better shape, material, print or joint, depending on how it fails.
+- Could mean: shape = fillet, rib, wall thickness, load path (force spreads instead of gathering in a corner); material = yield strength, toughness, stiffness (bends, snaps or creeps less); printing = print orientation, layer adhesion, infill (layers don't split); joints = threaded insert, preload, gusset (it holds where parts meet); proof = finite element analysis, factor of safety (you know the margin)
+
+## easy to print part
+- Plain: make it printable; print keeps failing; make it print better; comes out ugly
+- Definition: Broad goal. Print quality depends on the design, fit, orientation and settings.
+- Could mean: design = overhang, wall thickness, chamfer (nothing prints in mid-air); fit = tolerance, clearance fit (parts go together); orientation = print orientation, support structure (strong side and clean side); settings = infill, layer adhesion, warping (no splitting or curling)
+
+## clear product explainer
+- Plain: show how it works; make the product look cool; explain the product; demo of how it fits together
+- Definition: Broad goal. A product can be explained by showing its parts, its inside, its movement or its use.
+- Could mean: parts = exploded view, assembly mate (how it fits together); inside = cutaway view (what is hidden); movement = linkage, multibody simulation, keyframe (how it runs); use = storyboard, motion graphics (why it matters)

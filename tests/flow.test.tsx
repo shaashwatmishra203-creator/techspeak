@@ -24,7 +24,7 @@ const boxOf = ($: Engine): Box => $.prompt as unknown as Box
 
 /** Stands for the engine: a prompt box, a model and a glossary folder. */
 const world = async ($: Engine, on: On, replies: string[], store: Record<string, unknown> = {},
-  { canRead = true, glossary = GLOSSARY } = {}) => {
+  { canRead = true, glossary = GLOSSARY, talk = [] as { role: 'user' | 'assistant'; text: string }[], files = {} as Record<string, string> } = {}) => {
   const clock = mock.clock(on)
   mock.store(on, store)
   mock.env(on, { HOME: '/home/me' })
@@ -33,8 +33,10 @@ const world = async ($: Engine, on: On, replies: string[], store: Record<string,
   on('session.start', (_, e) => ({ cwd: e.cwd }))
   on('session.surfaces', () => ({ value: ['terminal'] }))
   on('fs.exists', () => ({ value: true }))
+  on('fs.write', (_, e) => { files[e.path] = e.text; return { value: undefined } })
+  on('session.messages', () => ({ value: talk.map((row, i) => ({ ...row, toolUses: [], uuid: String(i) })) }))
   on('fs.list', () => ({ value: [{ name: 'animation.md', kind: 'file', size: 1, mtimeMs: 0, isLink: false }] }))
-  on('fs.read', () => ({ value: glossary }))
+  on('fs.read', (_, e) => ({ value: files[e.path] ?? glossary }))
   on('ui.status', () => ({ value: undefined }))
   on('ui.toast', () => ({ value: undefined }))
   on('prompt.read', () => ({ value: canRead ? { text: seen.box, cursor: seen.box.length } : { text: '', cursor: 0 } }))
@@ -203,7 +205,73 @@ describe('live', () => {
   })
 })
 
+describe('a broad wish', () => {
+  const GOALS = '## realistic 3D render\n- Plain: make it realistic\n- Definition: Broad goal.\n- Could mean: surfaces = normal map; lighting = soft shadows\n'
+  const unclear = [{
+    phrase: 'more realistic', why: 'Realism comes from surfaces and light.',
+    options: [
+      { label: 'Surfaces', terms: 'normal map, roughness map', plain: 'stone looks rough' },
+      { label: 'Lighting', terms: 'soft shadows', plain: 'lit like a real day' },
+    ],
+  }]
+  const vague = answer({ verdict: 'vague', goal: 'Make the castle more realistic.', changes: [], unclear })
+
+  test('says why it is too broad, offers what it could mean and adds what is picked', async ($, on) => {
+    const { clock, seen, type } = await world($, on, [vague], {}, { glossary: GOALS, talk: [{ role: 'user', text: 'render the castle in Blender' }] })
+    await type('make it more realistic')
+    await clock.advance(1600)
+    expect(seen.asked[0]).toContain('render the castle in Blender')
+    expect(seen.systems[0]).toContain('BROAD GOALS')
+    const ui = await $.ui.mount(BAND)
+    expect(await ui.find({ type: 'Text', text: 'Realism comes from surfaces and light.' })).toBeDefined()
+    await ui.press({ key: 'pick-0-0' })
+    await ui.press({ key: 'pick-0-1' })
+    await ui.press({ key: 'pick-0-1' })
+    expect(seen.box).toBe('make it more realistic')
+    await ui.press({ key: 'accept' })
+    expect(seen.box).toBe('Make the castle more realistic.\n\nBy “more realistic” I mean:\n- Surfaces: normal map, roughness map')
+    expect(seen.sent).toEqual([])
+    await ui.unmount()
+  })
+
+  test('can be left to Claude, or stays an open question', async ($, on) => {
+    const { clock, seen, type } = await world($, on, [vague], {}, { glossary: GOALS })
+    await type('make it more realistic')
+    await clock.advance(1600)
+    const ui = await $.ui.mount(BAND)
+    expect(await ui.find({ type: 'Text', text: 'Ask me what I mean by “more realistic”' })).toBeDefined()
+    await ui.press({ key: 'pick-0-0' })
+    await ui.press({ key: 'any-0' })
+    await ui.press({ key: 'accept' })
+    expect(seen.box).toContain('choose what suits it best')
+    expect(seen.box).not.toContain('I mean')
+    await ui.unmount()
+  })
+
+  test('short replies cost nothing', async ($, on) => {
+    const { clock, seen, type } = await world($, on, [vague], {}, { glossary: GOALS })
+    for (const text of ['yes go ahead', 'thanks', 'option 2 please', 'looks good to me']) {
+      await type(text)
+      await clock.advance(2000)
+    }
+    expect(seen.asked).toHaveLength(0)
+  })
+})
+
 describe('the command', () => {
+  test('update adds new terms and keeps the person\'s words', async ($, on) => {
+    const mine = '/home/me/.claude/techspeak/glossary/animation.md'
+    const files: Record<string, string> = { [mine]: '## squash and stretch\n- Plain: my words\n- Definition: Mine.\n' }
+    await world($, on, [answer()], {}, { files, glossary: `${GLOSSARY}- Definition: Theirs.\n\n## arc\n- Plain: moves in a curve\n` })
+    const run = () => $.command.run({ command: 'techspeak', args: 'update', origin: { kind: 'composer' }, presentation: { isFullscreen: false, columns: 80 } })
+    const { text } = await run() as { text: string }
+    expect(text).toContain('animation.md: 1 added, 1 with new meanings')
+    expect(files[mine]).toContain('- Plain: my words; squish when it lands\n- Definition: Mine.')
+    expect(files[mine]).toContain('## arc')
+    expect(files[`${mine}.bak`]).toContain('- Plain: my words\n')
+    expect((await run() as { text: string }).text).toContain('already has everything')
+  })
+
   test('survives the box being emptied, and reject gives the text back', async ($, on) => {
     const { seen } = await world($, on, [answer()])
     const clear = () => boxOf($).change({ text: '', cursor: 0, origin: { kind: 'clear' } })

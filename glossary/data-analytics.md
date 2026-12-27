@@ -218,3 +218,13 @@ Plain meanings matter most. They are the everyday words you would use before you
 - Definition: Altering data so that individuals can no longer be identified.
 - Example: Apply anonymisation before sharing the file.
 - Related: personally identifiable information
+
+## clearer chart
+- Plain: make the chart better; make the chart easier to read; jazz up the graphs; chart is ugly; make the dashboard look better; graph is confusing
+- Definition: Broad goal. A chart is clear because of its type, order, labels, colour and message.
+- Could mean: chart type = data visualisation, time series (the shape fits the question); less clutter = visual hierarchy, white space, aggregation (fewer lines and boxes); labels = type scale, typeface (read without a legend hunt); colour = accent colour, contrast ratio (one highlight, not a rainbow); message = key performance indicator (the title says what to notice)
+
+## more useful analysis
+- Plain: make it more insightful; tell me something useful; so what; dig deeper into the data
+- Definition: Broad goal. More insight can mean comparing groups, change over time, causes, or trust in the numbers.
+- Could mean: groups = segmentation, cohort analysis (who differs); time = time series, seasonality, moving average (what is changing); causes = correlation, confounding variable, A/B test (why it happens); trust = sample size, statistical significance, outlier (whether it is real)

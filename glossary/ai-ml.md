@@ -4,7 +4,7 @@ One entry per `##` heading. Edit freely: TechSpeak re-reads this file for every 
 Plain meanings matter most. They are the everyday words you would use before you know the term.
 
 ## large language model
-- Plain: ChatGPT-type AI; AI that writes text
+- Plain: ChatGPT-type AI; AI that writes text; LLM; chatbot brain
 - Definition: A neural network trained on very large text collections to predict and generate language.
 - Example: Use a large language model to draft the summaries.
 - Related: token; transformer; prompt engineering
@@ -70,7 +70,7 @@ Plain meanings matter most. They are the everyday words you would use before you
 - Related: reasoning model; few-shot prompting
 
 ## retrieval-augmented generation
-- Plain: chatbot that answers from my documents; look stuff up before answering; ask questions about my PDFs
+- Plain: chatbot that answers from my documents; look stuff up before answering; ask questions about my PDFs; RAG; looks things up before it answers
 - Definition: Retrieving relevant passages and giving them to a model as context for its answer.
 - Example: Answer policy questions with retrieval-augmented generation.
 - Related: embedding; vector database; grounding
@@ -124,7 +124,7 @@ Plain meanings matter most. They are the everyday words you would use before you
 - Related: vector database; embedding
 
 ## hallucination
-- Plain: AI makes stuff up; confident but wrong; invents fake sources
+- Plain: AI makes stuff up; confident but wrong; invents fake sources; confident but wrong answer; made it up
 - Definition: Model output that is fluent but false or unsupported.
 - Example: Reduce hallucination in the cited answers.
 - Related: grounding; factuality
@@ -160,7 +160,7 @@ Plain meanings matter most. They are the everyday words you would use before you
 - Related: AI agent; structured output
 
 ## agent orchestration
-- Plain: several AIs working together; one AI bossing the others
+- Plain: several AIs working together; one AI bossing the others; run several agents at once; boss agent and helpers
 - Definition: Coordinating several agents or steps to complete a task.
 - Example: Handle research and writing with agent orchestration.
 - Related: AI agent; workflow
@@ -196,7 +196,7 @@ Plain meanings matter most. They are the everyday words you would use before you
 - Related: fine-tuning; parameter-efficient fine-tuning
 
 ## quantization
-- Plain: shrink the model so it fits my laptop; make it smaller with less precise numbers
+- Plain: shrink the model so it fits my laptop; make it smaller with less precise numbers; store the numbers with fewer bits; int8
 - Definition: Storing model weights or activations at lower numeric precision to save memory and time.
 - Example: Apply quantization so the model runs locally.
 - Related: knowledge distillation; inference
@@ -484,7 +484,7 @@ Plain meanings matter most. They are the everyday words you would use before you
 - Related: outlier; clustering
 
 ## object detection
-- Plain: find where things are in the picture; draw boxes around the cars
+- Plain: find where things are in the picture; draw boxes around the cars; boxes with labels round things in the picture; yolo
 - Definition: Locating and classifying objects in an image with bounding boxes.
 - Example: Count the pallets with object detection.
 - Related: image segmentation; bounding box
@@ -530,3 +530,174 @@ Plain meanings matter most. They are the everyday words you would use before you
 - Definition: A process in which people review or correct automated decisions.
 - Example: Keep a human in the loop for refunds.
 - Related: guardrails; active learning
+
+## vision-language model
+- Plain: VLM; ai that looks at pictures and talks about them; show it a photo and ask; v l m
+- Definition: A model that understands images and text together.
+- Example: Describe the photos with a vision-language model.
+- Related: multimodal model; vision-language-action model
+
+## foundation model
+- Plain: big general model you adapt to lots of jobs; start from the huge pretrained one
+- Definition: A large general model that is adapted to many tasks.
+- Example: Start from a foundation model instead of training from scratch.
+- Related: pre-training; fine-tuning; large language model
+
+## activation function
+- Plain: the squiggle after each layer; turns negatives into zero; relu
+- Definition: The function that adds nonlinearity after a layer. ReLU sets negative values to zero.
+- Example: Swap the activation function in the hidden layers.
+- Related: neural network; vanishing gradient
+
+## model weights
+- Plain: the numbers inside the model; the file you download; what it actually learned
+- Definition: The learned numbers inside a model, also called its parameters.
+- Example: Load the model weights from disk.
+- Related: open-weight model; quantization
+
+## KV cache
+- Plain: remembers earlier words so replies are quicker; memory fills up in long chats
+- Definition: Stored results for earlier tokens that speed up text generation.
+- Example: Reduce the memory used by the KV cache.
+- Related: token; inference; latency
+
+## latent vector
+- Plain: short list of numbers that sums the thing up; squashed version of the picture
+- Definition: A compact list of numbers that summarises an input's meaning.
+- Example: Save the latent vector of each image.
+- Related: embedding; diffusion model
+
+## flow matching
+- Plain: turn noise into a smooth result in a few steps; newer cousin of diffusion
+- Definition: Training a model to turn random noise into an output along a smooth path.
+- Example: Generate the arm motions with flow matching.
+- Related: diffusion model; action expert
+
+## open-weight model
+- Plain: model anyone can download; free to run yourself but maybe not open code
+- Definition: A model whose weights can be downloaded. Its code, data and licence may still be restricted.
+- Example: Compare open-weight models for this task.
+- Related: local model; model weights
+
+## local model
+- Plain: runs on my own computer; no internet and no bill; ollama thing
+- Definition: A model that runs on your own computer.
+- Example: Switch the assistant to a local model.
+- Related: open-weight model; quantization; edge AI
+
+## edge AI
+- Plain: ai runs on the device not the cloud; works with no wifi; on the robot itself
+- Definition: Running AI on the device instead of in the cloud.
+- Example: Move the detection to edge AI.
+- Related: local model; NVIDIA Jetson; latency
+
+## reasoning model
+- Plain: thinks before it answers; the slow smart one; works it out step by step
+- Definition: A model that works through steps before it answers.
+- Example: Use a reasoning model for the planning step.
+- Related: chain-of-thought prompting; frontier model
+
+## frontier model
+- Plain: the best model out there; top of the range ai
+- Definition: One of the most capable models available at the time.
+- Example: Test the prompt on a frontier model.
+- Related: reasoning model; benchmark
+
+## benchmark
+- Plain: standard test to compare them; scoreboard for models; which one is actually better
+- Definition: A standard test used to compare models or systems.
+- Example: Run the benchmark on both versions.
+- Related: evaluation set
+
+## constrained decoding
+- Plain: force it to only answer with these options; can't go outside the format; must be valid json
+- Definition: Restricting a model's output to allowed labels or a set format while it generates.
+- Example: Use constrained decoding for the category field.
+- Related: structured output
+
+## jailbreak
+- Plain: trick it into breaking its rules; get round the safety stuff
+- Definition: Tricking a model past its safety rules.
+- Example: Test the assistant against known jailbreaks.
+- Related: prompt injection; guardrails
+
+## AI slop
+- Plain: looks like every other ai thing; generic and lazy; soulless ai output
+- Definition: Generic, low-effort AI output.
+- Example: Rewrite the page so that it doesn't read as AI slop.
+- Related: prompt engineering
+
+## agent harness
+- Plain: the program around the model that runs its tools; the loop that keeps it going
+- Definition: The program around a model that runs its tools and its loop.
+- Example: Add a time limit to the agent harness.
+- Related: AI agent; tool use
+
+## subagent
+- Plain: helper that goes off and does one bit; send a little one to look it up
+- Definition: A helper agent given one task by a main agent.
+- Example: Give the search to a subagent.
+- Related: agent orchestration; AI agent
+
+## advisor model
+- Plain: ask a smarter one for advice; second opinion from the big model
+- Definition: A stronger model that a working agent consults for advice.
+- Example: Add an advisor model for hard decisions.
+- Related: model routing; subagent
+
+## model routing
+- Plain: easy stuff to the cheap one and hard stuff to the good one; pick the right model for each job
+- Definition: Sending each task to a model of suitable cost and strength.
+- Example: Add model routing for simple questions.
+- Related: advisor model; agent orchestration
+
+## agent skill
+- Plain: saved instructions so it knows how to do a kind of job; teach it once and reuse
+- Definition: Saved instructions that teach an agent a kind of task.
+- Example: Write an agent skill for our release notes.
+- Related: system prompt; plugin
+
+## project instructions file
+- Plain: notes the coding assistant reads every time; stop repeating myself to it; claude dot md
+- Definition: A notes file, such as CLAUDE.md, that a coding agent reads in every session.
+- Example: Add the test command to the project instructions file.
+- Related: system prompt; agent skill
+
+## Model Context Protocol
+- Plain: MCP; let the ai use my apps and data; plug it into my calendar; m c p
+- Definition: A standard way to connect AI models to apps and data.
+- Example: Connect the database through the Model Context Protocol.
+- Related: tool use; API
+
+## vibe coding
+- Plain: just describe it and let the ai build it; coding without reading the code
+- Definition: Building software by describing what you want to an AI.
+- Example: Document what was made by vibe coding.
+- Related: AI agent; technical debt
+
+## catastrophic forgetting
+- Plain: taught it a new thing and it forgot the old one; got worse at what it used to do
+- Definition: Fine-tuning on a new task erasing old ones. Mixing in old examples helps.
+- Example: Avoid catastrophic forgetting when adding the new task.
+- Related: fine-tuning; transfer learning
+
+## honest critique
+- Plain: be honest; don't just agree with me; tell me if it's bad; is this actually a good idea
+- Definition: Asking for the strongest case against an idea as well as the case for it.
+- Example: Give an honest critique: argue against this plan as strongly as for it.
+- Related: reasoning model
+
+## better model answers
+- Plain: make the ai smarter; answers are bad; make the chatbot better; it says dumb stuff; improve the responses
+- Definition: Broad goal. Answer quality depends on instructions, knowledge, honesty, format and the model itself.
+- Could mean: instructions = prompt engineering, few-shot prompting, system prompt (it knows what you want); knowledge = retrieval-augmented generation, grounding (it uses your documents); honesty = hallucination, guardrails (it says when it does not know); format = structured output (always the same shape); model = reasoning model, fine-tuning (a stronger or trained one); proof = evaluation set (you can tell that it improved)
+
+## more accurate model
+- Plain: make the model better; improve the accuracy; gets it wrong a lot; predictions are bad
+- Definition: Broad goal. Accuracy can be limited by the data, the features, the training or what is being measured.
+- Could mean: data = class imbalance, data augmentation, data leakage (enough fair examples); training = hyperparameter tuning, learning rate, early stopping (trained well); fit = overfitting, underfitting, regularization (works on new data); measure = precision, recall, confusion matrix (which mistakes matter)
+
+## better code from an agent
+- Plain: make claude code better; ai keeps breaking my code; it changes too much; get better results from the coding assistant
+- Definition: Broad goal. An agent's code improves with a plan, limits, tests and context.
+- Could mean: plan = technical specification, reasoning model (agree on it first); limits = guardrails, sandbox (it can only touch what you allow); proof = unit test, linter (checked before it says done); context = project instructions file, agent skill, context window (it knows the project)

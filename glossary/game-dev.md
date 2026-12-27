@@ -230,3 +230,24 @@ Plain meanings matter most. They are the everyday words you would use before you
 - Definition: Observing people play in order to evaluate a game.
 - Example: Plan playtesting for the tutorial.
 - Related: usability testing
+
+## game engine
+- Plain: unity or unreal; the program I build the game in
+- Definition: Software that provides a game's graphics, physics and input, such as Unity.
+- Example: Choose a game engine for the prototype.
+- Related: physics engine; game loop
+
+## better game feel
+- Plain: make it feel better; make it juicy; controls feel bad; jump feels off; hits feel weak; more satisfying
+- Definition: Broad goal. Game feel comes from the response to input, impact, movement and sound.
+- Could mean: response = input buffering, coyote time, game loop (it obeys at once and forgives near misses); impact = hit stop, screen shake, particle system (hits land hard); movement = easing curve, squash and stretch, anticipation (jumps and turns have shape); sound = sound design, audio synchronisation (every action is heard)
+
+## more fun to play
+- Plain: make it fun; it's boring; level is boring; make it more interesting; players get bored; make it harder
+- Definition: Broad goal. Fun depends on challenge, choices, rewards, variety and feel.
+- Could mean: challenge = difficulty curve, game balance, playtesting (neither dull nor unfair); choices = power-up, skill tree, cooldown (something to decide); rewards = experience points, loot table, game checkpoint (reasons to go on); variety = procedural generation, spawn point (not the same each time); feel = game feel, screen shake (nice to control)
+
+## smarter enemies
+- Plain: enemies are dumb; make them smarter; ai is stupid; bots just stand there
+- Definition: Broad goal. Enemies seem smart because of how they move, notice, decide and work together.
+- Could mean: movement = pathfinding, navigation mesh, obstacle avoidance (they reach you without getting stuck); noticing = aggro range, raycasting (they see and hear fairly); deciding = behaviour tree, state machine (attack, hide or flee); difficulty = difficulty curve, game balance (hard but fair)
